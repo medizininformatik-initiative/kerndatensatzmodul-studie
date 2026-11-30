@@ -41,7 +41,7 @@ This profile describes a study in the Medical Informatics Initiative.
 
 **NamingSystems**
 
-The identifier systems of the study registries to be used for `ResearchStudy.identifier` (ClinicalTrials.gov, DRKS, UTN, EudraCT) are compiled centrally on the page [Naming Systems](naming-systems.md).
+The identifier systems of the study registries to be used for `ResearchStudy.identifier` (ClinicalTrials.gov, DRKS, UTN, EudraCT, CTIS) are compiled centrally on the page [Naming Systems](naming-systems.md).
 
 -------
 

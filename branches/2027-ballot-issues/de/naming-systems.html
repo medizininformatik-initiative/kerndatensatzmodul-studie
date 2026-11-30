@@ -345,10 +345,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract</code></td>
       <td><a href="NamingSystem-mii-ns-studie-eudract.html">MII NS Studie EudraCT</a></td>
     </tr>
+    <tr>
+      <td>EU Clinical Trials Information System (CTIS)</td>
+      <td><code class="language-plaintext highlighter-rouge">https://euclinicaltrials.eu/clinicalTrialId</code></td>
+      <td>HL7 Terminology (THO), NamingSystem <em>CTIS</em></td>
+    </tr>
   </tbody>
 </table>
 
 <p><strong>Hinweis:</strong> Für ClinicalTrials.gov wurde in früheren Versionen dieses Moduls <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov</code> als bevorzugte URL empfohlen. Bevorzugt ist jetzt die URL des zentralen HL7-NamingSystems.</p>
+
+<p><strong>Hinweis zu EudraCT und CTIS:</strong> Klinische Prüfungen in der EU werden seit Geltung der Verordnung (EU) Nr. 536/2014 im CTIS registriert. EudraCT-Nummern betreffen Prüfungen, die zuvor registriert wurden. Wurde eine Prüfung in das CTIS überführt, können beide Identifier angegeben werden.</p>
 
 <p>Für Studien ohne Registereintrag gibt es in der Regel kein übergreifendes NamingSystem. Hier ist ein lokales, standortspezifisches Identifier-System zu verwenden.</p>
 
@@ -377,7 +384,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 15:48+0000">2026-11-30</span>
+          Erstellt <span title="Mon, Nov 30, 2026 16:11+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
