@@ -664,7 +664,7 @@
       <sliceName value="RecruitmentEligibility"/>
       <short value="MII EX Studie Backport Recruitment Eligibility"/>
       <definition value="Ein- und Ausschlusskriterien des Forschungsvorhabens als R5-Backport von ResearchStudy.recruitment.eligibility. Ersetzt die abgekündigte Extension MII EX Studie Eligibility."/>
-      <comment value="Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet."/>
+      <comment value="Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet. Nach dem aktuellen FHIR-R6-Entwurf ist für ResearchStudy.recruitment.eligibility voraussichtlich nur noch Group zulässig."/>
       <min value="0"/>
       <max value="1"/>
       <base>

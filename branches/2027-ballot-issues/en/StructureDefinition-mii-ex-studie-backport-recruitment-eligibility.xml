@@ -152,7 +152,7 @@
   <title value="MII EX Studie Backport Recruitment Eligibility"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-11-30T14:47:19+00:00"/>
+  <date value="2026-11-30T15:10:42+00:00"/>
   <publisher value="NUM-DIZ"/>
   <contact>
     <name value="NUM-DIZ"/>
@@ -187,7 +187,7 @@
       <path value="Extension"/>
       <short value="Extension"/>
       <definition value="An Extension"/>
-      <comment value="The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead."/>
+      <comment value="The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead. According to the current FHIR R6 draft, only Group is expected to be allowed for ResearchStudy.recruitment.eligibility."/>
       <min value="0"/>
       <max value="*"/>
       <base>
@@ -342,7 +342,7 @@
   <differential>
     <element id="Extension">
       <path value="Extension"/>
-      <comment value="The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead."/>
+      <comment value="The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead. According to the current FHIR R6 draft, only Group is expected to be allowed for ResearchStudy.recruitment.eligibility."/>
     </element>
     <element id="Extension.extension">
       <path value="Extension.extension"/>

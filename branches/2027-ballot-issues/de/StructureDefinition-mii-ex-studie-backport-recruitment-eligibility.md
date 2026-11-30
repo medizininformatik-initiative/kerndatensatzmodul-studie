@@ -233,7 +233,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
   "title" : "MII EX Studie Backport Recruitment Eligibility",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T14:47:19+00:00",
+  "date" : "2026-11-30T15:10:42+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -288,7 +288,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
     "element" : [{
       "id" : "Extension",
       "path" : "Extension",
-      "comment" : "Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet.",
+      "comment" : "Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet. Nach dem aktuellen FHIR-R6-Entwurf ist für ResearchStudy.recruitment.eligibility voraussichtlich nur noch Group zulässig.",
       "_comment" : {
         "extension" : [{
           "extension" : [{
@@ -297,7 +297,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
           },
           {
             "url" : "content",
-            "valueString" : "Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet."
+            "valueString" : "Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet. Nach dem aktuellen FHIR-R6-Entwurf ist für ResearchStudy.recruitment.eligibility voraussichtlich nur noch Group zulässig."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -308,7 +308,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
           },
           {
             "url" : "content",
-            "valueString" : "The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead."
+            "valueString" : "The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead. According to the current FHIR R6 draft, only Group is expected to be allowed for ResearchStudy.recruitment.eligibility."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
