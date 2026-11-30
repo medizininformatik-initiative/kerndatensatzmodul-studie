@@ -303,6 +303,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#kontext-im-gesamtprojekt--bezüge-zu-anderen-modulen" id="markdown-toc-kontext-im-gesamtprojekt--bezüge-zu-anderen-modulen">Kontext im Gesamtprojekt / Bezüge zu anderen Modulen</a></li>
+  <li><a href="#studienprotokoll-und-erhebungszeitpunkte" id="markdown-toc-studienprotokoll-und-erhebungszeitpunkte">Studienprotokoll und Erhebungszeitpunkte</a></li>
   <li><a href="#referenzen" id="markdown-toc-referenzen">Referenzen</a></li>
 </ul>
 
@@ -331,6 +332,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <strong>1.</strong>	Das hier vorliegende Informationsmodell beschäftigt sich aktuell nicht mit der Abbildung einzelner klinischer Parameter, wie sie bspw. In CRF-Bögen erhoben werden.
 <strong>2.</strong>	Das hier vorliegende Informationsmodell benutzt aktuell keine erweiterten Metadaten zu Provenance oder Qualität.
 Weitere Abhängigkeiten zu anderen Modulen sind dem Team nicht bekannt.</p>
+
+<h3 id="studienprotokoll-und-erhebungszeitpunkte">Studienprotokoll und Erhebungszeitpunkte</h3>
+
+<p>Das Modul beschreibt die Studie, die Proband:innen und die Ein- und Ausschlusskriterien. Für die Zuordnung erhobener Daten (z. B. QuestionnaireResponse, Observation, Probe) zu einer Position im Studienablauf wird zusätzlich der zeitliche Erhebungsplan benötigt. Dafür ist folgendes Modell vorgesehen, das dem HL7-IG <a href="https://hl7.org/fhir/uv/vulcan-schedule/">Clinical Study Schedule of Activities</a> folgt:</p>
+
+<ul>
+  <li><strong>Studienprotokoll:</strong> <code class="language-plaintext highlighter-rouge">ResearchStudy.protocol</code> (must-support) verweist auf eine <code class="language-plaintext highlighter-rouge">PlanDefinition</code> mit <code class="language-plaintext highlighter-rouge">type = clinical-protocol</code>. Jeder protokollierte Zeitpunkt ist eine <code class="language-plaintext highlighter-rouge">action</code> mit einer innerhalb der PlanDefinition eindeutigen <code class="language-plaintext highlighter-rouge">action.id</code> als Visitencode. Der Zeitbezug zu einem Referenzereignis (z. B. Einschluss, Entlassung, OP) wird über <code class="language-plaintext highlighter-rouge">action.relatedAction</code> mit <code class="language-plaintext highlighter-rouge">offsetDuration</code> angegeben, Wiederholungen über <code class="language-plaintext highlighter-rouge">action.timing[x]</code>. Das einzusetzende Instrument oder die Aktivität steht in <code class="language-plaintext highlighter-rouge">action.definition[x]</code> (Questionnaire bzw. ActivityDefinition).</li>
+  <li><strong>Probandenplan:</strong> Ein <code class="language-plaintext highlighter-rouge">CarePlan</code> instanziiert das Protokoll je Proband:in (<code class="language-plaintext highlighter-rouge">instantiatesCanonical</code> auf die PlanDefinition, <code class="language-plaintext highlighter-rouge">subject</code> = Patient). Je Zeitpunkt gibt es eine <code class="language-plaintext highlighter-rouge">activity</code> mit dem Visitencode in <code class="language-plaintext highlighter-rouge">detail.code</code>, dem Soll-Fenster in <code class="language-plaintext highlighter-rouge">detail.scheduled[x]</code> und dem Ergebnis in <code class="language-plaintext highlighter-rouge">outcomeReference</code>.</li>
+  <li><strong>Erhobene Daten</strong> verweisen über <code class="language-plaintext highlighter-rouge">basedOn</code> auf den Probandenplan.</li>
+</ul>
+
+<p>Eigene MII-Profile für Studienprotokoll (PlanDefinition) und Probandenplan (CarePlan) sind für eine spätere Version des Moduls vorgesehen und werden mit dem Modul PRO (Erhebungskontext) abgestimmt. Bis dahin werden die FHIR-Basisressourcen gemäß dem obigen Modell verwendet.</p>
 
 <h3 id="referenzen">Referenzen</h3>
 
@@ -363,7 +376,7 @@ Der vorliegende Entwurf wurde zusammen mit Vertretern aus anderen öffentlich ge
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 15:37+0000">2026-11-30</span>
+          Erstellt <span title="Mon, Nov 30, 2026 15:48+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

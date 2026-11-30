@@ -2531,8 +2531,8 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 "mii-pr-studie-studie","ResearchStudy.title","ResearchStudy.title","","","",0,1,"Y","","Y","string {[]} {[]}
 ","Name für diese Studie","Ein kurzer, beschreibender und benutzerfreundlicher Bezeichner für die Studie.","","","","","","","","","",,,,,"",,,,"ResearchStudy.title",0,1,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 "
-"mii-pr-studie-studie","ResearchStudy.protocol","ResearchStudy.protocol","","","",0,*,"","","Y","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1]]}
-","Steps followed in executing study","The set of steps expected to be performed as part of the execution of the study.","","","","","","","","","",,,,,"",,,,"ResearchStudy.protocol",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+"mii-pr-studie-studie","ResearchStudy.protocol","ResearchStudy.protocol","","","",0,*,"Y","","Y","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1]]}
+","Studienprotokoll mit dem Erhebungsplan der Studie.","Verweis auf das Studienprotokoll als PlanDefinition, das die protokollierten Zeitpunkte der Datenerhebung beschreibt, z. B. Befragungen, Untersuchungen und Follow-ups relativ zu einem Referenzereignis.","Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen.","","","","","","","","",,,,,"",,,,"ResearchStudy.protocol",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 "
 "mii-pr-studie-studie","ResearchStudy.partOf","ResearchStudy.partOf","","container
 ","",0,*,"Y","","Y","Reference {[]} {[CanonicalType[http://hl7.org/fhir/StructureDefinition/ResearchStudy|4.0.1]]}

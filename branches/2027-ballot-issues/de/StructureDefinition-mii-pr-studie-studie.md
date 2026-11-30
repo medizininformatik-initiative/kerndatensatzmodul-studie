@@ -113,7 +113,7 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 
 ** Summary **
 
-Must-Support: 21 elements
+Must-Support: 22 elements
 
 **Extensions**
 
@@ -149,7 +149,7 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 
 ** Summary **
 
-Must-Support: 21 elements
+Must-Support: 22 elements
 
 **Extensions**
 
@@ -1153,6 +1153,86 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           {
             "url" : "content",
             "valueString" : "A short, descriptive user-friendly label for the study."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "ResearchStudy.protocol",
+      "path" : "ResearchStudy.protocol",
+      "short" : "Studienprotokoll mit dem Erhebungsplan der Studie.",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studienprotokoll mit dem Erhebungsplan der Studie."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Study protocol containing the data collection schedule of the study."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Verweis auf das Studienprotokoll als PlanDefinition, das die protokollierten Zeitpunkte der Datenerhebung beschreibt, z. B. Befragungen, Untersuchungen und Follow-ups relativ zu einem Referenzereignis.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Verweis auf das Studienprotokoll als PlanDefinition, das die protokollierten Zeitpunkte der Datenerhebung beschreibt, z. B. Befragungen, Untersuchungen und Follow-ups relativ zu einem Referenzereignis."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reference to the study protocol as PlanDefinition describing the scheduled data collection time points, e.g. questionnaires, examinations and follow-ups relative to a reference event."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "The modelling follows the HL7 IG Clinical Study Schedule of Activities: PlanDefinition with type = clinical-protocol, one action per time point with a unique action.id as visit code, time relation via action.relatedAction. See Guidance for Implementers. A dedicated MII profile for the study protocol is planned for a later version."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
