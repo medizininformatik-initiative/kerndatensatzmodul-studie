@@ -5,7 +5,7 @@
 
 ## Artifacts Summary
 
- There is no translation page available for the current page, so it has been rendered in the default language 
+There is no translation page available for the current page, so it has been rendered in the default language
 
 This page provides a list of the FHIR artifacts defined as part of this implementation guide.
 
@@ -28,7 +28,7 @@ These define the properties by which a RESTful server can be searched. They can 
 | [ EvidenceVariable-characteristic-description  ](SearchParameter-EvidenceVariable-characteristic-description.md) | Suchparameter für EvidenceVariable.characteristic.description |
 | [ Library-quellregister  ](SearchParameter-Library-quellregister.md) | Suchparameter für Library.extension:QuellRegister |
 | [ Library-relatedArtifactUrl  ](SearchParameter-Library-relatedArtifactUrl.md) | Suchparameter für Library.relatedArtifact.document.url |
-| [ ResearchStudy-akronym  ](SearchParameter-ResearchStudy-akronym.md) | Suchparameter für ResearchStudy.extension:Akronym |
+| [ ResearchStudy-akronym  ](SearchParameter-ResearchStudy-akronym.md) | Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym |
 | [ ResearchStudy-armName  ](SearchParameter-ResearchStudy-armName.md) | Suchparameter für ResearchStudy.arm.name |
 | [ ResearchStudy-finanzierung  ](SearchParameter-ResearchStudy-finanzierung.md) | Suchparameter für ResearchStudy.extension:Finanzierung |
 | [ ResearchStudy-label  ](SearchParameter-ResearchStudy-label.md) | Suchparameter für ResearchStudy.extension:label |
@@ -54,11 +54,11 @@ These define constraints on FHIR resources for systems conforming to this implem
 
 | | |
 | :--- | :--- |
-| [ MII PR Studie Beteiligte Person  ](StructureDefinition-mii-pr-studie-beteiligte-person.md) | Dieses Profil beschreibt eine beteiligte Person innerhalb einer Studie in der Medizininformatik-Initiative. |
 | [ MII PR Studie Dokument  ](StructureDefinition-mii-pr-studie-dokument.md) | Dieses Profil beschreibt ein Dokument / Publikation in der Medizininformatik-Initiative. |
 | [ MII PR Studie EinAuschlussKriterium  ](StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.md) | Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative. |
 | [ MII PR Studie Proband  ](StructureDefinition-mii-pr-studie-proband.md) | Dieses Profil beschreibt eine Proband*in in der Medizininformatik-Initiative. |
 | [ MII PR Studie Register  ](StructureDefinition-mii-pr-studie-register.md) | Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative. |
+| [ MII PR Studie Rolle beteiligte Person  ](StructureDefinition-mii-pr-studie-beteiligte-person.md) | Dieses Profil beschreibt die Rolle einer an einer Studie beteiligten Person, z. B. die Studienleitung, einschließlich der zugehörigen Organisation und Kontaktdaten in der Medizininformatik-Initiative. |
 | [ MII PR Studie Studie  ](StructureDefinition-mii-pr-studie-studie.md) | Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative. |
 | [ MII PR Studie Studieneinschluss Anfrage  ](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md) | Anfrage zum Studieneinschluss |
 
@@ -73,6 +73,7 @@ These define constraints on FHIR data types for systems conforming to this imple
 | [ MII EX Studie Backport DefinitionByCombination  ](StructureDefinition-mii-ex-studie-backport-definition-by-combination.md) | R5-Backport des Elements definitionByCombination für EvidenceVariable.characteristic in FHIR R4. |
 | [ MII EX Studie Backport DefinitionByTypeAndValue  ](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md) | R5-Backport des Elements definitionByTypeAndValue für EvidenceVariable.characteristic in FHIR R4. |
 | [ MII EX Studie Backport Label  ](StructureDefinition-mii-ex-studie-backport-label.md) | R5-Backport des Elements ResearchStudy.label zur Abbildung zusätzlicher Titel und Bezeichnungen eines Forschungsvorhabens in FHIR R4. |
+| [ MII EX Studie Backport Recruitment Eligibility  ](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.md) | R5-Backport des Elements ResearchStudy.recruitment.eligibility zur Referenzierung der Ein- und Ausschlusskriterien eines Forschungsvorhabens in FHIR R4. |
 | [ MII EX Studie Backport definitionCanonical  ](StructureDefinition-mii-ex-studie-backport-definitionCanonical.md) | R5-Backport des Elements definitionCanonical für EvidenceVariable.characteristic in FHIR R4. |
 | [ MII EX Studie Backport definitionReference  ](StructureDefinition-mii-ex-studie-backport-definitionReference.md) | R5-Backport des Elements definitionReference für EvidenceVariable.characteristic in FHIR R4. |
 | [ MII EX Studie Backport linkId  ](StructureDefinition-mii-ex-studie-backport-linkId.md) | R5-Backport des Elements linkId für EvidenceVariable.characteristic in FHIR R4. |
@@ -89,8 +90,8 @@ These define sets of codes used by systems conforming to this implementation gui
 
 | | |
 | :--- | :--- |
-| [ Associated Party Role  ](ValueSet-associated-party-role-vs.md) | Value set of roles that an associated party may have in relation to a research study. |
-| [ Research Study Category  ](ValueSet-research-study-category-vs.md) | Value set of high-level categories describing the type of a research study. |
+| [ Associated Party Role  ](ValueSet-associated-party-role-vs.md) | Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-ValueSet http://hl7.org/fhir/uv/xver/ValueSet/R5-research-study-party-role-for-R4, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten. |
+| [ Research Study Category  ](ValueSet-research-study-category-vs.md) | Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses ValueSet diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten. |
 
 ### Terminology: Code Systems 
 
@@ -98,8 +99,18 @@ These define new code systems used by systems conforming to this implementation 
 
 | | |
 | :--- | :--- |
-| [ Associated Party Role Code System  ](CodeSystem-associated-party-role-cs.md) | Roles that an associated party may have in relation to an entity such as a research study. |
-| [ Research Study Category Code System  ](CodeSystem-research-study-category-cs.md) | High-level categories describing the overall type of a research study. |
+| [ Associated Party Role Code System  ](CodeSystem-associated-party-role-cs.md) | Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-CodeSystem http://hl7.org/fhir/research-study-party-role, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten. |
+| [ Research Study Category Code System  ](CodeSystem-research-study-category-cs.md) | Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses CodeSystem diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten. |
+
+### Terminology: Naming Systems 
+
+These define identifier and/or code system identities used by systems conforming to this implementation guide.
+
+| | |
+| :--- | :--- |
+| [ MII NS Studie DRKS  ](NamingSystem-mii-ns-studie-drks.md) | Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294. |
+| [ MII NS Studie EudraCT  ](NamingSystem-mii-ns-studie-eudract.md) | Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden. |
+| [ MII NS Studie UTN  ](NamingSystem-mii-ns-studie-utn.md) | Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678. |
 
 ### Example: Example Instances 
 

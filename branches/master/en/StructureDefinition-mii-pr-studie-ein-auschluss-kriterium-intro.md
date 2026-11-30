@@ -11,6 +11,8 @@
 
 This profile describes an inclusion and exclusion criterion within a study in the Medical Informatics Initiative.
 
+**Note on FHIR R6:** The profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as `Group` with `membership = definitional`, which then also takes over the combination logic. A Group can already be referenced via the extension [MII EX Studie Backport Recruitment Eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.html).
+
 
 
 ---

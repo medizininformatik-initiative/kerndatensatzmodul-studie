@@ -453,8 +453,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -618,8 +618,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Beteiligter.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Beteiligter.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -849,8 +849,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Studienleiter.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Studienleiter.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -1091,8 +1091,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Sponsor.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Sponsor.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{

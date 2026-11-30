@@ -270,7 +270,24 @@
       <path value="EvidenceVariable"/>
       <short value="A population, intervention, or exposure definition"/>
       <definition value="The EvidenceVariable resource describes a &quot;PICO&quot; element that knowledge (evidence, assertion, recommendation) is about."/>
-      <comment value="PICO stands for Population (the population within which exposures are being compared), Intervention (the conditional state or exposure state being described for its effect on outcomes), Comparison (the alternative conditional state or alternative exposure state being compared against), and Outcome (the result or effect of the intervention in the population)."/>
+      <comment value="Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt.">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang">
+            <valueCode value="de"/>
+          </extension>
+          <extension url="content">
+            <valueString value="Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt."/>
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang">
+            <valueCode value="en"/>
+          </extension>
+          <extension url="content">
+            <valueString value="This profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as Group with membership = definitional, which then also takes over the combination logic."/>
+          </extension>
+        </extension>
+      </comment>
       <min value="0"/>
       <max value="*"/>
       <base>
@@ -2139,6 +2156,24 @@
   <differential>
     <element id="EvidenceVariable">
       <path value="EvidenceVariable"/>
+      <comment value="Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt.">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang">
+            <valueCode value="de"/>
+          </extension>
+          <extension url="content">
+            <valueString value="Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt."/>
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang">
+            <valueCode value="en"/>
+          </extension>
+          <extension url="content">
+            <valueString value="This profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as Group with membership = definitional, which then also takes over the combination logic."/>
+          </extension>
+        </extension>
+      </comment>
     </element>
     <element id="EvidenceVariable.status">
       <path value="EvidenceVariable.status"/>

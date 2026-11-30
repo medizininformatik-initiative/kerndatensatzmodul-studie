@@ -70,8 +70,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"18.46"}
-    h3,h4,h5,h6{--heading-prefix:"18.46"}</style>
+    <style type="text/css">h2{--heading-prefix:"19.50"}
+    h3,h4,h5,h6{--heading-prefix:"19.50"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -214,6 +214,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -237,6 +239,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
@@ -249,6 +252,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -346,7 +350,7 @@
   "<a href="http://hl7.org/fhir/R4/resource.html#ResearchStudy.language">language</a>" : "de",
   "<a href="http://hl7.org/fhir/R4/domainresource.html#ResearchStudy.text">text</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions",
-    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;de\&quot; lang=\&quot;de\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;German&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: ResearchStudy mii-exa-studie-cohort&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-studie-cohort\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-studie-cohort\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-studie-studie.html\&quot;&gt;MII PR Studie Studie&lt;/a&gt;&lt;/p&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Security Label: &lt;a href=\&quot;http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\&quot;&gt;test health data (Details: ActReason code HTEST = 'test health data')&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport Label&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;value: MII Modul Studie&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport AssociatedParty&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;role: &lt;span title=\&quot;Codes:{http://example.org/fhir/CodeSystem/associated-party-role sponsor}\&quot;&gt;Sponsor&lt;/span&gt;&lt;/li&gt;&lt;li&gt;party: &lt;a href=\&quot;Organization-mii-exa-studie-author.html\&quot;&gt;Organization Example Organization for Author&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Ethikvotum&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;status: genehmigt&lt;/li&gt;&lt;li&gt;kommission: Ethik-Kommission der Medizinischen Fakultät der Universität Leipzig&lt;/li&gt;&lt;li&gt;ethiknummer: 159-12-21052012&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Studienregister&lt;/b&gt;: &lt;a href=\&quot;Library-mii-exa-studie-register.html\&quot;&gt;DRKS - Deutsches Register Klinischer Studien&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Eligibility&lt;/b&gt;: &lt;a href=\&quot;EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.html\&quot;&gt;EvidenceVariable: status = active&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Akronym&lt;/b&gt;: LIFE ADULT&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Rekrutierung&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;rekrutierungsstart: 2009-01-01&lt;/li&gt;&lt;li&gt;rekrutierungsziel: 10000&lt;/li&gt;&lt;li&gt;rekrutierungsstand: 10000&lt;/li&gt;&lt;li&gt;rekrutierungsstand-genauigkeit: good&lt;/li&gt;&lt;li&gt;rekrutierungsstand-datum: 2022-05-28&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Finanzierung&lt;/b&gt;: Deutsches Bundesministerium für Bildung und Forschung (BMBF)&lt;/p&gt;&lt;p&gt;&lt;b&gt;identifier&lt;/b&gt;: &lt;code&gt;https://example.com/fhir/sid/lha&lt;/code&gt;/7Q6PJD8NV3-2&lt;/p&gt;&lt;p&gt;&lt;b&gt;title&lt;/b&gt;: LIFE-Adult-Study&lt;/p&gt;&lt;p&gt;&lt;b&gt;partOf&lt;/b&gt;: &lt;a href=\&quot;ResearchStudy-mii-exa-studie-reference-study.html\&quot;&gt;ResearchStudy Example Reference Study&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Active&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://example.org/fhir/CodeSystem/research-study-category observational}\&quot;&gt;Observational study&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Erwachsene der Stadt Leipzig&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;keyword&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Bevölkerung, Leipzig, Erwachsene&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;description&lt;/b&gt;: &lt;/p&gt;&lt;div&gt;&lt;p&gt;Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.&lt;/p&gt;\n&lt;/div&gt;&lt;h3&gt;Arms&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Name&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;LIFE-Adult-Kohorte&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
+    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;de\&quot; lang=\&quot;de\&quot;&gt;&lt;hr/&gt;&lt;p&gt;&lt;b&gt;German&lt;/b&gt;&lt;/p&gt;&lt;hr/&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: ResearchStudy mii-exa-studie-cohort&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-exa-studie-cohort\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-exa-studie-cohort\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-mii-pr-studie-studie.html\&quot;&gt;MII PR Studie Studie&lt;/a&gt;&lt;/p&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Security Label: &lt;a href=\&quot;http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\&quot;&gt;test health data (Details: ActReason code HTEST = 'test health data')&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport Label&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;value: MII Modul Studie&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport Label&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;value: LIFE ADULT&lt;/li&gt;&lt;li&gt;type: &lt;span title=\&quot;Codes:{http://terminology.hl7.org/CodeSystem/title-type acronym}\&quot;&gt;Acronym&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport AssociatedParty&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;role: &lt;span title=\&quot;Codes:{http://hl7.org/fhir/research-study-party-role sponsor}\&quot;&gt;sponsor&lt;/span&gt;&lt;/li&gt;&lt;li&gt;party: &lt;a href=\&quot;Organization-mii-exa-studie-author.html\&quot;&gt;Organization Example Organization for Author&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport AssociatedParty&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;role: &lt;span title=\&quot;Codes:{http://hl7.org/fhir/research-study-party-role general-contact}\&quot;&gt;general-contact&lt;/span&gt;&lt;/li&gt;&lt;li&gt;party: &lt;a href=\&quot;PractitionerRole-mii-exa-studie-beteiligte-person.html\&quot;&gt;PractitionerRole Doctor&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Ethikvotum&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;status: genehmigt&lt;/li&gt;&lt;li&gt;kommission: Ethik-Kommission der Medizinischen Fakultät der Universität Leipzig&lt;/li&gt;&lt;li&gt;ethiknummer: 159-12-21052012&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Studienregister&lt;/b&gt;: &lt;a href=\&quot;Library-mii-exa-studie-register.html\&quot;&gt;DRKS - Deutsches Register Klinischer Studien&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Backport Recruitment Eligibility&lt;/b&gt;: &lt;a href=\&quot;EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.html\&quot;&gt;EvidenceVariable: status = active&lt;/a&gt;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Rekrutierung&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;rekrutierungsstart: 2009-01-01&lt;/li&gt;&lt;li&gt;rekrutierungsziel: 10000&lt;/li&gt;&lt;li&gt;rekrutierungsstand: 10000&lt;/li&gt;&lt;li&gt;rekrutierungsstand-genauigkeit: good&lt;/li&gt;&lt;li&gt;rekrutierungsstand-datum: 2022-05-28&lt;/li&gt;&lt;/ul&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;MII EX Studie Finanzierung&lt;/b&gt;: Deutsches Bundesministerium für Bildung und Forschung (BMBF)&lt;/p&gt;&lt;p&gt;&lt;b&gt;identifier&lt;/b&gt;: &lt;code&gt;https://example.com/fhir/sid/lha&lt;/code&gt;/7Q6PJD8NV3-2&lt;/p&gt;&lt;p&gt;&lt;b&gt;title&lt;/b&gt;: LIFE-Adult-Study&lt;/p&gt;&lt;p&gt;&lt;b&gt;partOf&lt;/b&gt;: &lt;a href=\&quot;ResearchStudy-mii-exa-studie-reference-study.html\&quot;&gt;ResearchStudy Example Reference Study&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Active&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Codes:{http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl C16084}\&quot;&gt;Observational Study&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;focus&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Erwachsene der Stadt Leipzig&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;keyword&lt;/b&gt;: &lt;span title=\&quot;Codes:\&quot;&gt;Bevölkerung, Leipzig, Erwachsene&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;description&lt;/b&gt;: &lt;/p&gt;&lt;div&gt;&lt;p&gt;Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.&lt;/p&gt;\n&lt;/div&gt;&lt;p&gt;&lt;b&gt;principalInvestigator&lt;/b&gt;: &lt;a href=\&quot;PractitionerRole-mii-exa-studie-beteiligte-person.html\&quot;&gt;PractitionerRole Doctor&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Arms&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Name&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;LIFE-Adult-Kohorte&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
   },
   "<a href="http://hl7.org/fhir/R4/domainresource.html#ResearchStudy.extension">extension</a>" : [
     {
@@ -361,11 +365,31 @@
     {
       "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>" : [
         {
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "value",
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "LIFE ADULT"
+        },
+        {
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "type",
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://terminology.hl7.org/CodeSystem/title-type",
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "acronym"
+              }
+            ]
+          }
+        }
+      ],
+      "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>" : [
+        {
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "role",
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
             "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
               {
-                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://example.org/fhir/CodeSystem/associated-party-role",
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://hl7.org/fhir/research-study-party-role",
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "sponsor"
               }
             ]
@@ -375,6 +399,28 @@
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "party",
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
             <a href="Organization-mii-exa-studie-author.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Organization/mii-exa-studie-author"
+          }
+        }
+      ],
+      "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty"
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>" : [
+        {
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "role",
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://hl7.org/fhir/research-study-party-role",
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "general-contact"
+              }
+            ]
+          }
+        },
+        {
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "party",
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+            <a href="PractitionerRole-mii-exa-studie-beteiligte-person.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "PractitionerRole/mii-exa-studie-beteiligte-person"
           }
         }
       ],
@@ -404,14 +450,10 @@
       }
     },
     {
-      "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility",
+      "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
       "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
         <a href="EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"
       }
-    },
-    {
-      "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-      "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "LIFE ADULT"
     },
     {
       "<a href="http://hl7.org/fhir/R4/datatypes.html#Element#Extension.extension">extension</a>" : [
@@ -421,11 +463,11 @@
         },
         {
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "rekrutierungsziel",
-          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueInteger</a>" : 10000
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueUnsignedInt</a>" : 10000
         },
         {
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "rekrutierungsstand",
-          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueInteger</a>" : 10000
+          "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueUnsignedInt</a>" : 10000
         },
         {
           "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "rekrutierungsstand-genauigkeit",
@@ -460,8 +502,9 @@
     {
       "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
         {
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://example.org/fhir/CodeSystem/research-study-category",
-          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "observational"
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "C16084",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Observational Study"
         }
       ]
     }
@@ -477,6 +520,9 @@
     }
   ],
   "<a href="http://hl7.org/fhir/R4/researchstudy.html#ResearchStudy.description">description</a>" : "Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.",
+  "<a href="http://hl7.org/fhir/R4/researchstudy.html#ResearchStudy.principalInvestigator">principalInvestigator</a>" : {
+    <a href="PractitionerRole-mii-exa-studie-beteiligte-person.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "PractitionerRole/mii-exa-studie-beteiligte-person"
+  },
   "<a href="http://hl7.org/fhir/R4/researchstudy.html#ResearchStudy.arm">arm</a>" : [
     {
       "<a href="http://hl7.org/fhir/R4/researchstudy.html#ResearchStudy.arm.name">name</a>" : "LIFE-Adult-Kohorte"
@@ -512,7 +558,7 @@
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 20:50+0000">2026-09-14</span>
+          Erstellt <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -535,10 +581,23 @@
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

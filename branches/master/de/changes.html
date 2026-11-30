@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -67,8 +68,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"13"}
-    h3,h4,h5,h6{--heading-prefix:"13"}</style>
+    <style type="text/css">h2{--heading-prefix:"14"}
+    h3,h4,h5,h6{--heading-prefix:"14"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -211,6 +212,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -234,6 +237,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
@@ -246,6 +250,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -307,6 +312,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
+
 <!-- markdownlint-disable MD041 -->
 <!-- Deutsche Übersetzung der Standardsprachseite input/pagecontent/changes.md
      — beide Dateien müssen dasselbe aussagen. Struktur aus kerndatensatz-basis
@@ -336,6 +342,53 @@ Dokumentation.</li>
   <li><strong>Abgekündigt</strong> — Artefakte, die noch existieren, aber nicht mehr genutzt
 werden sollen.</li>
   <li><strong>Entfernt</strong> — zurückgezogene Artefakte.</li>
+</ul>
+
+<!-- Ballot-Auflösung 2027 (Branch 2027-ballot-issues). Vor dem Release:
+     Versionsbezeichnung und Datum festlegen, Platzhalter für noch offene
+     Tickets ersetzen. -->
+<h4 id="version-202700-in-vorbereitung">Version 2027.0.0 (in Vorbereitung)</h4>
+
+<p>Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-ballot. Es wurden keine inkompatiblen Änderungen vorgenommen: Abgekündigte Artefakte bleiben erhalten, Canonical-URLs sind unverändert.</p>
+
+<!-- TODO: Änderungen aus noch in Bearbeitung befindlichen Kommentaren hier ergänzen. -->
+
+<h5 id="hinzugefügt">Hinzugefügt</h5>
+
+<ul>
+  <li><strong>Extension MII EX Studie Backport Recruitment Eligibility</strong>: R5-Backport von <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment.eligibility</code> (<code class="language-plaintext highlighter-rouge">Reference(Group | EvidenceVariable)</code>) zur Referenzierung der Ein- und Ausschlusskriterien. Im Profil MII PR Studie Studie als Must Support.</li>
+  <li><strong>NamingSystems für Studienregister</strong>: NamingSystem-Ressourcen für DRKS, UTN und EudraCT unter den bisherigen URLs sowie eine neue Seite <a href="naming-systems.html">NamingSystems</a> mit allen verwendeten Identifier-Systemen, einschließlich ClinicalTrials.gov und CTIS aus HL7 Terminology.</li>
+  <li><strong>Anleitung zu Studienprotokoll und Erhebungszeitpunkten</strong>: Beschreibung der Modellierung mit PlanDefinition (Studienprotokoll) und CarePlan (Probandenplan) nach dem HL7-IG Clinical Study Schedule of Activities. Eigene Profile sind für eine spätere Version vorgesehen.</li>
+</ul>
+
+<h5 id="geändert">Geändert</h5>
+
+<ul>
+  <li><strong>MII PR Studie Studie</strong>:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">ResearchStudy.protocol</code> ist Must Support.</li>
+      <li>Die Studienleitung wird über <code class="language-plaintext highlighter-rouge">ResearchStudy.principalInvestigator</code> referenziert, weitere beteiligte Personen über die Extension AssociatedParty. Die Rolle in der Studie steht in <code class="language-plaintext highlighter-rouge">AssociatedParty.extension:role</code>.</li>
+      <li>Weitere Titel einschließlich des Akronyms werden einheitlich über die Label-Extension abgebildet: öffentlicher Titel <code class="language-plaintext highlighter-rouge">type = plain-language</code>, wissenschaftlicher Titel <code class="language-plaintext highlighter-rouge">type = scientific</code>, Akronym <code class="language-plaintext highlighter-rouge">type = acronym</code>. Hinweis auf die voraussichtliche Aufteilung von <code class="language-plaintext highlighter-rouge">label</code> in FHIR R6.</li>
+      <li>Der Suchparameter <code class="language-plaintext highlighter-rouge">akronym</code> durchsucht die Label-Extension mit <code class="language-plaintext highlighter-rouge">type = acronym</code> und die abgekündigte Akronym-Extension.</li>
+      <li>Kommentar an <code class="language-plaintext highlighter-rouge">ResearchStudy.enrollment</code>: Kriterien sind über die Recruitment-Eligibility-Extension anzugeben.</li>
+      <li>Mapping-Tabelle korrigiert: Sie verwies auf nicht existierende Extensions für öffentlichen und wissenschaftlichen Titel.</li>
+    </ul>
+  </li>
+  <li><strong>Extension MII EX Studie Rekrutierung</strong>: <code class="language-plaintext highlighter-rouge">rekrutierungsziel</code> und <code class="language-plaintext highlighter-rouge">rekrutierungsstand</code> von <code class="language-plaintext highlighter-rouge">integer</code> auf <code class="language-plaintext highlighter-rouge">unsignedInt</code> geändert. Die Entsprechung zu R5 <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment</code> ist dokumentiert.</li>
+  <li><strong>MII PR Studie Rolle beteiligte Person</strong> (bisher „MII PR Studie Beteiligte Person“): Titel und technischer Name angepasst, die Canonical-URL bleibt unverändert. <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code> beschreibt die berufliche Rolle in der Organisation und ist nicht mehr Must Support. Hinweis auf Name und Grad im referenzierten Practitioner, vollständiges Mapping. Tippfehler in der Erklärung zu <code class="language-plaintext highlighter-rouge">PractitionerRole.telecom</code> korrigiert.</li>
+  <li><strong>MII PR Studie EinAuschlussKriterium</strong>: Hinweis auf die voraussichtliche Modellierung von Ein- und Ausschlusskriterien als Group in FHIR R6.</li>
+  <li><strong>Logisches Modell</strong>: Kurzbeschreibung und Definition von <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> präzisiert (organisatorische Zugehörigkeit, abgebildet in <code class="language-plaintext highlighter-rouge">Organization.name</code>). Der Abschnitt zur Organisation wurde von der Seite Profile entfernt, ein Hinweis steht jetzt auf der Seite <a href="logical-models.html">Logische Modelle</a>.</li>
+  <li><strong>ClinicalTrials.gov</strong>: Bevorzugtes Identifier-System ist jetzt <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov/nctid</code> aus HL7 Terminology, bisher <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov</code>.</li>
+  <li><strong>CapabilityStatement</strong>: <code class="language-plaintext highlighter-rouge">format</code> verwendet MIME-Types (<code class="language-plaintext highlighter-rouge">application/fhir+xml</code>, <code class="language-plaintext highlighter-rouge">application/fhir+json</code>).</li>
+  <li><strong>Beispiele</strong>: an die oben genannten Änderungen angepasst, u. a. Rollen-Codes aus <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/research-study-party-role</code> und NCIt-Code für die Studienkategorie.</li>
+</ul>
+
+<h5 id="abgekündigt">Abgekündigt</h5>
+
+<ul>
+  <li><strong>Extension MII EX Studie Eligibility</strong>: ersetzt durch MII EX Studie Backport Recruitment Eligibility. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.</li>
+  <li><strong>Extension MII EX Studie Akronym</strong>: ersetzt durch die Label-Extension mit <code class="language-plaintext highlighter-rouge">type = acronym</code>. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.</li>
+  <li><strong>CodeSystems und ValueSets Associated Party Role und Research Study Category</strong> (<code class="language-plaintext highlighter-rouge">http://example.org/…</code>): zurückgezogen (<code class="language-plaintext highlighter-rouge">status = retired</code>). Für Rollen gilt <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/research-study-party-role</code>, <code class="language-plaintext highlighter-rouge">ResearchStudy.category</code> ist mit Standardterminologien zu kodieren.</li>
 </ul>
 
 <!-- Migrated 2026-08-31 from ImplementationGuide-2027.x.x-DE/MIIIGModulStudie/Release-Notes.page.md (verbatim transfer per
@@ -525,7 +578,7 @@ werden sollen.</li>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 20:50+0000">2026-09-14</span>
+          Erstellt <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -548,10 +601,23 @@ werden sollen.</li>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

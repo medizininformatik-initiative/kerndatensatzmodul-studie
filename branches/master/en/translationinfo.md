@@ -5,7 +5,7 @@
 
 ## Translation Information
 
- This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.html). 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 This guide is **German-language** (default language, "DE First" per the KDS governance §4.4 and the Release-2027 plan); **English** is the translation. Use the language switcher at the top right to change between `/de/` and `/en/`.
 

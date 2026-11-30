@@ -19,9 +19,17 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 > **MII EX Studie Backport Label**
 * value: MII Modul Studie
 
+> **MII EX Studie Backport Label**
+* value: LIFE ADULT
+* type: Acronym
+
 > **MII EX Studie Backport AssociatedParty**
-* role: Sponsor
+* role: sponsor
 * party: [Organization Example Organization for Author](Organization-mii-exa-studie-author.md)
+
+> **MII EX Studie Backport AssociatedParty**
+* role: general-contact
+* party: [PractitionerRole Doctor](PractitionerRole-mii-exa-studie-beteiligte-person.md)
 
 > **MII EX Studie Ethikvotum**
 * status: genehmigt
@@ -30,9 +38,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **MII EX Studie Studienregister**: [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md)
 
-**MII EX Studie Eligibility**: [EvidenceVariable: status = active](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
-
-**MII EX Studie Akronym**: LIFE ADULT
+**MII EX Studie Backport Recruitment Eligibility**: [EvidenceVariable: status = active](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
 
 > **MII EX Studie Rekrutierung**
 * rekrutierungsstart: 2009-01-01
@@ -51,7 +57,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **status**: Active
 
-**category**: Observational study
+**category**: Observational Study
 
 **focus**: Erwachsene der Stadt Leipzig
 
@@ -60,6 +66,8 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 **description**: 
 
 Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.
+
+**principalInvestigator**: [PractitionerRole Doctor](PractitionerRole-mii-exa-studie-beteiligte-person.md)
 
 ### Arms
 
@@ -93,10 +101,26 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
   },
   {
     "extension" : [{
+      "url" : "value",
+      "valueString" : "LIFE ADULT"
+    },
+    {
+      "url" : "type",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/title-type",
+          "code" : "acronym"
+        }]
+      }
+    }],
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
+  },
+  {
+    "extension" : [{
       "url" : "role",
       "valueCodeableConcept" : {
         "coding" : [{
-          "system" : "http://example.org/fhir/CodeSystem/associated-party-role",
+          "system" : "http://hl7.org/fhir/research-study-party-role",
           "code" : "sponsor"
         }]
       }
@@ -105,6 +129,24 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
       "url" : "party",
       "valueReference" : {
         "reference" : "Organization/mii-exa-studie-author"
+      }
+    }],
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty"
+  },
+  {
+    "extension" : [{
+      "url" : "role",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/research-study-party-role",
+          "code" : "general-contact"
+        }]
+      }
+    },
+    {
+      "url" : "party",
+      "valueReference" : {
+        "reference" : "PractitionerRole/mii-exa-studie-beteiligte-person"
       }
     }],
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty"
@@ -131,14 +173,10 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
     }
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility",
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
     "valueReference" : {
       "reference" : "EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"
     }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-    "valueString" : "LIFE ADULT"
   },
   {
     "extension" : [{
@@ -147,11 +185,11 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
     },
     {
       "url" : "rekrutierungsziel",
-      "valueInteger" : 10000
+      "valueUnsignedInt" : 10000
     },
     {
       "url" : "rekrutierungsstand",
-      "valueInteger" : 10000
+      "valueUnsignedInt" : 10000
     },
     {
       "url" : "rekrutierungsstand-genauigkeit",
@@ -178,8 +216,9 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
   "status" : "active",
   "category" : [{
     "coding" : [{
-      "system" : "http://example.org/fhir/CodeSystem/research-study-category",
-      "code" : "observational"
+      "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+      "code" : "C16084",
+      "display" : "Observational Study"
     }]
   }],
   "focus" : [{
@@ -189,6 +228,9 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
     "text" : "Bevölkerung, Leipzig, Erwachsene"
   }],
   "description" : "Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.",
+  "principalInvestigator" : {
+    "reference" : "PractitionerRole/mii-exa-studie-beteiligte-person"
+  },
   "arm" : [{
     "name" : "LIFE-Adult-Kohorte"
   }]

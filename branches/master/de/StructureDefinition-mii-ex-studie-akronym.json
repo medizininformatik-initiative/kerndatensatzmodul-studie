@@ -163,6 +163,10 @@
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+    "valueCode" : "deprecated"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
   "version" : "2027.0.0-ballot",
@@ -207,6 +211,7 @@
       "path" : "Extension",
       "short" : "Extension",
       "definition" : "An Extension",
+      "comment" : "Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label.",
       "min" : 0,
       "max" : "*",
       "base" : {
@@ -365,7 +370,8 @@
   "differential" : {
     "element" : [{
       "id" : "Extension",
-      "path" : "Extension"
+      "path" : "Extension",
+      "comment" : "Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label."
     },
     {
       "id" : "Extension.extension",

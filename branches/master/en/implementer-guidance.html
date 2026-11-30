@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -237,6 +238,8 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <li><a href="value-sets.html">Value Sets</a></li>
       <li><a href="code-systems.html">Code Systems</a></li>
+      <!-- Module-specific (HDB-1122), not part of the TF-KDS standard structure -->
+      <li><a href="naming-systems.html">Naming Systems</a></li>
       <li><a href="examples.html">Examples</a></li>
     </ul>
   </li>
@@ -261,6 +264,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -273,6 +277,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -325,10 +330,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#context-in-the-overall-project--references-to-other-modules" id="markdown-toc-context-in-the-overall-project--references-to-other-modules">Context in the Overall Project / References to Other Modules</a></li>
+  <li><a href="#study-protocol-and-data-collection-time-points" id="markdown-toc-study-protocol-and-data-collection-time-points">Study Protocol and Data Collection Time Points</a></li>
   <li><a href="#references" id="markdown-toc-references">References</a></li>
 </ul>
 
 </div>
+
+<div class="ig-highlight ig-highlight-grey">
+
+  <p>This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found <a href="translationinfo.html">here</a>.</p>
+
+</div>
+
 <!-- markdownlint-disable MD041 -->
 <!-- Source: kerndatensatz-basis input/pagecontent/implementer-guidance.md.
      German mirror: input/translations/de/pagecontent/implementer-guidance.md. -->
@@ -355,6 +368,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <strong>1.</strong>	The information model presented here currently does not address the representation of individual clinical parameters, such as those collected in CRF forms.
 <strong>2.</strong>	The information model presented here currently does not use extended metadata on provenance or quality.
 No further dependencies on other modules are known to the team.</p>
+
+<h3 id="study-protocol-and-data-collection-time-points">Study Protocol and Data Collection Time Points</h3>
+
+<p>The module describes the study, the research subjects and the inclusion and exclusion criteria. To assign collected data (e.g. QuestionnaireResponse, Observation, specimen) to a position in the study schedule, the data collection schedule is needed as well. The following model is intended for this, following the HL7 IG <a href="https://hl7.org/fhir/uv/vulcan-schedule/">Clinical Study Schedule of Activities</a>:</p>
+
+<ul>
+  <li><strong>Study protocol:</strong> <code class="language-plaintext highlighter-rouge">ResearchStudy.protocol</code> (must-support) references a <code class="language-plaintext highlighter-rouge">PlanDefinition</code> with <code class="language-plaintext highlighter-rouge">type = clinical-protocol</code>. Each scheduled time point is an <code class="language-plaintext highlighter-rouge">action</code> with an <code class="language-plaintext highlighter-rouge">action.id</code> that is unique within the PlanDefinition and serves as visit code. The time relation to a reference event (e.g. enrolment, discharge, surgery) is given via <code class="language-plaintext highlighter-rouge">action.relatedAction</code> with <code class="language-plaintext highlighter-rouge">offsetDuration</code>, repetitions via <code class="language-plaintext highlighter-rouge">action.timing[x]</code>. The instrument or activity to be used is given in <code class="language-plaintext highlighter-rouge">action.definition[x]</code> (Questionnaire or ActivityDefinition).</li>
+  <li><strong>Subject plan:</strong> A <code class="language-plaintext highlighter-rouge">CarePlan</code> instantiates the protocol per research subject (<code class="language-plaintext highlighter-rouge">instantiatesCanonical</code> to the PlanDefinition, <code class="language-plaintext highlighter-rouge">subject</code> = Patient). Each time point has an <code class="language-plaintext highlighter-rouge">activity</code> with the visit code in <code class="language-plaintext highlighter-rouge">detail.code</code>, the target window in <code class="language-plaintext highlighter-rouge">detail.scheduled[x]</code> and the result in <code class="language-plaintext highlighter-rouge">outcomeReference</code>.</li>
+  <li><strong>Collected data</strong> reference the subject plan via <code class="language-plaintext highlighter-rouge">basedOn</code>.</li>
+</ul>
+
+<p>Dedicated MII profiles for the study protocol (PlanDefinition) and the subject plan (CarePlan) are planned for a later version of the module and will be aligned with the PRO module (data collection context). Until then, the FHIR base resources are used according to the model above.</p>
 
 <h3 id="references">References</h3>
 
@@ -387,7 +412,7 @@ This draft was created together with representatives from other publicly funded 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Sep 14, 2026 20:50+0000">2026-09-14</span>
+          Generated <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -410,10 +435,23 @@ This draft was created together with representatives from other publicly funded 
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

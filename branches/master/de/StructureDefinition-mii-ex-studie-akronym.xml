@@ -146,6 +146,9 @@
       </telecom>
     </valueContactDetail>
   </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
+    <valueCode value="deprecated"/>
+  </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym"/>
   <version value="2027.0.0-ballot"/>
   <name value="MII_EX_Studie_Akronym"/>
@@ -187,6 +190,7 @@
       <path value="Extension"/>
       <short value="Extension"/>
       <definition value="An Extension"/>
+      <comment value="Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label."/>
       <min value="0"/>
       <max value="*"/>
       <base>
@@ -339,6 +343,7 @@
   <differential>
     <element id="Extension">
       <path value="Extension"/>
+      <comment value="Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label."/>
     </element>
     <element id="Extension.extension">
       <path value="Extension.extension"/>

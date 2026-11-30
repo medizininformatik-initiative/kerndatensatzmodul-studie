@@ -12,7 +12,7 @@
 | Active Stand: 2026-08-31 | *Maschinenlesbarer Name*:SP_MII_Studie_Akronym |
 
  
-Suchparameter für ResearchStudy.extension:Akronym 
+Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym 
 
 
 
@@ -77,7 +77,7 @@ Suchparameter für ResearchStudy.extension:Akronym
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Suchparameter für ResearchStudy.extension:Akronym",
+  "description" : "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -88,7 +88,7 @@ Suchparameter für ResearchStudy.extension:Akronym
   "code" : "akronym",
   "base" : ["ResearchStudy"],
   "type" : "string",
-  "expression" : "ResearchStudy.extension.where(url='https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym').value"
+  "expression" : "ResearchStudy.extension.where(url='http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label').where(extension.where(url='type').value.coding.where(code='acronym').exists()).extension.where(url='value').value | ResearchStudy.extension.where(url='https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym').value"
 }
 
 ```

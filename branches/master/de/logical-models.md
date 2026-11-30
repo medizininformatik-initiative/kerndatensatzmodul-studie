@@ -19,3 +19,9 @@ Es ist zu beachten, dass das Logical Model rein auf die Abbildung der Dateneleme
 
 **Die tabellarische Element-Übersicht (Element-ID und Beschreibung) rendert die Artefakt-Seite des logischen Modells; die frühere FQL-Tabelle zielte auf die nicht (mehr) existierende ext-Space-Canonical `…/fhir/ext/modul-studie/…/LogicalModel/Studie` (Quellbefund, siehe Migrationsbericht).**
 
+### Hinweis zur Organisation (Organization)
+
+Das Modul **Medizinisches Forschungsvorhaben** profiliert die Ressource `Organization` nicht. Organisationen werden mit der FHIR-Basisressource `Organization` abgebildet. Die Wiederverwendung eines Organisations-Profils aus dem MII-Modul Strukturdaten war geplant, wurde aber nicht umgesetzt.
+
+Für das Element `Zugehoerigkeit` der Kontakte im logischen Modell (`Kontakt`, `Beteiligter.Kontakt`, `Studienleiter.Kontakt`, `Sponsor.Kontakt`) gilt: Es bezeichnet die organisatorische Zugehörigkeit (Affiliation) der Kontaktperson, also den Namen der Einrichtung, der sie angehört, und wird in `Organization.name` abgebildet. Bei beteiligten Personen und der Studienleitung erfolgt der Verweis auf die Einrichtung über `PractitionerRole.organization`, siehe die Abbildung beim Profil [MII PR Studie Rolle beteiligte Person](StructureDefinition-mii-pr-studie-beteiligte-person.md).
+

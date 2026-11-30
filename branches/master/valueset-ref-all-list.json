@@ -2,19 +2,19 @@
   "codeSystems" : [{
     "url" : "http://example.org/fhir/ValueSet/associated-party-role",
     "version" : "2027.0.0-ballot",
-    "status" : "active",
+    "status" : "retired",
     "name" : "AssociatedPartyRoleVS",
     "title" : "Associated Party Role",
-    "description" : "Value set of roles that an associated party may have in relation to a research study.",
+    "description" : "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-ValueSet http://hl7.org/fhir/uv/xver/ValueSet/R5-research-study-party-role-for-R4, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.",
     "systems" : ["http://example.org/fhir/CodeSystem/associated-party-role"]
   },
   {
     "url" : "http://example.org/fhir/ValueSet/research-study-category",
     "version" : "2027.0.0-ballot",
-    "status" : "active",
+    "status" : "retired",
     "name" : "ResearchStudyCategoryVS",
     "title" : "Research Study Category",
-    "description" : "Value set of high-level categories describing the type of a research study.",
+    "description" : "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses ValueSet diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.",
     "systems" : ["http://example.org/fhir/CodeSystem/research-study-category"]
   },
   {
@@ -71,8 +71,8 @@
     "sources" : ["2.16.840.1.113883.3.88.12.80.72"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Beteiligte Person",
-    "StructureDefinition-mii-pr-studie-dokument.html" : "MII PR Studie Dokument"
+    "StructureDefinition-mii-pr-studie-dokument.html" : "MII PR Studie Dokument",
+    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Rolle beteiligte Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/common-tags",
@@ -128,7 +128,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.512"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Beteiligte Person"
+    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Rolle beteiligte Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/definition-topic",
@@ -142,8 +142,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.794"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
+    "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/document-classcodes",
@@ -227,9 +227,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie",
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
     "StructureDefinition-mii-pr-studie-proband.html" : "MII PR Studie Proband",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -243,9 +243,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie",
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
     "StructureDefinition-mii-pr-studie-proband.html" : "MII PR Studie Proband",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/jurisdiction",
@@ -261,9 +261,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.48"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie",
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
     "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -277,13 +277,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie",
-    "StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html" : "MII PR Studie Studieneinschluss Anfrage",
-    "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium",
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
     "StructureDefinition-mii-pr-studie-proband.html" : "MII PR Studie Proband",
-    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Beteiligte Person",
+    "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium",
     "StructureDefinition-mii-pr-studie-dokument.html" : "MII PR Studie Dokument",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-studie.html" : "MII PR Studie Studie",
+    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Rolle beteiligte Person",
+    "StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html" : "MII PR Studie Studieneinschluss Anfrage"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/library-type",
@@ -325,8 +325,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1024"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-dokument.html" : "MII PR Studie Dokument",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
+    "StructureDefinition-mii-pr-studie-dokument.html" : "MII PR Studie Dokument"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/participant-role",
@@ -355,7 +355,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.439"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Beteiligte Person"
+    "StructureDefinition-mii-pr-studie-beteiligte-person.html" : "MII PR Studie Rolle beteiligte Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/procedure-code",
@@ -397,8 +397,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.3"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium",
-    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
+    "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register",
+    "StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html" : "MII PR Studie EinAuschlussKriterium"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/quantity-comparator",
