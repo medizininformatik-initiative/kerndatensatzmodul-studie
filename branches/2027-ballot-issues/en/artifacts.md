@@ -102,6 +102,16 @@ These define new code systems used by systems conforming to this implementation 
 | [ Associated Party Role Code System  ](CodeSystem-associated-party-role-cs.md) | Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-CodeSystem http://hl7.org/fhir/research-study-party-role, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten. |
 | [ Research Study Category Code System  ](CodeSystem-research-study-category-cs.md) | Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses CodeSystem diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten. |
 
+### Terminology: Naming Systems 
+
+These define identifier and/or code system identities used by systems conforming to this implementation guide.
+
+| | |
+| :--- | :--- |
+| [ MII NS Studie DRKS  ](NamingSystem-mii-ns-studie-drks.md) | Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294. |
+| [ MII NS Studie EudraCT  ](NamingSystem-mii-ns-studie-eudract.md) | Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden. |
+| [ MII NS Studie UTN  ](NamingSystem-mii-ns-studie-utn.md) | Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678. |
+
 ### Example: Example Instances 
 
 These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.

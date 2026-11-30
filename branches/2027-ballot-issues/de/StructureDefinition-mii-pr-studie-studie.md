@@ -41,14 +41,7 @@ Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative.
 
 **NamingSystems**
 
-Für folgende Studienregister werden bereits Preferred URLs für die dazugehörigen NamingSystems definiert:
-
-| | |
-| :--- | :--- |
-| clinicaltrials.gov | https://clinicaltrials.gov |
-| Deutsches Register Klinischer Studien (DRKS) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks |
-| Universal Trial Number (UTN) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn |
-| EudraCT | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract |
+Die für `ResearchStudy.identifier` zu verwendenden Identifier-Systeme der Studienregister (ClinicalTrials.gov, DRKS, UTN, EudraCT) sind zentral auf der Seite [NamingSystems](naming-systems.md) zusammengestellt.
 
 -------
 

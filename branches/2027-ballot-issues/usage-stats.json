@@ -497,6 +497,12 @@
       "Bundle.entry.resource.characteristic",
       "EvidenceVariable.characteristic"
     ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url": [
+      "NamingSystem"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version": [
+      "NamingSystem"
+    ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty": [
       "Bundle.entry.resource",
       "ResearchStudy"
@@ -636,6 +642,7 @@
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
+      "NamingSystem.description",
       "StructureDefinition.description",
       "StructureDefinition.differential.element.comment",
       "StructureDefinition.differential.element.definition",

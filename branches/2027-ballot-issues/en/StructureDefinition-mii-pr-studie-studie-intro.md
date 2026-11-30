@@ -32,14 +32,7 @@ This profile describes a study in the Medical Informatics Initiative.
 
 **NamingSystems**
 
-Preferred URLs for the associated NamingSystems have already been defined for the following study registries:
-
-| Registry | URL |
-|----------|-----|
-| clinicaltrials.gov | https://clinicaltrials.gov |
-| German Clinical Trials Register (DRKS) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks |
-| Universal Trial Number (UTN) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn |
-| EudraCT | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract |
+The identifier systems of the study registries to be used for `ResearchStudy.identifier` (ClinicalTrials.gov, DRKS, UTN, EudraCT) are compiled centrally on the page [Naming Systems](naming-systems.html).
 
 ---
 

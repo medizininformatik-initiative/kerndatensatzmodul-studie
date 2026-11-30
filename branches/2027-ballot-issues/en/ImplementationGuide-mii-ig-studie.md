@@ -1999,6 +1999,54 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-mii-ns-studie-drks.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/mii-ns-studie-drks"
+      },
+      "name" : "MII NS Studie DRKS",
+      "description" : "Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-mii-ns-studie-eudract.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/mii-ns-studie-eudract"
+      },
+      "name" : "MII NS Studie EudraCT",
+      "description" : "Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-mii-ns-studie-utn.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/mii-ns-studie-utn"
+      },
+      "name" : "MII NS Studie UTN",
+      "description" : "Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
       },
       {
@@ -2822,6 +2870,28 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
             {
               "url" : "content",
               "valueString" : "Code Systems"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        },
+        "generation" : "markdown"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
+          "valueUrl" : "naming-systems.html"
+        }],
+        "nameUrl" : "naming-systems.html",
+        "title" : "NamingSystems",
+        "_title" : {
+          "extension" : [{
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Naming Systems"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]

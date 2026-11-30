@@ -104,6 +104,27 @@
   "name" : "DRKS - Deutsches Register Klinischer Studien"
 },
 {
+  "id" : "mii-ns-studie-drks",
+  "type" : "NamingSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-drks",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_NS_Studie_DRKS"
+},
+{
+  "id" : "mii-ns-studie-eudract",
+  "type" : "NamingSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-eudract",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_NS_Studie_EudraCT"
+},
+{
+  "id" : "mii-ns-studie-utn",
+  "type" : "NamingSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-utn",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_NS_Studie_UTN"
+},
+{
   "id" : "DocumentReference-size",
   "type" : "SearchParameter",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/DocumentReference-size",

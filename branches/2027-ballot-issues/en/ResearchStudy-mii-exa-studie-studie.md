@@ -42,7 +42,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 * kommission: Ethik-Kommission der Otto-von-Guericke-Universität an der Medizinischen Fakultät und am Universitätsklinikum Magdeburg A.ö.R.
 * ethiknummer: Az.: 83/18
 
-**identifier**: `https://example.com/fhir/sid/drks`/DRKS00031294
+**identifier**: [MII_NS_Studie_DRKS](NamingSystem-mii-ns-studie-drks.md)/DRKS00031294
 
 **title**: Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue
 
@@ -165,7 +165,7 @@ Diese Studie untersucht den Einfluss repetitiver anodaler Gleichstromstimulation
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-ethikvotum"
   }],
   "identifier" : [{
-    "system" : "https://example.com/fhir/sid/drks",
+    "system" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks",
     "value" : "DRKS00031294"
   }],
   "title" : "Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue",

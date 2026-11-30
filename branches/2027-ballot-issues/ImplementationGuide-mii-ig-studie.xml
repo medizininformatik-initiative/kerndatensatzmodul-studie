@@ -1419,6 +1419,39 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/mii-ns-studie-drks"/>
+      </reference>
+      <name value="MII NS Studie DRKS"/>
+      <description value="Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/mii-ns-studie-eudract"/>
+      </reference>
+      <name value="MII NS Studie EudraCT"/>
+      <description value="Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/mii-ns-studie-utn"/>
+      </reference>
+      <name value="MII NS Studie UTN"/>
+      <description value="Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
@@ -2004,6 +2037,23 @@
             </extension>
             <extension url="content">
               <valueString value="Code Systems"/>
+            </extension>
+          </extension>
+        </title>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
+          <valueUrl value="naming-systems.html"/>
+        </extension>
+        <nameUrl value="naming-systems.html"/>
+        <title value="NamingSystems">
+          <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+            <extension url="lang">
+              <valueCode value="en"/>
+            </extension>
+            <extension url="content">
+              <valueString value="Naming Systems"/>
             </extension>
           </extension>
         </title>
