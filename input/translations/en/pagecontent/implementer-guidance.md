@@ -25,6 +25,16 @@ In the module description characterizing the Medical Research Project module (se
 **2.**	The information model presented here currently does not use extended metadata on provenance or quality.
 No further dependencies on other modules are known to the team.
 
+### Study Protocol and Data Collection Time Points
+
+The module describes the study, the research subjects and the inclusion and exclusion criteria. To assign collected data (e.g. QuestionnaireResponse, Observation, specimen) to a position in the study schedule, the data collection schedule is needed as well. The following model is intended for this, following the HL7 IG [Clinical Study Schedule of Activities](https://hl7.org/fhir/uv/vulcan-schedule/):
+
+* **Study protocol:** `ResearchStudy.protocol` (must-support) references a `PlanDefinition` with `type = clinical-protocol`. Each scheduled time point is an `action` with an `action.id` that is unique within the PlanDefinition and serves as visit code. The time relation to a reference event (e.g. enrolment, discharge, surgery) is given via `action.relatedAction` with `offsetDuration`, repetitions via `action.timing[x]`. The instrument or activity to be used is given in `action.definition[x]` (Questionnaire or ActivityDefinition).
+* **Subject plan:** A `CarePlan` instantiates the protocol per research subject (`instantiatesCanonical` to the PlanDefinition, `subject` = Patient). Each time point has an `activity` with the visit code in `detail.code`, the target window in `detail.scheduled[x]` and the result in `outcomeReference`.
+* **Collected data** reference the subject plan via `basedOn`.
+
+Dedicated MII profiles for the study protocol (PlanDefinition) and the subject plan (CarePlan) are planned for a later version of the module and will be aligned with the PRO module (data collection context). Until then, the FHIR base resources are used according to the model above.
+
 ### References
 
 This version was discussed together with representatives of the [German Research Data Portal for Health](https://forschen-fuer-gesundheit.de/ "FDGP") (FDPG).

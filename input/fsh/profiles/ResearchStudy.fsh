@@ -54,6 +54,16 @@ Description: "Dieses Profil beschreibt eine Studie in der Medizininformatik-Init
 * partOf ^definition = "Eine größere Forschungsstudie, von der diese spezielle Studie ein Bestandteil oder ein Schritt ist."
 * insert Translation(partOf ^definition, de, Eine größere Forschungsstudie\, von der diese spezielle Studie ein Bestandteil oder ein Schritt ist.)
 * insert Translation(partOf ^definition, en, A larger research study of which this particular study is a component or step.)
+* protocol MS
+* protocol ^short = "Studienprotokoll mit dem Erhebungsplan der Studie."
+* insert Translation(protocol ^short, de, Studienprotokoll mit dem Erhebungsplan der Studie.)
+* insert Translation(protocol ^short, en, Study protocol containing the data collection schedule of the study.)
+* protocol ^definition = "Verweis auf das Studienprotokoll als PlanDefinition, das die protokollierten Zeitpunkte der Datenerhebung beschreibt, z. B. Befragungen, Untersuchungen und Follow-ups relativ zu einem Referenzereignis."
+* insert Translation(protocol ^definition, de, Verweis auf das Studienprotokoll als PlanDefinition\, das die protokollierten Zeitpunkte der Datenerhebung beschreibt\, z. B. Befragungen\, Untersuchungen und Follow-ups relativ zu einem Referenzereignis.)
+* insert Translation(protocol ^definition, en, Reference to the study protocol as PlanDefinition describing the scheduled data collection time points\, e.g. questionnaires\, examinations and follow-ups relative to a reference event.)
+* protocol ^comment = "Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen."
+* insert Translation(protocol ^comment, de, Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol\, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode\, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen.)
+* insert Translation(protocol ^comment, en, The modelling follows the HL7 IG Clinical Study Schedule of Activities: PlanDefinition with type = clinical-protocol\, one action per time point with a unique action.id as visit code\, time relation via action.relatedAction. See Guidance for Implementers. A dedicated MII profile for the study protocol is planned for a later version.)
 * extension MS
 * extension contains MII_EX_Studie_Backport_Label named Label 0..* MS
 * extension[MII_EX_Studie_Backport_Label] ^short = "Label"
