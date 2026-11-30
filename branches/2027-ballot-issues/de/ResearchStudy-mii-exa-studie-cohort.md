@@ -19,6 +19,10 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 > **MII EX Studie Backport Label**
 * value: MII Modul Studie
 
+> **MII EX Studie Backport Label**
+* value: LIFE ADULT
+* type: Acronym
+
 > **MII EX Studie Backport AssociatedParty**
 * role: sponsor
 * party: [Organization Example Organization for Author](Organization-mii-exa-studie-author.md)
@@ -35,8 +39,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 **MII EX Studie Studienregister**: [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md)
 
 **MII EX Studie Backport Recruitment Eligibility**: [EvidenceVariable: status = active](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
-
-**MII EX Studie Akronym**: LIFE ADULT
 
 > **MII EX Studie Rekrutierung**
 * rekrutierungsstart: 2009-01-01
@@ -94,6 +96,22 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
     "extension" : [{
       "url" : "value",
       "valueString" : "MII Modul Studie"
+    }],
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
+  },
+  {
+    "extension" : [{
+      "url" : "value",
+      "valueString" : "LIFE ADULT"
+    },
+    {
+      "url" : "type",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/title-type",
+          "code" : "acronym"
+        }]
+      }
     }],
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
   },
@@ -159,10 +177,6 @@ Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Koho
     "valueReference" : {
       "reference" : "EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"
     }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-    "valueString" : "LIFE ADULT"
   },
   {
     "extension" : [{

@@ -15,7 +15,7 @@ Diese Seite listet die FHIR-Extensions, die das Modul **Medizinisches Forschungs
 | :--- | :--- | :--- |
 | [MII EX Studie Studienregister](StructureDefinition-mii-ex-studie-studienregister.md) | ResearchStudy | Referenzierung des Studienregisters, in dem das Forschungsvorhaben registriert ist. |
 | [MII EX Studie Eligibility](StructureDefinition-mii-ex-studie-eligibility.md) | ResearchStudy | **Abgekündigt**, bleibt nur aus Kompatibilitätsgründen erhalten. Stattdessen MII EX Studie Backport Recruitment Eligibility verwenden. Referenzierung der Ein- und Ausschlusskriterien des Forschungsvorhabens. |
-| [MII EX Studie Akronym](StructureDefinition-mii-ex-studie-akronym.md) | ResearchStudy | Angabe des Akronyms eines Forschungsvorhabens. |
+| [MII EX Studie Akronym](StructureDefinition-mii-ex-studie-akronym.md) | ResearchStudy | **Abgekündigt**, bleibt nur aus Kompatibilitätsgründen erhalten. Stattdessen MII EX Studie Backport Label mit`type = acronym`verwenden. Angabe des Akronyms eines Forschungsvorhabens. |
 | [MII EX Studie Rekrutierung](StructureDefinition-mii-ex-studie-rekrutierung.md) | ResearchStudy | Abbildung des Rekrutierungsstands eines Forschungsvorhabens mit Stand, Ziel, Start und Genauigkeit der Angaben. |
 | [MII EX Studie Finanzierung](StructureDefinition-mii-ex-studie-finanzierung.md) | ResearchStudy | Angabe der Finanzierung eines Forschungsvorhabens. |
 | [MII EX Studie Ethikvotum](StructureDefinition-mii-ex-studie-ethikvotum.md) | ResearchStudy | Abbildung des Ethikvotums eines Forschungsvorhabens mit Status, Ethikkommission und Bearbeitungsnummer. |

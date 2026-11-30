@@ -713,7 +713,7 @@ defined. Cross-module search parameters are defined by the Meta module.</p>
 
     <p><code class="language-plaintext highlighter-rouge">GET [base]/ResearchStudy?akronym=LIFE ADULT</code></p>
 
-    <p>Usage notes: Further information on searching for "ResearchStudy.extension:Akronym" can be found in the <a href="http://hl7.org/fhir/R4/search.html#string">FHIR base specification - section "string"</a>.</p>
+    <p>Usage notes: The search parameter searches the acronym in "ResearchStudy.extension:Label" with <code class="language-plaintext highlighter-rouge">type = acronym</code> as well as in the deprecated "ResearchStudy.extension:Akronym". Further information on searching for strings can be found in the <a href="http://hl7.org/fhir/R4/search.html#string">FHIR base specification - section "string"</a>.</p>
   </li>
   <li>
     <p>The search parameter "finanzierung" MUST be supported:</p>
@@ -954,7 +954,7 @@ defined. Cross-module search parameters are defined by the Meta module.</p>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 13:48+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 14:47+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

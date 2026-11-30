@@ -2380,7 +2380,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "SearchParameter/ResearchStudy-akronym"
       },
       "name" : "ResearchStudy-akronym",
-      "description" : "Suchparameter für ResearchStudy.extension:Akronym",
+      "description" : "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym",
       "exampleBoolean" : false
     },
     {

@@ -242,12 +242,25 @@
           </extension>
           <extension url="type">
             <valueCodeableConcept>
-              <text value="Öffentlicher Titel"/>
+              <coding>
+                <system value="http://terminology.hl7.org/CodeSystem/title-type"/>
+                <code value="plain-language"/>
+              </coding>
             </valueCodeableConcept>
           </extension>
         </extension>
-        <extension url="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym">
-          <valueString value="tDCS"/>
+        <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label">
+          <extension url="value">
+            <valueString value="tDCS"/>
+          </extension>
+          <extension url="type">
+            <valueCodeableConcept>
+              <coding>
+                <system value="http://terminology.hl7.org/CodeSystem/title-type"/>
+                <code value="acronym"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
         </extension>
         <extension url="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung">
           <extension url="rekrutierungsstart">
@@ -332,6 +345,19 @@
             <valueString value="MII Modul Studie"/>
           </extension>
         </extension>
+        <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label">
+          <extension url="value">
+            <valueString value="LIFE ADULT"/>
+          </extension>
+          <extension url="type">
+            <valueCodeableConcept>
+              <coding>
+                <system value="http://terminology.hl7.org/CodeSystem/title-type"/>
+                <code value="acronym"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+        </extension>
         <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty">
           <extension url="role">
             <valueCodeableConcept>
@@ -382,9 +408,6 @@
           <valueReference>
             <reference value="EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"/>
           </valueReference>
-        </extension>
-        <extension url="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym">
-          <valueString value="LIFE ADULT"/>
         </extension>
         <extension url="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung">
           <extension url="rekrutierungsstart">
@@ -545,7 +568,7 @@
         </meta>
         <language value="en"/>
         <text>
-          <status value="extensions"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><a name="Library_mii-exa-studie-register"> </a><p><b style="color: maroon">Exception parsing generated Narrative (see /tmp/liquid-e246fb76-87a5-4e4f-b88b-3ca79d25d432.html): unexpected non-end of element null::a  at line 105 column 50</b></p></div>
+          <status value="extensions"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><a name="Library_mii-exa-studie-register"> </a><p><b style="color: maroon">Exception parsing generated Narrative (see /tmp/liquid-6c8a6370-9601-4266-bf76-ca46e15396a8.html): unexpected non-end of element null::a  at line 105 column 50</b></p></div>
         </text>
         <identifier>
           <system value="https://example.com/fhir/sid/drks"/>

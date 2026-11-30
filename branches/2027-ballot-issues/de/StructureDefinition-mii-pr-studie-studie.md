@@ -59,9 +59,9 @@ Für folgende Studienregister werden bereits Preferred URLs für die dazugehöri
 | ResearchStudy.title | Forschungsvorhaben.Titel |
 | ResearchStudy.focus | Forschungsvorhaben.Studienfokus |
 | ResearchStudy.keyword | Forschungsvorhaben.Schlagwort |
-| ResearchStudy.extension:OeffentlicherTitel | Forschungsvorhaben.Titel.OeffentlicherTitel |
-| ResearchStudy.extension:WissenschaftlicherTitel | Forschungsvorhaben.Titel.WissenschaftlicherTitel |
-| ResearchStudy.extension:Akronym | Forschungsvorhaben.Titel.Akronym |
+| ResearchStudy.extension:Label (type = plain-language) | Forschungsvorhaben.Titel.OeffentlicherTitel |
+| ResearchStudy.extension:Label (type = scientific) | Forschungsvorhaben.Titel.WissenschaftlicherTitel |
+| ResearchStudy.extension:Label (type = acronym) | Forschungsvorhaben.Titel.Akronym |
 | ResearchStudy.extension:Rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
 | ResearchStudy.arm.name | Forschungsvorhaben.Studiendesign.Studienarm.Name |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Studientyp |
@@ -120,7 +120,7 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 
 ** Summary **
 
-Must-Support: 22 elements
+Must-Support: 21 elements
 
 **Extensions**
 
@@ -156,7 +156,7 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 
 ** Summary **
 
-Must-Support: 22 elements
+Must-Support: 21 elements
 
 **Extensions**
 
@@ -511,6 +511,31 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "comment" : "Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens, z. B. den öffentlichen Titel mit type = plain-language, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt, u. a. acronym, layTitle, officialTitle und shortTitle.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens, z. B. den öffentlichen Titel mit type = plain-language, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt, u. a. acronym, layTitle, officialTitle und shortTitle."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "For all further titles and designations of the research study, e.g. the public title with type = plain-language, the scientific title with type = scientific and the acronym with type = acronym. Note: in FHIR R6, ResearchStudy.label is expected to be split into separate elements, including acronym, layTitle, officialTitle and shortTitle."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -834,9 +859,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
     },
     {
       "id" : "ResearchStudy.extension:Akronym",
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+        "valueCode" : "deprecated"
+      }],
       "path" : "ResearchStudy.extension",
       "sliceName" : "Akronym",
-      "short" : "Akronym",
+      "short" : "Akronym (abgekündigt)",
       "_short" : {
         "extension" : [{
           "extension" : [{
@@ -845,7 +874,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "MII EX Studie Akronym"
+            "valueString" : "MII EX Studie Akronym - abgekündigt"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -856,12 +885,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "MII EX Studie Akronym"
+            "valueString" : "MII EX Studie Akronym - deprecated"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Optionales Erweiterungselement – in allen Ressourcen vorhanden.",
+      "definition" : "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -870,7 +899,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "Optionales Erweiterungselement – in allen Ressourcen vorhanden."
+            "valueString" : "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -881,7 +910,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "Optional Extension Element - found in all resources."
+            "valueString" : "Deprecated: retained for compatibility only. New data should give the acronym in extension:Label with type = acronym."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -891,8 +920,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       "type" : [{
         "code" : "Extension",
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym"]
-      }],
-      "mustSupport" : true
+      }]
     },
     {
       "id" : "ResearchStudy.extension:Rekrutierung",

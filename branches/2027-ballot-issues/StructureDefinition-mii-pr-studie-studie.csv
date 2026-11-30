@@ -27,7 +27,7 @@ anonymous resourcescontained resources","",0,*,"","","","Resource {[]} {[]}
 ","",,"open","DomainResource.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "ResearchStudy.extension:Label","ResearchStudy.extension","Label","","",0,*,"Y","","","Extension {[CanonicalType[http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label]]} {[]}
-","Label","Optionales Erweiterungselement – in allen Ressourcen vorhanden.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
+","Label","Optionales Erweiterungselement – in allen Ressourcen vorhanden.","Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens, z. B. den öffentlichen Titel mit type = plain-language, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt, u. a. acronym, layTitle, officialTitle und shortTitle.","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "ResearchStudy.extension:AssociatedParty","ResearchStudy.extension","AssociatedParty","","",0,*,"Y","","","Extension {[CanonicalType[http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty]]} {[]}
@@ -50,8 +50,8 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 ","Eligibility (abgekündigt)","Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist stattdessen extension:RecruitmentEligibility zu verwenden.","Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist stattdessen MII EX Studie Backport Recruitment Eligibility zu verwenden, der R5-Backport von ResearchStudy.recruitment.eligibility.","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
-"ResearchStudy.extension:Akronym","ResearchStudy.extension","Akronym","","",0,1,"Y","","","Extension {[CanonicalType[https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym]]} {[]}
-","Akronym","Optionales Erweiterungselement – in allen Ressourcen vorhanden.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
+"ResearchStudy.extension:Akronym","ResearchStudy.extension","Akronym","","",0,1,"","","","Extension {[CanonicalType[https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym]]} {[]}
+","Akronym (abgekündigt)","Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben.","Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label.","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "ResearchStudy.extension:Rekrutierung","ResearchStudy.extension","Rekrutierung","","",0,1,"Y","","","Extension {[CanonicalType[https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung]]} {[]}

@@ -22,9 +22,11 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 > **MII EX Studie Backport Label**
 * value: Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue
-* type: Öffentlicher Titel
+* type: Plain language title
 
-**MII EX Studie Akronym**: tDCS
+> **MII EX Studie Backport Label**
+* value: tDCS
+* type: Acronym
 
 > **MII EX Studie Rekrutierung**
 * rekrutierungsstart: 2023-01-12
@@ -96,14 +98,29 @@ Diese Studie untersucht den Einfluss repetitiver anodaler Gleichstromstimulation
     {
       "url" : "type",
       "valueCodeableConcept" : {
-        "text" : "Öffentlicher Titel"
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/title-type",
+          "code" : "plain-language"
+        }]
       }
     }],
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-    "valueString" : "tDCS"
+    "extension" : [{
+      "url" : "value",
+      "valueString" : "tDCS"
+    },
+    {
+      "url" : "type",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/title-type",
+          "code" : "acronym"
+        }]
+      }
+    }],
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
   },
   {
     "extension" : [{

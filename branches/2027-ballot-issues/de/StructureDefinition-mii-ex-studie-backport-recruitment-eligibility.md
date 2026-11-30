@@ -233,7 +233,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
   "title" : "MII EX Studie Backport Recruitment Eligibility",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T13:48:33+00:00",
+  "date" : "2026-11-30T14:47:19+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

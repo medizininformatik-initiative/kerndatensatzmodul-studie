@@ -2378,7 +2378,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "SearchParameter/ResearchStudy-akronym"
       },
       "name" : "ResearchStudy-akronym",
-      "description" : "Suchparameter für ResearchStudy.extension:Akronym",
+      "description" : "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym",
       "exampleBoolean" : false
     },
     {
