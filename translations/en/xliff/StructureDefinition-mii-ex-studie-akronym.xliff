@@ -31,6 +31,13 @@
         <source>NUM-DIZ</source>
         <target>NUM-DIZ</target>
       </trans-unit>
+      <trans-unit id="StructureDefinition-mii-ex-studie-akronym" resname="StructureDefinition.element.Extension/comment">
+             <notes>
+               <note id="n1">Explanatory notes and implementation guidance about the data element, including notes about how to use the data properly, exceptions to proper use, etc. (Note: The text you are reading is specified in ElementDefinition.comment).</note>
+             </notes>
+        <source>Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label.</source>
+        <target>Deprecated: this extension is retained for compatibility only. New data should give the acronym via MII EX Studie Backport Label with type = acronym, the R5 backport of ResearchStudy.label.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

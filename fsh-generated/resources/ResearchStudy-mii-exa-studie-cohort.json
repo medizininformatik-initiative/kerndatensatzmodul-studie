@@ -26,6 +26,26 @@
     {
       "extension": [
         {
+          "url": "value",
+          "valueString": "LIFE ADULT"
+        },
+        {
+          "url": "type",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "acronym",
+                "system": "http://terminology.hl7.org/CodeSystem/title-type"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
+    },
+    {
+      "extension": [
+        {
           "url": "role",
           "valueCodeableConcept": {
             "coding": [
@@ -95,10 +115,6 @@
       "valueReference": {
         "reference": "EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"
       }
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-      "valueString": "LIFE ADULT"
     },
     {
       "extension": [

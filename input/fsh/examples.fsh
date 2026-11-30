@@ -111,7 +111,9 @@ Usage: #example
 * keyword.text = "Bevölkerung, Leipzig, Erwachsene"
 * description = "Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden."
 * arm.name = "LIFE-Adult-Kohorte"
-* extension[Label].extension[value].valueString = "MII Modul Studie"
+* extension[Label][0].extension[value].valueString = "MII Modul Studie"
+* extension[Label][+].extension[value].valueString = "LIFE ADULT"
+* extension[Label][=].extension[type].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/title-type#acronym
 * principalInvestigator = Reference(PractitionerRole/mii-exa-studie-beteiligte-person)
 * extension[AssociatedParty][0].extension[role].valueCodeableConcept = http://hl7.org/fhir/research-study-party-role#sponsor
 * extension[AssociatedParty][0].extension[party].valueReference = Reference(Organization/mii-exa-studie-author)
@@ -122,7 +124,6 @@ Usage: #example
 * extension[Ethikvotum].extension[ethiknummer].valueString = "159-12-21052012"
 * extension[Studienregister].valueReference = Reference(mii-exa-studie-register)
 * extension[RecruitmentEligibility].valueReference = Reference(mii-exa-studie-ein-auschluss-kriterium)
-* extension[Akronym].valueString = "LIFE ADULT"
 * extension[Rekrutierung].extension[rekrutierungsstart].valueDate = "2009-01-01"
 * extension[Rekrutierung].extension[rekrutierungsziel].valueUnsignedInt = 10000
 * extension[Rekrutierung].extension[rekrutierungsstand].valueUnsignedInt = 10000

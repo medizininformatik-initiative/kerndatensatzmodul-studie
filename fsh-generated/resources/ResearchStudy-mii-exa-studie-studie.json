@@ -43,15 +43,36 @@
         {
           "url": "type",
           "valueCodeableConcept": {
-            "text": "Öffentlicher Titel"
+            "coding": [
+              {
+                "code": "plain-language",
+                "system": "http://terminology.hl7.org/CodeSystem/title-type"
+              }
+            ]
           }
         }
       ],
       "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
     },
     {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-      "valueString": "tDCS"
+      "extension": [
+        {
+          "url": "value",
+          "valueString": "tDCS"
+        },
+        {
+          "url": "type",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "acronym",
+                "system": "http://terminology.hl7.org/CodeSystem/title-type"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
     },
     {
       "extension": [

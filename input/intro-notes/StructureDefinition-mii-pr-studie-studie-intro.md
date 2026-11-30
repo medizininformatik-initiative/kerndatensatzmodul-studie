@@ -49,9 +49,9 @@ Für folgende Studienregister werden bereits Preferred URLs für die dazugehöri
 | ResearchStudy.title |  Forschungsvorhaben.Titel  |
 | ResearchStudy.focus |  Forschungsvorhaben.Studienfokus |
 | ResearchStudy.keyword |  Forschungsvorhaben.Schlagwort |
-| ResearchStudy.extension:OeffentlicherTitel |  Forschungsvorhaben.Titel.OeffentlicherTitel |
-| ResearchStudy.extension:WissenschaftlicherTitel |  Forschungsvorhaben.Titel.WissenschaftlicherTitel |
-| ResearchStudy.extension:Akronym |  Forschungsvorhaben.Titel.Akronym |
+| ResearchStudy.extension:Label (type = plain-language) |  Forschungsvorhaben.Titel.OeffentlicherTitel |
+| ResearchStudy.extension:Label (type = scientific) |  Forschungsvorhaben.Titel.WissenschaftlicherTitel |
+| ResearchStudy.extension:Label (type = acronym) |  Forschungsvorhaben.Titel.Akronym |
 | ResearchStudy.extension:Rekrutierungsstart |  Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
 | ResearchStudy.arm.name |  Forschungsvorhaben.Studiendesign.Studienarm.Name |
 | ResearchStudy.category |  Forschungsvorhaben.Studiendesign.Studientyp |

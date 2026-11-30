@@ -62,6 +62,9 @@ Description: "Dieses Profil beschreibt eine Studie in der Medizininformatik-Init
 * extension[MII_EX_Studie_Backport_Label] ^definition = "Optionales Erweiterungselement – in allen Ressourcen vorhanden."
 * insert Translation(extension[MII_EX_Studie_Backport_Label] ^definition, de, Optionales Erweiterungselement – in allen Ressourcen vorhanden.)
 * insert Translation(extension[MII_EX_Studie_Backport_Label] ^definition, en, Optional Extension Element - found in all resources.)
+* extension[MII_EX_Studie_Backport_Label] ^comment = "Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens, z. B. den öffentlichen Titel mit type = plain-language, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt, u. a. acronym, layTitle, officialTitle und shortTitle."
+* insert Translation(extension[MII_EX_Studie_Backport_Label] ^comment, de, Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens\, z. B. den öffentlichen Titel mit type = plain-language\, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt\, u. a. acronym\, layTitle\, officialTitle und shortTitle.)
+* insert Translation(extension[MII_EX_Studie_Backport_Label] ^comment, en, For all further titles and designations of the research study\, e.g. the public title with type = plain-language\, the scientific title with type = scientific and the acronym with type = acronym. Note: in FHIR R6\, ResearchStudy.label is expected to be split into separate elements\, including acronym\, layTitle\, officialTitle and shortTitle.)
 * extension contains MII_EX_Studie_Backport_AssociatedParty named AssociatedParty 0..* MS
 * extension[MII_EX_Studie_Backport_AssociatedParty] ^short = "AssociatedParty"
 * insert Translation(extension[MII_EX_Studie_Backport_AssociatedParty] ^short, de, MII EX Studie Backport AssociatedParty)
@@ -101,13 +104,14 @@ Description: "Dieses Profil beschreibt eine Studie in der Medizininformatik-Init
 * enrollment ^comment = "Soll nicht verwendet werden. Ein- und Ausschlusskriterien sind über extension:RecruitmentEligibility anzugeben, die neben Group auch EvidenceVariable erlaubt."
 * insert Translation(enrollment ^comment, de, Soll nicht verwendet werden. Ein- und Ausschlusskriterien sind über extension:RecruitmentEligibility anzugeben\, die neben Group auch EvidenceVariable erlaubt.)
 * insert Translation(enrollment ^comment, en, Should not be used. Inclusion and exclusion criteria are to be provided via extension:RecruitmentEligibility\, which allows EvidenceVariable in addition to Group.)
-* extension contains MII_EX_Studie_Akronym named Akronym 0..1 MS
-* extension[MII_EX_Studie_Akronym] ^short = "Akronym"
-* insert Translation(extension[MII_EX_Studie_Akronym] ^short, de, MII EX Studie Akronym)
-* insert Translation(extension[MII_EX_Studie_Akronym] ^short, en, MII EX Studie Akronym)
-* extension[MII_EX_Studie_Akronym] ^definition = "Optionales Erweiterungselement – in allen Ressourcen vorhanden."
-* insert Translation(extension[MII_EX_Studie_Akronym] ^definition, de, Optionales Erweiterungselement – in allen Ressourcen vorhanden.)
-* insert Translation(extension[MII_EX_Studie_Akronym] ^definition, en, Optional Extension Element - found in all resources.)
+* extension contains MII_EX_Studie_Akronym named Akronym 0..1
+* extension[MII_EX_Studie_Akronym] ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status].valueCode = #deprecated
+* extension[MII_EX_Studie_Akronym] ^short = "Akronym (abgekündigt)"
+* insert Translation(extension[MII_EX_Studie_Akronym] ^short, de, MII EX Studie Akronym - abgekündigt)
+* insert Translation(extension[MII_EX_Studie_Akronym] ^short, en, MII EX Studie Akronym - deprecated)
+* extension[MII_EX_Studie_Akronym] ^definition = "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben."
+* insert Translation(extension[MII_EX_Studie_Akronym] ^definition, de, Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben.)
+* insert Translation(extension[MII_EX_Studie_Akronym] ^definition, en, Deprecated: retained for compatibility only. New data should give the acronym in extension:Label with type = acronym.)
 * extension contains MII_EX_Studie_Rekrutierung named Rekrutierung 0..1 MS
 * extension[MII_EX_Studie_Rekrutierung] ^short = "Rekrutierung"
 * insert Translation(extension[MII_EX_Studie_Rekrutierung] ^short, de, MII EX Studie Rekrutierung)
@@ -259,6 +263,10 @@ Description: "Extension zur Angabe des Akronyms eines Forschungsvorhabens."
 * insert CRMIArtifactContributors
 * ^experimental = false
 * ^date = "2026-01-09"
+* ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status].valueCode = #deprecated
+* . ^comment = "Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label."
+* insert Translation(. ^comment, de, Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben\, den R5-Backport von ResearchStudy.label.)
+* insert Translation(. ^comment, en, Deprecated: this extension is retained for compatibility only. New data should give the acronym via MII EX Studie Backport Label with type = acronym\, the R5 backport of ResearchStudy.label.)
 * value[x] only string
 
 Extension: MII_EX_Studie_Rekrutierung
@@ -475,13 +483,13 @@ Usage: #definition
 * insert SP_Profile
 * name = "SP_MII_Studie_Akronym"
 * status = #active
-* description = "Suchparameter für ResearchStudy.extension:Akronym"
+* description = "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym"
 * experimental = false
 * date = "2026-08-31"
 * code = #akronym
 * base = #ResearchStudy
 * type = #string
-* expression = "ResearchStudy.extension.where(url='https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym').value"
+* expression = "ResearchStudy.extension.where(url='http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label').where(extension.where(url='type').value.coding.where(code='acronym').exists()).extension.where(url='value').value | ResearchStudy.extension.where(url='https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym').value"
 
 Instance: ResearchStudy-finanzierung
 InstanceOf: SearchParameter
@@ -621,8 +629,9 @@ Usage: #example
 * extension[Label].extension[value].valueString = "Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue"
 * extension[Label].extension[type].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/title-type#scientific
 * extension[Label][+].extension[value].valueString = "Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue"
-* extension[Label][=].extension[type].valueCodeableConcept.text = "Öffentlicher Titel"
-* extension[Akronym].valueString = "tDCS"
+* extension[Label][=].extension[type].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/title-type#plain-language
+* extension[Label][+].extension[value].valueString = "tDCS"
+* extension[Label][=].extension[type].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/title-type#acronym
 * extension[Rekrutierung].extension[rekrutierungsstart].valueDate = "2023-01-12"
 * extension[Rekrutierung].extension[rekrutierungsziel].valueUnsignedInt = 40
 * extension[Rekrutierung].extension[rekrutierungsstand].valueUnsignedInt = 35

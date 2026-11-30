@@ -20,24 +20,24 @@
     "fshName": "AssociatedPartyRoleCS",
     "fshType": "CodeSystem",
     "fshFile": "examples.fsh",
-    "startLine": 323,
-    "endLine": 362
+    "startLine": 324,
+    "endLine": 363
   },
   {
     "outputFile": "CodeSystem-research-study-category-cs.json",
     "fshName": "ResearchStudyCategoryCS",
     "fshType": "CodeSystem",
     "fshFile": "examples.fsh",
-    "startLine": 261,
-    "endLine": 294
+    "startLine": 262,
+    "endLine": 295
   },
   {
     "outputFile": "Consent-mii-exa-studie-consent.json",
     "fshName": "mii-exa-studie-consent",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 231,
-    "endLine": 240
+    "startLine": 232,
+    "endLine": 241
   },
   {
     "outputFile": "DocumentReference-mii-exa-studie-dokument.json",
@@ -60,8 +60,8 @@
     "fshName": "mii-exa-studie-evidence-variable-age-restriction",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 243,
-    "endLine": 255
+    "startLine": 244,
+    "endLine": 256
   },
   {
     "outputFile": "Library-mii-exa-studie-register.json",
@@ -76,40 +76,40 @@
     "fshName": "mii-exa-studie-author",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 171,
-    "endLine": 176
+    "startLine": 172,
+    "endLine": 177
   },
   {
     "outputFile": "Organization-mii-exa-studie-custodian.json",
     "fshName": "mii-exa-studie-custodian",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 179,
-    "endLine": 184
+    "startLine": 180,
+    "endLine": 185
   },
   {
     "outputFile": "Organization-mii-exa-studie-practitioner-organization.json",
     "fshName": "mii-exa-studie-practitioner-organization",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 187,
-    "endLine": 192
+    "startLine": 188,
+    "endLine": 193
   },
   {
     "outputFile": "Patient-mii-exa-studie-patient.json",
     "fshName": "mii-exa-studie-patient",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 213,
-    "endLine": 228
+    "startLine": 214,
+    "endLine": 229
   },
   {
     "outputFile": "Practitioner-mii-exa-studie-practitioner.json",
     "fshName": "mii-exa-studie-practitioner",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 195,
-    "endLine": 201
+    "startLine": 196,
+    "endLine": 202
   },
   {
     "outputFile": "PractitionerRole-mii-exa-studie-beteiligte-person.json",
@@ -125,31 +125,31 @@
     "fshType": "Instance",
     "fshFile": "examples.fsh",
     "startLine": 100,
-    "endLine": 131
+    "endLine": 132
   },
   {
     "outputFile": "ResearchStudy-mii-exa-studie-reference-study.json",
     "fshName": "mii-exa-studie-reference-study",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 204,
-    "endLine": 210
+    "startLine": 205,
+    "endLine": 211
   },
   {
     "outputFile": "ResearchStudy-mii-exa-studie-studie.json",
     "fshName": "mii-exa-studie-studie",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 612,
-    "endLine": 642
+    "startLine": 620,
+    "endLine": 651
   },
   {
     "outputFile": "ResearchSubject-mii-exa-studie-proband.json",
     "fshName": "mii-exa-studie-proband",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 134,
-    "endLine": 149
+    "startLine": 135,
+    "endLine": 150
   },
   {
     "outputFile": "SearchParameter-DocumentReference-size.json",
@@ -196,80 +196,80 @@
     "fshName": "ResearchStudy-akronym",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 468,
-    "endLine": 484
+    "startLine": 476,
+    "endLine": 492
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-armName.json",
     "fshName": "ResearchStudy-armName",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 432,
-    "endLine": 448
+    "startLine": 440,
+    "endLine": 456
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-finanzierung.json",
     "fshName": "ResearchStudy-finanzierung",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 486,
-    "endLine": 502
+    "startLine": 494,
+    "endLine": 510
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-label.json",
     "fshName": "ResearchStudy-label",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 450,
-    "endLine": 466
+    "startLine": 458,
+    "endLine": 474
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-rekrutierungsstand-datum.json",
     "fshName": "ResearchStudy-rekrutierungsstand-datum",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 522,
-    "endLine": 538
+    "startLine": 530,
+    "endLine": 546
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-rekrutierungsstand-genauigkeit.json",
     "fshName": "ResearchStudy-rekrutierungsstand-genauigkeit",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 540,
-    "endLine": 556
+    "startLine": 548,
+    "endLine": 564
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-rekrutierungsstand.json",
     "fshName": "ResearchStudy-rekrutierungsstand",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 558,
-    "endLine": 574
+    "startLine": 566,
+    "endLine": 582
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-rekrutierungsstart.json",
     "fshName": "ResearchStudy-rekrutierungsstart",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 594,
-    "endLine": 610
+    "startLine": 602,
+    "endLine": 618
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-rekrutierungsziel.json",
     "fshName": "ResearchStudy-rekrutierungsziel",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 576,
-    "endLine": 592
+    "startLine": 584,
+    "endLine": 600
   },
   {
     "outputFile": "SearchParameter-ResearchStudy-studienregister.json",
     "fshName": "ResearchStudy-studienregister",
     "fshType": "Instance",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 504,
-    "endLine": 520
+    "startLine": 512,
+    "endLine": 528
   },
   {
     "outputFile": "SearchParameter-ServiceRequest-supporting-info.json",
@@ -284,24 +284,24 @@
     "fshName": "mii-exa-studie-studieneinschluss-anfrage",
     "fshType": "Instance",
     "fshFile": "examples.fsh",
-    "startLine": 152,
-    "endLine": 164
+    "startLine": 153,
+    "endLine": 165
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-akronym.json",
     "fshName": "MII_EX_Studie_Akronym",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 239,
-    "endLine": 262
+    "startLine": 243,
+    "endLine": 270
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-backport-associatedParty.json",
     "fshName": "MII_EX_Studie_Backport_AssociatedParty",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 362,
-    "endLine": 400
+    "startLine": 370,
+    "endLine": 408
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-backport-definition-by-combination.json",
@@ -340,8 +340,8 @@
     "fshName": "MII_EX_Studie_Backport_Label",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 402,
-    "endLine": 430
+    "startLine": 410,
+    "endLine": 438
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-backport-linkId.json",
@@ -356,32 +356,32 @@
     "fshName": "MII_EX_Studie_Backport_Recruitment_Eligibility",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 211,
-    "endLine": 237
+    "startLine": 215,
+    "endLine": 241
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-eligibility.json",
     "fshName": "MII_EX_Studie_Eligibility",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 182,
-    "endLine": 209
+    "startLine": 186,
+    "endLine": 213
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-ethikvotum.json",
     "fshName": "MII_EX_Studie_Ethikvotum",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 334,
-    "endLine": 360
+    "startLine": 342,
+    "endLine": 368
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-finanzierung.json",
     "fshName": "MII_EX_Studie_Finanzierung",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 309,
-    "endLine": 332
+    "startLine": 317,
+    "endLine": 340
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-quell-register.json",
@@ -396,16 +396,16 @@
     "fshName": "MII_EX_Studie_Rekrutierung",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 264,
-    "endLine": 307
+    "startLine": 272,
+    "endLine": 315
   },
   {
     "outputFile": "StructureDefinition-mii-ex-studie-studienregister.json",
     "fshName": "MII_EX_Studie_Studienregister",
     "fshType": "Extension",
     "fshFile": "profiles/ResearchStudy.fsh",
-    "startLine": 157,
-    "endLine": 180
+    "startLine": 161,
+    "endLine": 184
   },
   {
     "outputFile": "StructureDefinition-mii-lm-studie-logicalmodel.json",
@@ -461,7 +461,7 @@
     "fshType": "Profile",
     "fshFile": "profiles/ResearchStudy.fsh",
     "startLine": 2,
-    "endLine": 155
+    "endLine": 159
   },
   {
     "outputFile": "StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.json",
@@ -476,15 +476,15 @@
     "fshName": "AssociatedPartyRoleVS",
     "fshType": "ValueSet",
     "fshFile": "examples.fsh",
-    "startLine": 364,
-    "endLine": 388
+    "startLine": 365,
+    "endLine": 389
   },
   {
     "outputFile": "ValueSet-research-study-category-vs.json",
     "fshName": "ResearchStudyCategoryVS",
     "fshType": "ValueSet",
     "fshFile": "examples.fsh",
-    "startLine": 296,
-    "endLine": 320
+    "startLine": 297,
+    "endLine": 321
   }
 ]
