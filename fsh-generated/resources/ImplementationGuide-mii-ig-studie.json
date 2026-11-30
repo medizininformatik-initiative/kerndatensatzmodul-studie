@@ -478,6 +478,30 @@
       },
       {
         "reference": {
+          "reference": "NamingSystem/mii-ns-studie-drks"
+        },
+        "name": "MII NS Studie DRKS",
+        "description": "Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "NamingSystem/mii-ns-studie-eudract"
+        },
+        "name": "MII NS Studie EudraCT",
+        "description": "Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "NamingSystem/mii-ns-studie-utn"
+        },
+        "name": "MII NS Studie UTN",
+        "description": "Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-pr-studie-dokument"
         },
         "name": "MII PR Studie Dokument",
@@ -809,6 +833,11 @@
         {
           "nameUrl": "code-systems.html",
           "title": "CodeSystems",
+          "generation": "markdown"
+        },
+        {
+          "nameUrl": "naming-systems.html",
+          "title": "NamingSystems",
           "generation": "markdown"
         },
         {

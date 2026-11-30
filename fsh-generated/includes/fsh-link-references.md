@@ -25,6 +25,9 @@
 [MII_EX_Studie_Rekrutierung]: StructureDefinition-mii-ex-studie-rekrutierung.html
 [MII_EX_Studie_Studienregister]: StructureDefinition-mii-ex-studie-studienregister.html
 [MII_LM_Studie_LogicalModel]: StructureDefinition-mii-lm-studie-logicalmodel.html
+[mii-ns-studie-drks]: NamingSystem-mii-ns-studie-drks.html
+[mii-ns-studie-eudract]: NamingSystem-mii-ns-studie-eudract.html
+[mii-ns-studie-utn]: NamingSystem-mii-ns-studie-utn.html
 [MII_PR_Studie_Dokument]: StructureDefinition-mii-pr-studie-dokument.html
 [MII_PR_Studie_EinAuschlussKriterium]: StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html
 [MII_PR_Studie_Proband]: StructureDefinition-mii-pr-studie-proband.html

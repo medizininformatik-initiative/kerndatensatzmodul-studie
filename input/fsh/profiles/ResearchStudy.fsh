@@ -624,7 +624,7 @@ Usage: #example
 * status = #active
 * title = "Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue"
 * identifier.value = "DRKS00031294"
-* identifier.system = "https://example.com/fhir/sid/drks"
+* identifier.system = "https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks"
 * description = "Diese Studie untersucht den Einfluss repetitiver anodaler Gleichstromstimulation des linken dorsolateralen präfrontalen Kortex (dlPFC ) auf subjektive und objektive Kennwerte und assoziierte EEG-Parameter der Fatigue bei Long-COVID Patient*innen. Die Studie ist sham-kontrolliert und doppelt-verblindet."
 * extension[Label].extension[value].valueString = "Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue"
 * extension[Label].extension[type].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/title-type#scientific

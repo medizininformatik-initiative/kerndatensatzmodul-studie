@@ -1,0 +1,49 @@
+{
+  "id" : "NamingSystem-mii-ns-studie-utn",
+  "baseLang" : "de",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "NamingSystem.name",
+      "context" : "NamingSystem.name",
+      "source" : "MII_NS_Studie_UTN",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.publisher",
+      "context" : "NamingSystem.publisher",
+      "source" : "NUM-DIZ",
+      "target" : null
+    },
+    {
+      "id" : "ContactDetail.name",
+      "context" : "ContactDetail.name",
+      "source" : "NUM-DIZ",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.responsible",
+      "context" : "NamingSystem.responsible",
+      "source" : "World Health Organization (WHO), International Clinical Trials Registry Platform (ICTRP)",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.description",
+      "context" : "NamingSystem.description",
+      "source" : "Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.",
+      "target" : "Identifier system for the WHO Universal Trial Number (UTN), e.g. U1111-1234-5678."
+    },
+    {
+      "id" : "Coding.display",
+      "context" : "Coding.display",
+      "source" : "Germany",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.uniqueId.value",
+      "context" : "NamingSystem.uniqueId.value",
+      "source" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn",
+      "target" : null
+    }]
+  }]
+}
