@@ -5,6 +5,8 @@
 
 ## Value Sets
 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
+
 ### Value Sets
 
 This page describes the ValueSets of the **Medizinisches Forschungsvorhaben** module (naming convention `MII_VS_<Module>_<Name>`). For general guidance on using codes, see [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html); the code systems the sets draw from are described on the [Code Systems](code-systems.md) page.

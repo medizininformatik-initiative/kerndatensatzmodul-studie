@@ -10,6 +10,8 @@
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-14 | *Computable Name*:MII_IG_Medizinisches_Forschungsvorhaben |
 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
+
 ### Introduction
 
 This specification describes the FHIR representation of the Core Data Set Module Medical Research Project of the Medical Informatics Initiative. In the following, the use case of the module as well as the associated FHIR profiles and terminology resources are described in their binding form.

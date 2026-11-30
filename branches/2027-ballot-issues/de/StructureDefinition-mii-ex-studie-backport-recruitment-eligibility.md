@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-19 | *Maschinenlesbarer Name*:MII_EX_Studie_Backport_Recruitment_Eligibility |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_Studie_Backport_Recruitment_Eligibility |
 
 R5-Backport des Elements ResearchStudy.recruitment.eligibility zur Referenzierung der Ein- und Ausschlusskriterien eines Forschungsvorhabens in FHIR R4.
 
@@ -233,7 +233,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
   "title" : "MII EX Studie Backport Recruitment Eligibility",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-19T15:25:44+00:00",
+  "date" : "2026-11-30T13:48:33+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
