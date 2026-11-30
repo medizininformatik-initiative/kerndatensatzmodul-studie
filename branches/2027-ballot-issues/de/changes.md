@@ -14,6 +14,40 @@ Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach 
 * **Abgekündigt** — Artefakte, die noch existieren, aber nicht mehr genutzt werden sollen.
 * **Entfernt** — zurückgezogene Artefakte.
 
+#### Version 2027.0.0 (in Vorbereitung)
+
+Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-ballot. Es wurden keine inkompatiblen Änderungen vorgenommen: Abgekündigte Artefakte bleiben erhalten, Canonical-URLs sind unverändert.
+
+##### Hinzugefügt
+
+* **Extension MII EX Studie Backport Recruitment Eligibility**: R5-Backport von `ResearchStudy.recruitment.eligibility` (`Reference(Group | EvidenceVariable)`) zur Referenzierung der Ein- und Ausschlusskriterien. Im Profil MII PR Studie Studie als Must Support.
+* **NamingSystems für Studienregister**: NamingSystem-Ressourcen für DRKS, UTN und EudraCT unter den bisherigen URLs sowie eine neue Seite [NamingSystems](naming-systems.md) mit allen verwendeten Identifier-Systemen, einschließlich ClinicalTrials.gov und CTIS aus HL7 Terminology.
+* **Anleitung zu Studienprotokoll und Erhebungszeitpunkten**: Beschreibung der Modellierung mit PlanDefinition (Studienprotokoll) und CarePlan (Probandenplan) nach dem HL7-IG Clinical Study Schedule of Activities. Eigene Profile sind für eine spätere Version vorgesehen.
+
+##### Geändert
+
+* **MII PR Studie Studie**: 
+* `ResearchStudy.protocol` ist Must Support.
+* Die Studienleitung wird über `ResearchStudy.principalInvestigator` referenziert, weitere beteiligte Personen über die Extension AssociatedParty. Die Rolle in der Studie steht in `AssociatedParty.extension:role`.
+* Weitere Titel einschließlich des Akronyms werden einheitlich über die Label-Extension abgebildet: öffentlicher Titel `type = plain-language`, wissenschaftlicher Titel `type = scientific`, Akronym `type = acronym`. Hinweis auf die voraussichtliche Aufteilung von `label` in FHIR R6.
+* Der Suchparameter `akronym` durchsucht die Label-Extension mit `type = acronym` und die abgekündigte Akronym-Extension.
+* Kommentar an `ResearchStudy.enrollment`: Kriterien sind über die Recruitment-Eligibility-Extension anzugeben.
+* Mapping-Tabelle korrigiert: Sie verwies auf nicht existierende Extensions für öffentlichen und wissenschaftlichen Titel.
+ 
+* **Extension MII EX Studie Rekrutierung**: `rekrutierungsziel` und `rekrutierungsstand` von `integer` auf `unsignedInt` geändert. Die Entsprechung zu R5 `ResearchStudy.recruitment` ist dokumentiert.
+* **MII PR Studie Rolle beteiligte Person** (bisher „MII PR Studie Beteiligte Person“): Titel und technischer Name angepasst, die Canonical-URL bleibt unverändert. `PractitionerRole.code` beschreibt die berufliche Rolle in der Organisation und ist nicht mehr Must Support. Hinweis auf Name und Grad im referenzierten Practitioner, vollständiges Mapping. Tippfehler in der Erklärung zu `PractitionerRole.telecom` korrigiert.
+* **MII PR Studie EinAuschlussKriterium**: Hinweis auf die voraussichtliche Modellierung von Ein- und Ausschlusskriterien als Group in FHIR R6.
+* **Logisches Modell**: Kurzbeschreibung und Definition von `Zugehoerigkeit` präzisiert (organisatorische Zugehörigkeit, abgebildet in `Organization.name`). Der Abschnitt zur Organisation wurde von der Seite Profile entfernt, ein Hinweis steht jetzt auf der Seite [Logische Modelle](logical-models.md).
+* **ClinicalTrials.gov**: Bevorzugtes Identifier-System ist jetzt `https://clinicaltrials.gov/nctid` aus HL7 Terminology, bisher `https://clinicaltrials.gov`.
+* **CapabilityStatement**: `format` verwendet MIME-Types (`application/fhir+xml`, `application/fhir+json`).
+* **Beispiele**: an die oben genannten Änderungen angepasst, u. a. Rollen-Codes aus `http://hl7.org/fhir/research-study-party-role` und NCIt-Code für die Studienkategorie.
+
+##### Abgekündigt
+
+* **Extension MII EX Studie Eligibility**: ersetzt durch MII EX Studie Backport Recruitment Eligibility. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.
+* **Extension MII EX Studie Akronym**: ersetzt durch die Label-Extension mit `type = acronym`. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.
+* **CodeSystems und ValueSets Associated Party Role und Research Study Category** (`http://example.org/…`): zurückgezogen (`status = retired`). Für Rollen gilt `http://hl7.org/fhir/research-study-party-role`, `ResearchStudy.category` ist mit Standardterminologien zu kodieren.
+
 #### Änderungen Ballot-Version v2027.0.0-ballot (Stand 14.09.2026)
 
 ##### Neue Profile und Funktionalität
