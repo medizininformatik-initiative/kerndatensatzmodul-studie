@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="de" target-language="en" id="NamingSystem-mii-ns-studie-utn" original="Resource NamingSystem-mii-ns-studie-utn" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="NamingSystem.name">
+             <notes>
+               <note id="n1">NamingSystem.name</note>
+             </notes>
+        <source>MII_NS_Studie_UTN</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="NamingSystem.publisher">
+             <notes>
+               <note id="n1">NamingSystem.publisher</note>
+             </notes>
+        <source>NUM-DIZ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="ContactDetail.name">
+             <notes>
+               <note id="n1">ContactDetail.name</note>
+             </notes>
+        <source>NUM-DIZ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="NamingSystem.responsible">
+             <notes>
+               <note id="n1">NamingSystem.responsible</note>
+             </notes>
+        <source>World Health Organization (WHO), International Clinical Trials Registry Platform (ICTRP)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="NamingSystem.description">
+             <notes>
+               <note id="n1">NamingSystem.description</note>
+             </notes>
+        <source>Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.</source>
+        <target>Identifier system for the WHO Universal Trial Number (UTN), e.g. U1111-1234-5678.</target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="Coding.display">
+             <notes>
+               <note id="n1">Coding.display</note>
+             </notes>
+        <source>Germany</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-utn" resname="NamingSystem.uniqueId.value">
+             <notes>
+               <note id="n1">NamingSystem.uniqueId.value</note>
+             </notes>
+        <source>https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

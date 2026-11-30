@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="de" target-language="en" id="NamingSystem-mii-ns-studie-eudract" original="Resource NamingSystem-mii-ns-studie-eudract" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="NamingSystem.name">
+             <notes>
+               <note id="n1">NamingSystem.name</note>
+             </notes>
+        <source>MII_NS_Studie_EudraCT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="NamingSystem.publisher">
+             <notes>
+               <note id="n1">NamingSystem.publisher</note>
+             </notes>
+        <source>NUM-DIZ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="ContactDetail.name">
+             <notes>
+               <note id="n1">ContactDetail.name</note>
+             </notes>
+        <source>NUM-DIZ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="NamingSystem.responsible">
+             <notes>
+               <note id="n1">NamingSystem.responsible</note>
+             </notes>
+        <source>European Medicines Agency (EMA)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="NamingSystem.description">
+             <notes>
+               <note id="n1">NamingSystem.description</note>
+             </notes>
+        <source>Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden.</source>
+        <target>Identifier system for EudraCT numbers of clinical trials in the EU, e.g. 2019-001234-56. Applies to trials registered before the transition to the EU Clinical Trials Information System (CTIS).</target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="Coding.display">
+             <notes>
+               <note id="n1">Coding.display</note>
+             </notes>
+        <source>Germany</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="NamingSystem-mii-ns-studie-eudract" resname="NamingSystem.uniqueId.value">
+             <notes>
+               <note id="n1">NamingSystem.uniqueId.value</note>
+             </notes>
+        <source>https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

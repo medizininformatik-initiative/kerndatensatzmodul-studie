@@ -67,7 +67,7 @@
   ],
   "name": "SP_MII_Studie_Akronym",
   "status": "active",
-  "description": "Suchparameter für ResearchStudy.extension:Akronym",
+  "description": "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym",
   "experimental": false,
   "date": "2026-08-31",
   "code": "akronym",
@@ -75,5 +75,5 @@
     "ResearchStudy"
   ],
   "type": "string",
-  "expression": "ResearchStudy.extension.where(url='https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym').value"
+  "expression": "ResearchStudy.extension.where(url='http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label').where(extension.where(url='type').value.coding.where(code='acronym').exists()).extension.where(url='value').value | ResearchStudy.extension.where(url='https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym').value"
 }

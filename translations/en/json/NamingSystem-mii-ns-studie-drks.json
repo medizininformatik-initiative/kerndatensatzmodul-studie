@@ -1,0 +1,49 @@
+{
+  "id" : "NamingSystem-mii-ns-studie-drks",
+  "baseLang" : "de",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "NamingSystem.name",
+      "context" : "NamingSystem.name",
+      "source" : "MII_NS_Studie_DRKS",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.publisher",
+      "context" : "NamingSystem.publisher",
+      "source" : "NUM-DIZ",
+      "target" : null
+    },
+    {
+      "id" : "ContactDetail.name",
+      "context" : "ContactDetail.name",
+      "source" : "NUM-DIZ",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.responsible",
+      "context" : "NamingSystem.responsible",
+      "source" : "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.description",
+      "context" : "NamingSystem.description",
+      "source" : "Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.",
+      "target" : "Identifier system for study IDs of the German Clinical Trials Register (DRKS), e.g. DRKS00031294."
+    },
+    {
+      "id" : "Coding.display",
+      "context" : "Coding.display",
+      "source" : "Germany",
+      "target" : null
+    },
+    {
+      "id" : "NamingSystem.uniqueId.value",
+      "context" : "NamingSystem.uniqueId.value",
+      "source" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks",
+      "target" : null
+    }]
+  }]
+}

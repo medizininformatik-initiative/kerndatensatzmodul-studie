@@ -327,7 +327,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 
     ```GET [base]/ResearchStudy?akronym=LIFE ADULT```
 
-    Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Akronym" finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
+    Anwendungshinweise: Der Suchparameter durchsucht das Akronym in "ResearchStudy.extension:Label" mit `type = acronym` sowie in der abgekündigten "ResearchStudy.extension:Akronym". Weitere Informationen zur Suche nach Zeichenketten finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
 
 11. Der Suchparameter "finanzierung" MUSS unterstützt werden:
 
