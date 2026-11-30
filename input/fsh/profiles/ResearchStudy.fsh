@@ -235,9 +235,9 @@ Description: "R5-Backport des Elements ResearchStudy.recruitment.eligibility zur
 * ^experimental = false
 * ^url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility"
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-wg].valueCode = #brr
-* . ^comment = "Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet."
-* insert Translation(. ^comment, de, Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden\, wird stattdessen dieser Backport verwendet.)
-* insert Translation(. ^comment, en, The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module\, this backport is used instead.)
+* . ^comment = "Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet. Nach dem aktuellen FHIR-R6-Entwurf ist für ResearchStudy.recruitment.eligibility voraussichtlich nur noch Group zulässig."
+* insert Translation(. ^comment, de, Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden\, wird stattdessen dieser Backport verwendet. Nach dem aktuellen FHIR-R6-Entwurf ist für ResearchStudy.recruitment.eligibility voraussichtlich nur noch Group zulässig.)
+* insert Translation(. ^comment, en, The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module\, this backport is used instead. According to the current FHIR R6 draft\, only Group is expected to be allowed for ResearchStudy.recruitment.eligibility.)
 * value[x] only Reference(Group or EvidenceVariable)
 
 Extension: MII_EX_Studie_Akronym

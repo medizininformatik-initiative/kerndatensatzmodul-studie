@@ -35,8 +35,8 @@
              <notes>
                <note id="n1">Explanatory notes and implementation guidance about the data element, including notes about how to use the data properly, exceptions to proper use, etc. (Note: The text you are reading is specified in ElementDefinition.comment).</note>
              </notes>
-        <source>Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet.</source>
-        <target>The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead.</target>
+        <source>Das R4-Element ResearchStudy.enrollment erlaubt nur Referenzen auf Group. Da die Ein- und Ausschlusskriterien in diesem Modul als EvidenceVariable abgebildet werden, wird stattdessen dieser Backport verwendet. Nach dem aktuellen FHIR-R6-Entwurf ist für ResearchStudy.recruitment.eligibility voraussichtlich nur noch Group zulässig.</source>
+        <target>The R4 element ResearchStudy.enrollment only allows references to Group. As the inclusion and exclusion criteria are represented as EvidenceVariable in this module, this backport is used instead. According to the current FHIR R6 draft, only Group is expected to be allowed for ResearchStudy.recruitment.eligibility.</target>
       </trans-unit>
     </body>
   </file>

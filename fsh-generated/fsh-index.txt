@@ -20,7 +20,7 @@ ResearchStudy-mii-exa-studie-studie.json                                      mi
 ResearchSubject-mii-exa-studie-proband.json                                   mii-exa-studie-proband                               Instance    examples.fsh                    135 - 150
 SearchParameter-DocumentReference-size.json                                   DocumentReference-size                               Instance    profiles/DocumentReference.fsh  87 - 103
 SearchParameter-DocumentReference-title.json                                  DocumentReference-title                              Instance    profiles/DocumentReference.fsh  69 - 85
-SearchParameter-EvidenceVariable-characteristic-description.json              EvidenceVariable-characteristic-description          Instance    profiles/EvidenceVariable.fsh   198 - 214
+SearchParameter-EvidenceVariable-characteristic-description.json              EvidenceVariable-characteristic-description          Instance    profiles/EvidenceVariable.fsh   201 - 217
 SearchParameter-Library-quellregister.json                                    Library-quellregister                                Instance    profiles/Library.fsh            88 - 104
 SearchParameter-Library-relatedArtifactUrl.json                               Library-relatedArtifactUrl                           Instance    profiles/Library.fsh            106 - 122
 SearchParameter-ResearchStudy-akronym.json                                    ResearchStudy-akronym                                Instance    profiles/ResearchStudy.fsh      476 - 492
@@ -37,12 +37,12 @@ SearchParameter-ServiceRequest-supporting-info.json                           Se
 ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.json                  mii-exa-studie-studieneinschluss-anfrage             Instance    examples.fsh                    153 - 165
 StructureDefinition-mii-ex-studie-akronym.json                                MII_EX_Studie_Akronym                                Extension   profiles/ResearchStudy.fsh      243 - 270
 StructureDefinition-mii-ex-studie-backport-associatedParty.json               MII_EX_Studie_Backport_AssociatedParty               Extension   profiles/ResearchStudy.fsh      370 - 408
-StructureDefinition-mii-ex-studie-backport-definition-by-combination.json     MII_EX_Studie_Backport_Definition_By_Combination     Extension   profiles/EvidenceVariable.fsh   168 - 196
-StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.json  MII_EX_Studie_Backport_Definition_By_Type_And_Value  Extension   profiles/EvidenceVariable.fsh   134 - 166
-StructureDefinition-mii-ex-studie-backport-definitionCanonical.json           MII_EX_Studie_Backport_definitionCanonical           Extension   profiles/EvidenceVariable.fsh   108 - 132
-StructureDefinition-mii-ex-studie-backport-definitionReference.json           MII_EX_Studie_Backport_definitionReference           Extension   profiles/EvidenceVariable.fsh   82 - 106
+StructureDefinition-mii-ex-studie-backport-definition-by-combination.json     MII_EX_Studie_Backport_Definition_By_Combination     Extension   profiles/EvidenceVariable.fsh   171 - 199
+StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.json  MII_EX_Studie_Backport_Definition_By_Type_And_Value  Extension   profiles/EvidenceVariable.fsh   137 - 169
+StructureDefinition-mii-ex-studie-backport-definitionCanonical.json           MII_EX_Studie_Backport_definitionCanonical           Extension   profiles/EvidenceVariable.fsh   111 - 135
+StructureDefinition-mii-ex-studie-backport-definitionReference.json           MII_EX_Studie_Backport_definitionReference           Extension   profiles/EvidenceVariable.fsh   85 - 109
 StructureDefinition-mii-ex-studie-backport-label.json                         MII_EX_Studie_Backport_Label                         Extension   profiles/ResearchStudy.fsh      410 - 438
-StructureDefinition-mii-ex-studie-backport-linkId.json                        MII_EX_Studie_Backport_linkId                        Extension   profiles/EvidenceVariable.fsh   56 - 80
+StructureDefinition-mii-ex-studie-backport-linkId.json                        MII_EX_Studie_Backport_linkId                        Extension   profiles/EvidenceVariable.fsh   59 - 83
 StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.json       MII_EX_Studie_Backport_Recruitment_Eligibility       Extension   profiles/ResearchStudy.fsh      215 - 241
 StructureDefinition-mii-ex-studie-eligibility.json                            MII_EX_Studie_Eligibility                            Extension   profiles/ResearchStudy.fsh      186 - 213
 StructureDefinition-mii-ex-studie-ethikvotum.json                             MII_EX_Studie_Ethikvotum                             Extension   profiles/ResearchStudy.fsh      342 - 368
@@ -53,7 +53,7 @@ StructureDefinition-mii-ex-studie-studienregister.json                        MI
 StructureDefinition-mii-lm-studie-logicalmodel.json                           MII_LM_Studie_LogicalModel                           Logical     LogicalModel.fsh                2 - 224
 StructureDefinition-mii-pr-studie-beteiligte-person.json                      MII_PR_Studie_Rolle_Beteiligte_Person                Profile     profiles/PractitionerRole.fsh   2 - 59
 StructureDefinition-mii-pr-studie-dokument.json                               MII_PR_Studie_Dokument                               Profile     profiles/DocumentReference.fsh  2 - 67
-StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.json                MII_PR_Studie_EinAuschlussKriterium                  Profile     profiles/EvidenceVariable.fsh   2 - 54
+StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.json                MII_PR_Studie_EinAuschlussKriterium                  Profile     profiles/EvidenceVariable.fsh   2 - 57
 StructureDefinition-mii-pr-studie-proband.json                                MII_PR_Studie_Proband                                Profile     profiles/ResearchSubject.fsh    2 - 83
 StructureDefinition-mii-pr-studie-register.json                               MII_PR_Studie_Register                               Profile     profiles/Library.fsh            2 - 60
 StructureDefinition-mii-pr-studie-studie.json                                 MII_PR_Studie_Studie                                 Profile     profiles/ResearchStudy.fsh      2 - 159
