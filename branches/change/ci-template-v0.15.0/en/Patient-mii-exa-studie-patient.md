@@ -16,7 +16,7 @@ Profile: `http://fhir.de/ConsentManagement/StructureDefinition/Patient`
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
 
-Jane Doe Female, DoB: 1980-11-12 ( KVZ10: D92345678 (use: official))
+Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))
 
 -------
 

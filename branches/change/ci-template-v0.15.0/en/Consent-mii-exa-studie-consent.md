@@ -17,7 +17,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 ### Participants
 
 * **Role**: Patient
-  * **Details**: [Jane Doe Female, DoB: 1980-11-12 ( KVZ10: D92345678 (use: official))](Patient-mii-exa-studie-patient.md)
+  * **Details**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))](Patient-mii-exa-studie-patient.md)
 
 This consent is made under the policy `urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791` .
 
