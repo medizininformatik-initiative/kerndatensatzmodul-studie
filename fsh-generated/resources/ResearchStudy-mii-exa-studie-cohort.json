@@ -26,12 +26,32 @@
     {
       "extension": [
         {
+          "url": "value",
+          "valueString": "LIFE ADULT"
+        },
+        {
+          "url": "type",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "acronym",
+                "system": "http://terminology.hl7.org/CodeSystem/title-type"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label"
+    },
+    {
+      "extension": [
+        {
           "url": "role",
           "valueCodeableConcept": {
             "coding": [
               {
                 "code": "sponsor",
-                "system": "http://example.org/fhir/CodeSystem/associated-party-role"
+                "system": "http://hl7.org/fhir/research-study-party-role"
               }
             ]
           }
@@ -40,6 +60,28 @@
           "url": "party",
           "valueReference": {
             "reference": "Organization/mii-exa-studie-author"
+          }
+        }
+      ],
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty"
+    },
+    {
+      "extension": [
+        {
+          "url": "role",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "general-contact",
+                "system": "http://hl7.org/fhir/research-study-party-role"
+              }
+            ]
+          }
+        },
+        {
+          "url": "party",
+          "valueReference": {
+            "reference": "PractitionerRole/mii-exa-studie-beteiligte-person"
           }
         }
       ],
@@ -69,14 +111,10 @@
       }
     },
     {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility",
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
       "valueReference": {
         "reference": "EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"
       }
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-      "valueString": "LIFE ADULT"
     },
     {
       "extension": [
@@ -86,11 +124,11 @@
         },
         {
           "url": "rekrutierungsziel",
-          "valueInteger": 10000
+          "valueUnsignedInt": 10000
         },
         {
           "url": "rekrutierungsstand",
-          "valueInteger": 10000
+          "valueUnsignedInt": 10000
         },
         {
           "url": "rekrutierungsstand-genauigkeit",
@@ -125,8 +163,9 @@
     {
       "coding": [
         {
-          "code": "observational",
-          "system": "http://example.org/fhir/CodeSystem/research-study-category"
+          "code": "C16084",
+          "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+          "display": "Observational Study"
         }
       ]
     }
@@ -146,5 +185,8 @@
     {
       "name": "LIFE-Adult-Kohorte"
     }
-  ]
+  ],
+  "principalInvestigator": {
+    "reference": "PractitionerRole/mii-exa-studie-beteiligte-person"
+  }
 }

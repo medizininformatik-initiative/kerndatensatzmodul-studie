@@ -17,6 +17,7 @@
 [MII_EX_Studie_Backport_definitionReference]: StructureDefinition-mii-ex-studie-backport-definitionReference.html
 [MII_EX_Studie_Backport_Label]: StructureDefinition-mii-ex-studie-backport-label.html
 [MII_EX_Studie_Backport_linkId]: StructureDefinition-mii-ex-studie-backport-linkId.html
+[MII_EX_Studie_Backport_Recruitment_Eligibility]: StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.html
 [MII_EX_Studie_Eligibility]: StructureDefinition-mii-ex-studie-eligibility.html
 [MII_EX_Studie_Ethikvotum]: StructureDefinition-mii-ex-studie-ethikvotum.html
 [MII_EX_Studie_Finanzierung]: StructureDefinition-mii-ex-studie-finanzierung.html
@@ -24,11 +25,14 @@
 [MII_EX_Studie_Rekrutierung]: StructureDefinition-mii-ex-studie-rekrutierung.html
 [MII_EX_Studie_Studienregister]: StructureDefinition-mii-ex-studie-studienregister.html
 [MII_LM_Studie_LogicalModel]: StructureDefinition-mii-lm-studie-logicalmodel.html
-[MII_PR_Studie_Beteiligte_Person]: StructureDefinition-mii-pr-studie-beteiligte-person.html
+[mii-ns-studie-drks]: NamingSystem-mii-ns-studie-drks.html
+[mii-ns-studie-eudract]: NamingSystem-mii-ns-studie-eudract.html
+[mii-ns-studie-utn]: NamingSystem-mii-ns-studie-utn.html
 [MII_PR_Studie_Dokument]: StructureDefinition-mii-pr-studie-dokument.html
 [MII_PR_Studie_EinAuschlussKriterium]: StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html
 [MII_PR_Studie_Proband]: StructureDefinition-mii-pr-studie-proband.html
 [MII_PR_Studie_Register]: StructureDefinition-mii-pr-studie-register.html
+[MII_PR_Studie_Rolle_Beteiligte_Person]: StructureDefinition-mii-pr-studie-beteiligte-person.html
 [MII_PR_Studie_Studie]: StructureDefinition-mii-pr-studie-studie.html
 [MII_PR_Studie_Studieneinschluss_Anfrage]: StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html
 [mii-exa-studie-author]: Organization-mii-exa-studie-author.html

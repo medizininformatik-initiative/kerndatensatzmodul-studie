@@ -105,7 +105,7 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
-        <source>Value set of roles that an associated party may have in relation to a research study.</source>
+        <source>Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-ValueSet http://hl7.org/fhir/uv/xver/ValueSet/R5-research-study-party-role-for-R4, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -119,7 +119,7 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
-        <source>Roles that an associated party may have in relation to an entity such as a research study.</source>
+        <source>Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-CodeSystem http://hl7.org/fhir/research-study-party-role, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -357,6 +357,20 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.name</note>
              </notes>
+        <source>MII EX Studie Backport Recruitment Eligibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.description">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.description</note>
+             </notes>
+        <source>R5-Backport des Elements ResearchStudy.recruitment.eligibility zur Referenzierung der Ein- und Ausschlusskriterien eines Forschungsvorhabens in FHIR R4.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.name</note>
+             </notes>
         <source>MII EX Studie Eligibility</source>
         <target></target>
       </trans-unit>
@@ -455,14 +469,42 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.name</note>
              </notes>
-        <source>MII PR Studie Beteiligte Person</source>
+        <source>MII NS Studie DRKS</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.description">
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
-        <source>Dieses Profil beschreibt eine beteiligte Person innerhalb einer Studie in der Medizininformatik-Initiative.</source>
+        <source>Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.name</note>
+             </notes>
+        <source>MII NS Studie EudraCT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.description">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.description</note>
+             </notes>
+        <source>Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.name</note>
+             </notes>
+        <source>MII NS Studie UTN</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.description">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.description</note>
+             </notes>
+        <source>Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -519,6 +561,20 @@
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
         <source>Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.name</note>
+             </notes>
+        <source>MII PR Studie Rolle beteiligte Person</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.description">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.description</note>
+             </notes>
+        <source>Dieses Profil beschreibt die Rolle einer an einer Studie beteiligten Person, z. B. die Studienleitung, einschließlich der zugehörigen Organisation und Kontaktdaten in der Medizininformatik-Initiative.</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -679,7 +735,7 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
-        <source>Value set of high-level categories describing the type of a research study.</source>
+        <source>Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses ValueSet diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -693,7 +749,7 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
-        <source>High-level categories describing the overall type of a research study.</source>
+        <source>Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses CodeSystem diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -707,7 +763,7 @@
              <notes>
                <note id="n1">ImplementationGuide.definition.resource.description</note>
              </notes>
-        <source>Suchparameter für ResearchStudy.extension:Akronym</source>
+        <source>Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym</source>
         <target></target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.resource.name">
@@ -940,6 +996,13 @@
              </notes>
         <source>CodeSystems</source>
         <target>Code Systems</target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.page.title">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.page.title</note>
+             </notes>
+        <source>NamingSystems</source>
+        <target>Naming Systems</target>
       </trans-unit>
       <trans-unit id="ImplementationGuide-mii-ig-studie" resname="ImplementationGuide.definition.page.title">
              <notes>

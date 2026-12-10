@@ -1,0 +1,68 @@
+{
+  "resourceType": "NamingSystem",
+  "id": "mii-ns-studie-drks",
+  "description": "Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de"
+          },
+          {
+            "url": "content",
+            "valueString": "Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294."
+          }
+        ]
+      },
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "en"
+          },
+          {
+            "url": "content",
+            "valueString": "Identifier system for study IDs of the German Clinical Trials Register (DRKS), e.g. DRKS00031294."
+          }
+        ]
+      }
+    ]
+  },
+  "name": "MII_NS_Studie_DRKS",
+  "status": "active",
+  "kind": "identifier",
+  "date": "2026-11-30",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "responsible": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "DE",
+          "system": "urn:iso:std:iso:3166"
+        }
+      ]
+    }
+  ],
+  "uniqueId": [
+    {
+      "type": "uri",
+      "value": "https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks",
+      "preferred": true
+    }
+  ]
+}
