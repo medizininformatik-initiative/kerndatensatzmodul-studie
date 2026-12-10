@@ -401,20 +401,6 @@
     "StructureDefinition-mii-pr-studie-register.html" : "MII PR Studie Register"
   },
   {
-    "url" : "http://hl7.org/fhir/ValueSet/quantity-comparator",
-    "version" : "4.0.1",
-    "status" : "active",
-    "name" : "QuantityComparator",
-    "title" : "QuantityComparator",
-    "description" : "How the Quantity should be understood and represented.",
-    "systems" : ["http://hl7.org/fhir/quantity-comparator"],
-    "oids" : ["2.16.840.1.113883.4.642.3.59"],
-    "sources" : ["2.16.840.1.113883.4.642.3.59"],
-    "uses" : {
-    },
-    "StructureDefinition-mii-lm-studie-logicalmodel.html" : "MII LM Studie LogicalModel"
-  },
-  {
     "url" : "http://hl7.org/fhir/ValueSet/related-artifact-type",
     "version" : "4.0.1",
     "status" : "draft",

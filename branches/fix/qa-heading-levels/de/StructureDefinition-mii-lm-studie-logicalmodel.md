@@ -30,13 +30,9 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Terminology Bindings
-
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-#### Terminology Bindings
 
 #### Constraints
 
@@ -48,8 +44,6 @@ Mandatory: 0 element(2 nested mandatory elements)
 
  **Schlüsselelemente-Ansicht** 
 
-#### Terminology Bindings
-
 #### Constraints
 
  **Differential-Ansicht** 
@@ -57,8 +51,6 @@ Mandatory: 0 element(2 nested mandatory elements)
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
  **Snapshot-AnsichtView** 
-
-#### Terminology Bindings
 
 #### Constraints
 
@@ -1453,9 +1445,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-studi
       "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "short" : "Rekrutierungsstand einer Studie",
-      "definition" : "Rekrutierungsstand einer Studie",
+      "definition" : "Rekrutierungsstand einer Studie mit Anzahl, Genauigkeit und Datum",
       "min" : 0,
       "max" : "*",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "short" : "Anzahl der rekrutierten Teilnehmenden",
+      "definition" : "Anzahl der zum angegebenen Datum rekrutierten Teilnehmenden",
+      "min" : 0,
+      "max" : "1",
       "type" : [{
         "code" : "Count"
       }]
@@ -1466,7 +1469,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-studi
       "short" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "definition" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "code"
       }]
@@ -1477,7 +1480,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-studi
       "short" : "Datum eines Rekrutierungsstands einer Studie",
       "definition" : "Datum eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]

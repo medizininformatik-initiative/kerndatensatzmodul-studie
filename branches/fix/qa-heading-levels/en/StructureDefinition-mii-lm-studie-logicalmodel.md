@@ -1409,9 +1409,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "short" : "Rekrutierungsstand einer Studie",
-      "definition" : "Rekrutierungsstand einer Studie",
+      "definition" : "Rekrutierungsstand einer Studie mit Anzahl, Genauigkeit und Datum",
       "min" : 0,
       "max" : "*",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "short" : "Anzahl der rekrutierten Teilnehmenden",
+      "definition" : "Anzahl der zum angegebenen Datum rekrutierten Teilnehmenden",
+      "min" : 0,
+      "max" : "1",
       "type" : [{
         "code" : "Count"
       }]
@@ -1422,7 +1433,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "definition" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "code"
       }]
@@ -1433,7 +1444,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Datum eines Rekrutierungsstands einer Studie",
       "definition" : "Datum eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]
