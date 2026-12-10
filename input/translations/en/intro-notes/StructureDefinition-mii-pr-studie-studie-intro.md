@@ -3,7 +3,7 @@
      the artifact page renders them natively; Suchparameter section moved to
      search-parameters.md per migration-log/page-map.tsv;
      owner-authored translation from the 2027-EN guide tree -->
-## Study (ResearchStudy)
+### Study (ResearchStudy)
 
 ---
 
