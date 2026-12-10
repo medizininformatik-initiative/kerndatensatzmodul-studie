@@ -238,6 +238,8 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <li><a href="value-sets.html">Value Sets</a></li>
       <li><a href="code-systems.html">Code Systems</a></li>
+      <!-- Module-specific (HDB-1122), not part of the TF-KDS standard structure -->
+      <li><a href="naming-systems.html">Naming Systems</a></li>
       <li><a href="examples.html">Examples</a></li>
     </ul>
   </li>
@@ -328,6 +330,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#context-in-the-overall-project--references-to-other-modules" id="markdown-toc-context-in-the-overall-project--references-to-other-modules">Context in the Overall Project / References to Other Modules</a></li>
+  <li><a href="#study-protocol-and-data-collection-time-points" id="markdown-toc-study-protocol-and-data-collection-time-points">Study Protocol and Data Collection Time Points</a></li>
   <li><a href="#references" id="markdown-toc-references">References</a></li>
 </ul>
 
@@ -366,6 +369,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <strong>2.</strong>	The information model presented here currently does not use extended metadata on provenance or quality.
 No further dependencies on other modules are known to the team.</p>
 
+<h3 id="study-protocol-and-data-collection-time-points">Study Protocol and Data Collection Time Points</h3>
+
+<p>The module describes the study, the research subjects and the inclusion and exclusion criteria. To assign collected data (e.g. QuestionnaireResponse, Observation, specimen) to a position in the study schedule, the data collection schedule is needed as well. The following model is intended for this, following the HL7 IG <a href="https://hl7.org/fhir/uv/vulcan-schedule/">Clinical Study Schedule of Activities</a>:</p>
+
+<ul>
+  <li><strong>Study protocol:</strong> <code class="language-plaintext highlighter-rouge">ResearchStudy.protocol</code> (must-support) references a <code class="language-plaintext highlighter-rouge">PlanDefinition</code> with <code class="language-plaintext highlighter-rouge">type = clinical-protocol</code>. Each scheduled time point is an <code class="language-plaintext highlighter-rouge">action</code> with an <code class="language-plaintext highlighter-rouge">action.id</code> that is unique within the PlanDefinition and serves as visit code. The time relation to a reference event (e.g. enrolment, discharge, surgery) is given via <code class="language-plaintext highlighter-rouge">action.relatedAction</code> with <code class="language-plaintext highlighter-rouge">offsetDuration</code>, repetitions via <code class="language-plaintext highlighter-rouge">action.timing[x]</code>. The instrument or activity to be used is given in <code class="language-plaintext highlighter-rouge">action.definition[x]</code> (Questionnaire or ActivityDefinition).</li>
+  <li><strong>Subject plan:</strong> A <code class="language-plaintext highlighter-rouge">CarePlan</code> instantiates the protocol per research subject (<code class="language-plaintext highlighter-rouge">instantiatesCanonical</code> to the PlanDefinition, <code class="language-plaintext highlighter-rouge">subject</code> = Patient). Each time point has an <code class="language-plaintext highlighter-rouge">activity</code> with the visit code in <code class="language-plaintext highlighter-rouge">detail.code</code>, the target window in <code class="language-plaintext highlighter-rouge">detail.scheduled[x]</code> and the result in <code class="language-plaintext highlighter-rouge">outcomeReference</code>.</li>
+  <li><strong>Collected data</strong> reference the subject plan via <code class="language-plaintext highlighter-rouge">basedOn</code>.</li>
+</ul>
+
+<p>Dedicated MII profiles for the study protocol (PlanDefinition) and the subject plan (CarePlan) are planned for a later version of the module and will be aligned with the PRO module (data collection context). Until then, the FHIR base resources are used according to the model above.</p>
+
 <h3 id="references">References</h3>
 
 <p>This version was discussed together with representatives of the <a href="https://forschen-fuer-gesundheit.de/" title="FDGP">German Research Data Portal for Health</a> (FDPG).
@@ -397,7 +412,7 @@ This draft was created together with representatives from other publicly funded 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -558,6 +558,17 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "value",
+        "valueString" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "special-url"
+      },
+      {
+        "url" : "value",
         "valueString" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByCombination"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
@@ -938,7 +949,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/associated-party-role-vs"
       },
       "name" : "Associated Party Role",
-      "description" : "Value set of roles that an associated party may have in relation to a research study.",
+      "description" : "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-ValueSet http://hl7.org/fhir/uv/xver/ValueSet/R5-research-study-party-role-for-R4, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.",
       "exampleBoolean" : false
     },
     {
@@ -954,7 +965,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "CodeSystem/associated-party-role-cs"
       },
       "name" : "Associated Party Role Code System",
-      "description" : "Roles that an associated party may have in relation to an entity such as a research study.",
+      "description" : "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-CodeSystem http://hl7.org/fhir/research-study-party-role, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.",
       "exampleBoolean" : false
     },
     {
@@ -1235,6 +1246,22 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-ex-studie-backport-recruitment-eligibility"
+      },
+      "name" : "MII EX Studie Backport Recruitment Eligibility",
+      "description" : "R5-Backport des Elements ResearchStudy.recruitment.eligibility zur Referenzierung der Ein- und Ausschlusskriterien eines Forschungsvorhabens in FHIR R4.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-mii-ex-studie-eligibility.html"
       }],
       "reference" : {
@@ -1343,17 +1370,49 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
+        "valueString" : "NamingSystem"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-studie-beteiligte-person.html"
+        "valueUri" : "NamingSystem-mii-ns-studie-drks.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-pr-studie-beteiligte-person"
+        "reference" : "NamingSystem/mii-ns-studie-drks"
       },
-      "name" : "MII PR Studie Beteiligte Person",
-      "description" : "Dieses Profil beschreibt eine beteiligte Person innerhalb einer Studie in der Medizininformatik-Initiative.",
+      "name" : "MII NS Studie DRKS",
+      "description" : "Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-mii-ns-studie-eudract.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/mii-ns-studie-eudract"
+      },
+      "name" : "MII NS Studie EudraCT",
+      "description" : "Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "NamingSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "NamingSystem-mii-ns-studie-utn.html"
+      }],
+      "reference" : {
+        "reference" : "NamingSystem/mii-ns-studie-utn"
+      },
+      "name" : "MII NS Studie UTN",
+      "description" : "Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.",
       "exampleBoolean" : false
     },
     {
@@ -1418,6 +1477,22 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII PR Studie Register",
       "description" : "Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-studie-beteiligte-person.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-studie-beteiligte-person"
+      },
+      "name" : "MII PR Studie Rolle beteiligte Person",
+      "description" : "Dieses Profil beschreibt die Rolle einer an einer Studie beteiligten Person, z. B. die Studienleitung, einschließlich der zugehörigen Organisation und Kontaktdaten in der Medizininformatik-Initiative.",
       "exampleBoolean" : false
     },
     {
@@ -1692,7 +1767,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/research-study-category-vs"
       },
       "name" : "Research Study Category",
-      "description" : "Value set of high-level categories describing the type of a research study.",
+      "description" : "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses ValueSet diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.",
       "exampleBoolean" : false
     },
     {
@@ -1708,7 +1783,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "CodeSystem/research-study-category-cs"
       },
       "name" : "Research Study Category Code System",
-      "description" : "High-level categories describing the overall type of a research study.",
+      "description" : "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses CodeSystem diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.",
       "exampleBoolean" : false
     },
     {
@@ -1724,7 +1799,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "SearchParameter/ResearchStudy-akronym"
       },
       "name" : "ResearchStudy-akronym",
-      "description" : "Suchparameter für ResearchStudy.extension:Akronym",
+      "description" : "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym",
       "exampleBoolean" : false
     },
     {
@@ -2114,6 +2189,24 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
             {
               "url" : "content",
               "valueString" : "Code Systems"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        },
+        "generation" : "markdown"
+      },
+      {
+        "nameUrl" : "naming-systems.html",
+        "title" : "NamingSystems",
+        "_title" : {
+          "extension" : [{
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Naming Systems"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]

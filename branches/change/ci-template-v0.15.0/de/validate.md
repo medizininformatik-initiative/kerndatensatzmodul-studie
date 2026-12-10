@@ -72,11 +72,11 @@ FHIR-Instanz (JSON oder XML)
 Profil dieses Leitfadens (optional)
 
 - keines: der Validator nutzt meta.profile der Instanz -
-MII PR Studie Beteiligte Person (PractitionerRole)
 MII PR Studie Dokument (DocumentReference)
 MII PR Studie EinAuschlussKriterium (EvidenceVariable)
 MII PR Studie Proband (ResearchSubject)
 MII PR Studie Regiester (Library)
+MII PR Studie Rolle beteiligte Person (PractitionerRole)
 MII PR Studie Studie (ResearchStudy)
 MII PR Studie Studieneinschluss Anfrage (ServiceRequest)
 

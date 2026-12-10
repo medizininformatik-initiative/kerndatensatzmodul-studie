@@ -238,6 +238,8 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <li><a href="value-sets.html">Value Sets</a></li>
       <li><a href="code-systems.html">Code Systems</a></li>
+      <!-- Module-specific (HDB-1122), not part of the TF-KDS standard structure -->
+      <li><a href="naming-systems.html">Naming Systems</a></li>
       <li><a href="examples.html">Examples</a></li>
     </ul>
   </li>
@@ -329,6 +331,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#logical-models" id="markdown-toc-logical-models">Logical Models</a></li>
   <li><a href="#data-sets-incl-descriptions" id="markdown-toc-data-sets-incl-descriptions">Data Sets incl. Descriptions</a></li>
+  <li><a href="#note-on-organization" id="markdown-toc-note-on-organization">Note on Organization</a></li>
 </ul>
 
 </div>
@@ -360,6 +363,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><em>The tabular element overview (element id and description) is rendered on the logical model artifact page; the former FQL table targeted the non-existent ext-space canonical <code class="language-plaintext highlighter-rouge">…/fhir/ext/modul-studie/…/LogicalModel/Studie</code> (source finding, see the migration report).</em></p>
 
+<h3 id="note-on-organization">Note on Organization</h3>
+
+<p>The <strong>Medizinisches Forschungsvorhaben</strong> module does not profile the <code class="language-plaintext highlighter-rouge">Organization</code> resource. Organizations are represented with the FHIR base resource <code class="language-plaintext highlighter-rouge">Organization</code>. Reusing an organization profile from the MII Strukturdaten module was planned but not implemented.</p>
+
+<p>For the element <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> of the contacts in the logical model (<code class="language-plaintext highlighter-rouge">Kontakt</code>, <code class="language-plaintext highlighter-rouge">Beteiligter.Kontakt</code>, <code class="language-plaintext highlighter-rouge">Studienleiter.Kontakt</code>, <code class="language-plaintext highlighter-rouge">Sponsor.Kontakt</code>): it denotes the organizational affiliation of the contact person, i.e. the name of the institution the person belongs to, and is represented in <code class="language-plaintext highlighter-rouge">Organization.name</code>. For involved persons and the study lead, the institution is referenced via <code class="language-plaintext highlighter-rouge">PractitionerRole.organization</code>, see the mapping on the profile <a href="StructureDefinition-mii-pr-studie-beteiligte-person.html">MII PR Studie Rolle beteiligte Person</a>.</p>
+
 
 
 
@@ -385,7 +394,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

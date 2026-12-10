@@ -238,6 +238,8 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <li><a href="value-sets.html">Value Sets</a></li>
       <li><a href="code-systems.html">Code Systems</a></li>
+      <!-- Module-specific (HDB-1122), not part of the TF-KDS standard structure -->
+      <li><a href="naming-systems.html">Naming Systems</a></li>
       <li><a href="examples.html">Examples</a></li>
     </ul>
   </li>
@@ -330,7 +332,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#fhir-profiles" id="markdown-toc-fhir-profiles">FHIR Profiles</a></li>
   <li><a href="#overview-of-the-profiles" id="markdown-toc-overview-of-the-profiles">Overview of the Profiles</a></li>
   <li><a href="#mandatory--must-support-elements" id="markdown-toc-mandatory--must-support-elements">Mandatory / must-support Elements</a></li>
-  <li><a href="#organization-organization" id="markdown-toc-organization-organization">Organization (Organization)</a></li>
 </ul>
 
 </div>
@@ -350,7 +351,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- Migrated 2026-08-31 from ImplementationGuide-2027.x.x-EN/MIIIGModulStudie/TechnischeImplementierung/FHIR-Profile/Index.page.md + Organization.page.md (verbatim transfer per
      migration-log/page-map.tsv;
      foreign-project Warning.jpg render -> tree-local image; Organization page = cross-module
-     Strukturdaten usage (no local profile), kept as a section here;
+     Strukturdaten usage (no local profile); section removed in the 2027 ballot (HDB-1115),
+     note moved to logical-models.md;
      owner-authored translation from the 2027-EN guide tree) -->
 <h3 id="fhir-profiles">FHIR Profiles</h3>
 
@@ -377,9 +379,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Describes a study in the Medical Informatics Initiative.</td>
     </tr>
     <tr>
-      <td><a href="StructureDefinition-mii-pr-studie-beteiligte-person.html">MII PR Studie Beteiligte Person</a></td>
+      <td><a href="StructureDefinition-mii-pr-studie-beteiligte-person.html">MII PR Studie Rolle beteiligte Person</a></td>
       <td>PractitionerRole</td>
-      <td>Describes a person involved in a study in the Medical Informatics Initiative.</td>
+      <td>Describes the role of a person involved in a study in the Medical Informatics Initiative.</td>
     </tr>
     <tr>
       <td><a href="StructureDefinition-mii-pr-studie-proband.html">MII PR Studie Proband</a></td>
@@ -426,104 +428,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<p><br /><br /></p>
-
-<h3 id="organization-organization">Organization (Organization)</h3>
-
-<hr />
-
-<h4 id="existing-profiles-core-data-set-medical-informatics-initiative">Existing Profiles Core Data Set Medical Informatics Initiative</h4>
-
-<p>The concept of "organization" is already defined by the core data set of the Medical Informatics Initiative in the Structural Data module. This specification is reused within the framework of this module, but has <strong>not yet been finally balloted</strong>.</p>
-
-<p>See profile <a href="https://simplifier.net/guide/modulstruktur-leitfaden-version1.0?version=current">"Profile - MI-I - Organisation - Organization"</a> - draft status.</p>
-
-<p>Canonical URL: <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/core/modul-strukturdaten/StructureDefinition/Organization</code></p>
-
-<!---
-Please note that all further specifications and mandatory fields of the core data set module must be observed. Further information can be found in the section of the [ImplementationGuide - Structural Data Module](https://simplifier.net/guide/modulstruktur-leitfaden-version1.0?version=current).
-
----
--->
-
-<h4 id="mapping-organization-organization---study-module">Mapping Organization (Organization) - Study Module</h4>
-
-<hr />
-
-<table>
-  <thead>
-    <tr>
-      <th>FHIR Element</th>
-      <th>Logical Data Set</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Feedback is requested on whether this element is relevant, and how this element should be mapped</td>
-      <td>Forschungsvorhaben.Kontakt.Grad</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.name.given</td>
-      <td>Forschungsvorhaben.Kontakt.Vorname</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.name.family</td>
-      <td>Forschungsvorhaben.Kontakt.Nachname</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.address.line + Address.line.extension:strasse</td>
-      <td>Forschungsvorhaben.Kontakt.Adresse.Strasse</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.address.line+ Address.line.extension:hausnummer</td>
-      <td>Forschungsvorhaben.Kontakt.Adresse.Hausnummer</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.address.postalCode</td>
-      <td>Forschungsvorhaben.Kontakt.Adresse.PLZ</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.address.city</td>
-      <td>Forschungsvorhaben.Kontakt.Adresse.Wohnort</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.address.country</td>
-      <td>Forschungsvorhaben.Kontakt.Adresse.Land</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.telecom</td>
-      <td>Forschungsvorhaben.Kontakt.Email</td>
-    </tr>
-    <tr>
-      <td>Organization.contact.telecom</td>
-      <td>Forschungsvorhaben.Kontakt.Tel</td>
-    </tr>
-    <tr>
-      <td>Organization.name</td>
-      <td>Forschungsvorhaben.Kontakt.Zugehoerigkeit</td>
-    </tr>
-  </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr>
-      <th>FHIR Element</th>
-      <th>Logical Data Set</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Organization.address</td>
-      <td>Forschungsvorhaben.Standort.Adresse</td>
-    </tr>
-    <tr>
-      <td>Organization.name</td>
-      <td>Forschungsvorhaben.Standort.Name</td>
-    </tr>
-  </tbody>
-</table>
-
 
 
 
@@ -549,7 +453,7 @@ Please note that all further specifications and mandatory fields of the core dat
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

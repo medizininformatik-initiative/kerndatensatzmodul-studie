@@ -270,6 +270,13 @@
       ]
     },
     {
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
+      "title": "MII EX Studie Backport Recruitment Eligibility",
+      "types": [
+        "Reference"
+      ]
+    },
+    {
       "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
       "title": "MII EX Studie Akronym",
       "types": [
@@ -362,8 +369,8 @@
       "types": [
         "date",
         "string",
-        "integer",
-        "integer",
+        "unsignedInt",
+        "unsignedInt",
         "date",
         "base64Binary",
         "boolean",
@@ -429,7 +436,7 @@
     "PractitionerRole": [
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-beteiligte-person",
-        "title": "MII PR Studie Beteiligte Person"
+        "title": "MII PR Studie Rolle beteiligte Person"
       }
     ],
     "DocumentReference": [
@@ -490,11 +497,21 @@
       "Bundle.entry.resource.characteristic",
       "EvidenceVariable.characteristic"
     ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url": [
+      "NamingSystem"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version": [
+      "NamingSystem"
+    ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty": [
       "Bundle.entry.resource",
       "ResearchStudy"
     ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label": [
+      "Bundle.entry.resource",
+      "ResearchStudy"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility": [
       "Bundle.entry.resource",
       "ResearchStudy"
     ],
@@ -612,19 +629,29 @@
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type": [
       "StructureDefinition.snapshot.element.type"
     ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status": [
+      "StructureDefinition",
+      "StructureDefinition.differential.element",
+      "StructureDefinition.snapshot.element"
+    ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg": [
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CodeSystem.description",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
+      "NamingSystem.description",
       "StructureDefinition.description",
+      "StructureDefinition.differential.element.comment",
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
+      "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
-      "StructureDefinition.title"
+      "StructureDefinition.title",
+      "ValueSet.description"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
       "ImplementationGuide.definition"
@@ -652,11 +679,9 @@
       "ValueSet.meta"
     ],
     "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym": [
-      "Bundle.entry.resource",
       "ResearchStudy"
     ],
     "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility": [
-      "Bundle.entry.resource",
       "ResearchStudy"
     ],
     "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-ethikvotum": [

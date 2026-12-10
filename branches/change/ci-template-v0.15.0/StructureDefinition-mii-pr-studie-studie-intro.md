@@ -31,14 +31,7 @@ Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative.
 
 **NamingSystems**
 
-Für folgende Studienregister werden bereits Preferred URLs für die dazugehörigen NamingSystems definiert:
-
-| Register | URL |
-|----------|-----|
-| clinicaltrials.gov | https://clinicaltrials.gov |
-| Deutsches Register Klinischer Studien (DRKS) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks |
-| Universal Trial Number (UTN) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn |
-| EudraCT | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract |
+Die für `ResearchStudy.identifier` zu verwendenden Identifier-Systeme der Studienregister (ClinicalTrials.gov, DRKS, UTN, EudraCT, CTIS) sind zentral auf der Seite [NamingSystems](naming-systems.html) zusammengestellt.
 
 ---
 
@@ -49,9 +42,9 @@ Für folgende Studienregister werden bereits Preferred URLs für die dazugehöri
 | ResearchStudy.title |  Forschungsvorhaben.Titel  |
 | ResearchStudy.focus |  Forschungsvorhaben.Studienfokus |
 | ResearchStudy.keyword |  Forschungsvorhaben.Schlagwort |
-| ResearchStudy.extension:OeffentlicherTitel |  Forschungsvorhaben.Titel.OeffentlicherTitel |
-| ResearchStudy.extension:WissenschaftlicherTitel |  Forschungsvorhaben.Titel.WissenschaftlicherTitel |
-| ResearchStudy.extension:Akronym |  Forschungsvorhaben.Titel.Akronym |
+| ResearchStudy.extension:Label (type = plain-language) |  Forschungsvorhaben.Titel.OeffentlicherTitel |
+| ResearchStudy.extension:Label (type = scientific) |  Forschungsvorhaben.Titel.WissenschaftlicherTitel |
+| ResearchStudy.extension:Label (type = acronym) |  Forschungsvorhaben.Titel.Akronym |
 | ResearchStudy.extension:Rekrutierungsstart |  Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
 | ResearchStudy.arm.name |  Forschungsvorhaben.Studiendesign.Studienarm.Name |
 | ResearchStudy.category |  Forschungsvorhaben.Studiendesign.Studientyp |

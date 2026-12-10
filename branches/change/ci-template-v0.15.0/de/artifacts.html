@@ -68,8 +68,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"18"}
-    h3,h4,h5,h6{--heading-prefix:"18.0"}</style>
+    <style type="text/css">h2{--heading-prefix:"19"}
+    h3,h4,h5,h6{--heading-prefix:"19.0"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -212,6 +212,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -316,10 +318,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          <a href="#7">Terminologie: CodeSysteme</a>
       </li>
       <li>
-         <a href="#8">Beispiel: Beispielinstanzen</a>
+         <a href="#8">Terminologie: NamingSysteme</a>
       </li>
       <li>
-         <a href="#9">Sonstige</a>
+         <a href="#9">Beispiel: Beispielinstanzen</a>
+      </li>
+      <li>
+         <a href="#10">Sonstige</a>
       </li>
    </ul>
 </div>
@@ -422,7 +427,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Suchparameter für ResearchStudy.extension:Akronym</p>
+<p>Suchparameter für das Akronym: ResearchStudy.extension:Label mit type = acronym sowie die abgekündigte ResearchStudy.extension:Akronym</p>
 </td>
          </tr>
          <tr>
@@ -575,18 +580,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-beteiligte-person.html"
-                  title="StructureDefinition/mii-pr-studie-beteiligte-person">
-                  <span title="StructureDefinition/mii-pr-studie-beteiligte-person">MII PR Studie Beteiligte Person
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt eine beteiligte Person innerhalb einer Studie in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="StructureDefinition-mii-pr-studie-dokument.html"
                   title="StructureDefinition/mii-pr-studie-dokument">
                   <span title="StructureDefinition/mii-pr-studie-dokument">MII PR Studie Dokument
@@ -631,6 +624,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-mii-pr-studie-beteiligte-person.html"
+                  title="StructureDefinition/mii-pr-studie-beteiligte-person">
+                  <span title="StructureDefinition/mii-pr-studie-beteiligte-person">MII PR Studie Rolle beteiligte Person
+</span>
+               </a>
+            </td>
+            <td>
+<p>Dieses Profil beschreibt die Rolle einer an einer Studie beteiligten Person, z. B. die Studienleitung, einschließlich der zugehörigen Organisation und Kontaktdaten in der Medizininformatik-Initiative.</p>
 </td>
          </tr>
          <tr>
@@ -723,6 +728,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>R5-Backport des Elements ResearchStudy.label zur Abbildung zusätzlicher Titel und Bezeichnungen eines Forschungsvorhabens in FHIR R4.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.html"
+                  title="StructureDefinition/mii-ex-studie-backport-recruitment-eligibility">
+                  <span title="StructureDefinition/mii-ex-studie-backport-recruitment-eligibility">MII EX Studie Backport Recruitment Eligibility
+</span>
+               </a>
+            </td>
+            <td>
+<p>R5-Backport des Elements ResearchStudy.recruitment.eligibility zur Referenzierung der Ein- und Ausschlusskriterien eines Forschungsvorhabens in FHIR R4.</p>
 </td>
          </tr>
          <tr>
@@ -850,7 +867,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Value set of roles that an associated party may have in relation to a research study.</p>
+<p>Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-ValueSet http://hl7.org/fhir/uv/xver/ValueSet/R5-research-study-party-role-for-R4, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.</p>
 </td>
          </tr>
          <tr>
@@ -862,7 +879,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Value set of high-level categories describing the type of a research study.</p>
+<p>Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses ValueSet diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.</p>
 </td>
          </tr>
       </tbody>
@@ -882,7 +899,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Roles that an associated party may have in relation to an entity such as a research study.</p>
+<p>Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-CodeSystem http://hl7.org/fhir/research-study-party-role, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.</p>
 </td>
          </tr>
          <tr>
@@ -894,12 +911,56 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>High-level categories describing the overall type of a research study.</p>
+<p>Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Studientyps. Dieses CodeSystem diente nur den Beispielen. ResearchStudy.category ist nicht gebunden, es sollen Standardterminologien wie SNOMED CT oder NCIt verwendet werden. Bleibt nur aus Kompatibilitätsgründen erhalten.</p>
 </td>
          </tr>
       </tbody>
    </table>
    <a name="8"> </a>
+   <h3>Terminologie: NamingSysteme </h3>
+    <p>Diese definieren Identifikator- und/oder CodeSystem-Identitäten, die von Systemen verwendet werden, die mit diesem Implementierungsleitfaden konform sind.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="NamingSystem-mii-ns-studie-drks.html"
+                  title="NamingSystem/mii-ns-studie-drks">
+                  <span title="NamingSystem/mii-ns-studie-drks">MII NS Studie DRKS
+</span>
+               </a>
+            </td>
+            <td>
+<p>Identifier-System für Studien-IDs des Deutschen Registers Klinischer Studien (DRKS), z. B. DRKS00031294.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="NamingSystem-mii-ns-studie-eudract.html"
+                  title="NamingSystem/mii-ns-studie-eudract">
+                  <span title="NamingSystem/mii-ns-studie-eudract">MII NS Studie EudraCT
+</span>
+               </a>
+            </td>
+            <td>
+<p>Identifier-System für EudraCT-Nummern klinischer Prüfungen in der EU, z. B. 2019-001234-56. Gilt für Studien, die vor dem Übergang zum EU Clinical Trials Information System (CTIS) registriert wurden.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="NamingSystem-mii-ns-studie-utn.html"
+                  title="NamingSystem/mii-ns-studie-utn">
+                  <span title="NamingSystem/mii-ns-studie-utn">MII NS Studie UTN
+</span>
+               </a>
+            </td>
+            <td>
+<p>Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="9"> </a>
    <h3>Beispiel: Beispielinstanzen </h3>
     <p>Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Systemen produziert und konsumiert werden, die mit diesem Implementierungsleitfaden konform sind.</p>
 <table class="grid">
@@ -1111,7 +1172,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
       </tbody>
    </table>
-   <a name="9"> </a>
+   <a name="10"> </a>
    <h3>Sonstige </h3>
     <p>Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, die in keine der anderen Kategorien passen.</p>
 <table class="grid">
@@ -1152,7 +1213,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -70,8 +70,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"18.40"}
-    h3,h4,h5,h6{--heading-prefix:"18.40"}</style>
+    <style type="text/css">h2{--heading-prefix:"19.41"}
+    h3,h4,h5,h6{--heading-prefix:"19.41"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -214,6 +214,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -322,12 +324,12 @@
 
 <h2 id="root">: Associated Party Role</h2>
 
-  <table class="colsi">
+  <table class="colsdp">
     <tr>
 
       <td colspan="2">
         
-          Active
+          Retired
           
 
             Stand: 
@@ -547,7 +549,7 @@
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.version">version</a>" : "2027.0.0-ballot",
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.name">name</a>" : "AssociatedPartyRoleVS",
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.title">title</a>" : "Associated Party Role",
-  "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.status">status</a>" : "active",
+  "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.status">status</a>" : "retired",
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.experimental">experimental</a>" : false,
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.date">date</a>" : "2026-01-09",
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.publisher">publisher</a>" : "NUM-DIZ",
@@ -562,7 +564,7 @@
       ]
     }
   ],
-  "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.description">description</a>" : "Value set of roles that an associated party may have in relation to a research study.",
+  "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.description">description</a>" : "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf eine Studie haben kann. Ersetzt durch das HL7-ValueSet http://hl7.org/fhir/uv/xver/ValueSet/R5-research-study-party-role-for-R4, an das die Extension MII EX Studie Backport AssociatedParty gebunden ist. Bleibt nur aus Kompatibilitätsgründen erhalten.",
   "<a href="http://hl7.org/fhir/R4/valueset.html#ValueSet.jurisdiction">jurisdiction</a>" : [
     {
       "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
@@ -611,7 +613,7 @@
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

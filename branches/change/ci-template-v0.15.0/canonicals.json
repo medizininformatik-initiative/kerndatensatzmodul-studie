@@ -76,6 +76,13 @@
   "name" : "MII_EX_Studie_Backport_Label"
 },
 {
+  "id" : "mii-ex-studie-backport-recruitment-eligibility",
+  "type" : "StructureDefinition",
+  "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_EX_Studie_Backport_Recruitment_Eligibility"
+},
+{
   "id" : "MII-CPS-Metadata-Studie",
   "type" : "CapabilityStatement",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/CapabilityStatement/metadata",
@@ -107,6 +114,27 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/Library/mii-exa-studie-register",
   "version" : "2027.0.0-ballot",
   "name" : "DRKS - Deutsches Register Klinischer Studien"
+},
+{
+  "id" : "mii-ns-studie-drks",
+  "type" : "NamingSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-drks",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_NS_Studie_DRKS"
+},
+{
+  "id" : "mii-ns-studie-eudract",
+  "type" : "NamingSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-eudract",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_NS_Studie_EudraCT"
+},
+{
+  "id" : "mii-ns-studie-utn",
+  "type" : "NamingSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-utn",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_NS_Studie_UTN"
 },
 {
   "id" : "DocumentReference-size",
@@ -281,7 +309,7 @@
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-beteiligte-person",
   "version" : "2027.0.0-ballot",
-  "name" : "MII_PR_Studie_Beteiligte_Person"
+  "name" : "MII_PR_Studie_Rolle_Beteiligte_Person"
 },
 {
   "id" : "mii-pr-studie-dokument",

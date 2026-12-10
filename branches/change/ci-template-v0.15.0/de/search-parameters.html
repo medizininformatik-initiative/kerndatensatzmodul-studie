@@ -212,6 +212,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -689,7 +691,7 @@ definiert. Modulübergreifende Suchparameter definiert das Meta-Modul.</p>
 
     <p><code class="language-plaintext highlighter-rouge">GET [base]/ResearchStudy?akronym=LIFE ADULT</code></p>
 
-    <p>Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Akronym" finden sich in der <a href="http://hl7.org/fhir/R4/search.html#string">FHIR-Basisspezifikation - Abschnitt "string"</a>.</p>
+    <p>Anwendungshinweise: Der Suchparameter durchsucht das Akronym in "ResearchStudy.extension:Label" mit <code class="language-plaintext highlighter-rouge">type = acronym</code> sowie in der abgekündigten "ResearchStudy.extension:Akronym". Weitere Informationen zur Suche nach Zeichenketten finden sich in der <a href="http://hl7.org/fhir/R4/search.html#string">FHIR-Basisspezifikation - Abschnitt "string"</a>.</p>
   </li>
   <li>
     <p>Der Suchparameter "finanzierung" MUSS unterstützt werden:</p>
@@ -930,7 +932,7 @@ definiert. Modulübergreifende Suchparameter definiert das Meta-Modul.</p>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

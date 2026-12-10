@@ -72,11 +72,11 @@ FHIR instance (JSON or XML)
 Profile of this guide (optional)
 
 - none: the validator uses the instance's meta.profile -
-MII PR Study Participant (PractitionerRole)
 MII PR Study Document (DocumentReference)
 MII PR Study Inclusion/Exclusion Criterion (EvidenceVariable)
 MII PR Study Subject (ResearchSubject)
 MII PR Study Registry (Library)
+MII PR Study Involved Person Role (PractitionerRole)
 MII PR Study Study (ResearchStudy)
 MII PR Studie Studieneinschluss Anfrage (ServiceRequest)
 

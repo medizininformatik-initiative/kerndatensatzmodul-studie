@@ -221,6 +221,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -409,11 +411,11 @@ Sitzung.</p>
     <label for="ig-validate-profile-pick-de">Profil dieses Leitfadens (optional)</label>
     <select id="ig-validate-profile-pick-de" name="profile-pick" class="form-control">
       <option value="">- keines: der Validator nutzt meta.profile der Instanz -</option>
-      <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-beteiligte-person">MII PR Studie Beteiligte Person (PractitionerRole)</option>
       <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-dokument">MII PR Studie Dokument (DocumentReference)</option>
       <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-ein-auschluss-kriterium">MII PR Studie EinAuschlussKriterium (EvidenceVariable)</option>
       <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-proband">MII PR Studie Proband (ResearchSubject)</option>
       <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-register">MII PR Studie Regiester (Library)</option>
+      <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-beteiligte-person">MII PR Studie Rolle beteiligte Person (PractitionerRole)</option>
       <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie">MII PR Studie Studie (ResearchStudy)</option>
       <option value="https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage">MII PR Studie Studieneinschluss Anfrage (ServiceRequest)</option>
     </select>
@@ -451,7 +453,7 @@ Sitzung.</p>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 10:32+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
