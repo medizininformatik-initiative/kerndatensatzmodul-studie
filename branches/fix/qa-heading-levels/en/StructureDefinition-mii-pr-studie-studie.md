@@ -60,8 +60,8 @@ The identifier systems of the study registries to be used for `ResearchStudy.ide
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Studientyp |
 | ResearchStudy.extension:Rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
 | ResearchStudy.extension:Rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Anzahl |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit |
-| ResearchStudy.extension:RekrutierungsstandDatum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum |
+| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Genauigkeit |
+| ResearchStudy.extension:RekrutierungsstandDatum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Datum |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Randomisierungsmethode |
 
 | | |

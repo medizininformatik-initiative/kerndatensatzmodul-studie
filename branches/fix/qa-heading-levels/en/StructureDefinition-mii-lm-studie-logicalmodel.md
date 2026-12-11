@@ -1428,8 +1428,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       }]
     },
     {
-      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit",
-      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit",
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Genauigkeit",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Genauigkeit",
       "short" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "definition" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "min" : 0,
@@ -1439,8 +1439,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       }]
     },
     {
-      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum",
-      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum",
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Datum",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Datum",
       "short" : "Datum eines Rekrutierungsstands einer Studie",
       "definition" : "Datum eines Rekrutierungsstands einer Studie",
       "min" : 0,
