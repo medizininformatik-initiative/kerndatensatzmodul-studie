@@ -14,7 +14,7 @@
  
 This profile describes the role of a person involved in a study, e.g. the study lead, including the associated organization and contact details in the Medical Informatics Initiative. 
 
-## Involved Person Role (PractitionerRole)
+### Involved Person Role (PractitionerRole)
 
 -------
 

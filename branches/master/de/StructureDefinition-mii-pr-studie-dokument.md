@@ -14,7 +14,7 @@
  
 Dieses Profil beschreibt ein Dokument/Publikation in der Medizininformatik-Initiative. 
 
-## Dokument (DocumentReference)
+### Dokument (DocumentReference)
 
 -------
 

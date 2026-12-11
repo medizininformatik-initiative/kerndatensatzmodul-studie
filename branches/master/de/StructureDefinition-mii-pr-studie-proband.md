@@ -14,7 +14,7 @@
  
 Dieses Profil beschreibt eine Proband*in in der Medizininformatik-Initiative. 
 
-## Proband:in (ResearchSubject)
+### Proband:in (ResearchSubject)
 
 -------
 

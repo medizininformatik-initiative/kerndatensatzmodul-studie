@@ -329,13 +329,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#new-profiles-and-functionality-1" id="markdown-toc-new-profiles-and-functionality-1">New Profiles and Functionality</a></li>
-  <li><a href="#implementation-guide-improvements" id="markdown-toc-implementation-guide-improvements">Implementation Guide Improvements</a></li>
-  <li><a href="#example-data-extensions" id="markdown-toc-example-data-extensions">Example Data Extensions</a></li>
-  <li><a href="#validation-and-quality-improvements" id="markdown-toc-validation-and-quality-improvements">Validation and Quality Improvements</a></li>
-  <li><a href="#technical-improvements" id="markdown-toc-technical-improvements">Technical Improvements</a></li>
-  <li><a href="#conformance-and-standards" id="markdown-toc-conformance-and-standards">Conformance and Standards</a></li>
-  <li><a href="#translations" id="markdown-toc-translations">Translations</a></li>
+  <li><a href="#version-202700-in-preparation" id="markdown-toc-version-202700-in-preparation">Version 2027.0.0 (in preparation)</a></li>
+  <li><a href="#changes-ballot-version-v202700-ballot-as-of-14092026" id="markdown-toc-changes-ballot-version-v202700-ballot-as-of-14092026">Changes Ballot version v2027.0.0-ballot (as of 14.09.2026)</a></li>
+  <li><a href="#changes-final-version-v202601-published-09012026" id="markdown-toc-changes-final-version-v202601-published-09012026">Changes final version v2026.0.1 (published 09.01.2026)</a></li>
 </ul>
 
 </div>
@@ -355,7 +351,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      German mirror: input/translations/de/pagecontent/changes.md — both files
      must say the same thing.
 
-     Maintenance rule: add a new `#### Version <x>` section on top for every
+     Maintenance rule: add a new `### Version <x>` section on top for every
      release, in BOTH languages, as part of the release pull request. Never edit
      a released section afterwards. -->
 
@@ -376,13 +372,13 @@ by category:</p>
 
 <!-- 2027 ballot resolution (branch 2027-ballot-issues). Before release:
      set version label and date, replace placeholders for tickets still open. -->
-<h4 id="version-202700-in-preparation">Version 2027.0.0 (in preparation)</h4>
+<h3 id="version-202700-in-preparation">Version 2027.0.0 (in preparation)</h3>
 
 <p>Resolution of the comments from the ballot of version v2027.0.0-ballot. No breaking changes were made: deprecated artifacts are retained, canonical URLs are unchanged.</p>
 
 <!-- TODO: add changes from comments still being worked on. -->
 
-<h5 id="added">Added</h5>
+<h4 id="added">Added</h4>
 
 <ul>
   <li><strong>Extension MII EX Studie Backport Recruitment Eligibility</strong>: R5 backport of <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment.eligibility</code> (<code class="language-plaintext highlighter-rouge">Reference(Group | EvidenceVariable)</code>) referencing the inclusion and exclusion criteria. Must support in the profile MII PR Studie Studie.</li>
@@ -390,7 +386,7 @@ by category:</p>
   <li><strong>Guidance on study protocol and data collection time points</strong>: description of the modelling with PlanDefinition (study protocol) and CarePlan (subject plan) following the HL7 IG Clinical Study Schedule of Activities. Dedicated profiles are planned for a later version.</li>
 </ul>
 
-<h5 id="changed">Changed</h5>
+<h4 id="changed">Changed</h4>
 
 <ul>
   <li><strong>MII PR Studie Studie</strong>:
@@ -406,13 +402,13 @@ by category:</p>
   <li><strong>Extension MII EX Studie Rekrutierung</strong>: <code class="language-plaintext highlighter-rouge">rekrutierungsziel</code> and <code class="language-plaintext highlighter-rouge">rekrutierungsstand</code> changed from <code class="language-plaintext highlighter-rouge">integer</code> to <code class="language-plaintext highlighter-rouge">unsignedInt</code>. The correspondence to R5 <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment</code> is documented.</li>
   <li><strong>MII PR Studie Rolle beteiligte Person</strong> (formerly "MII PR Studie Beteiligte Person"): title and technical name adjusted, the canonical URL is unchanged. <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code> describes the professional role within the organization and is no longer must support. Note on name and degree in the referenced Practitioner, complete mapping. Typo in the explanation of <code class="language-plaintext highlighter-rouge">PractitionerRole.telecom</code> corrected.</li>
   <li><strong>MII PR Studie EinAuschlussKriterium</strong>: note on the expected modelling of inclusion and exclusion criteria as Group in FHIR R6.</li>
-  <li><strong>Logical model</strong>: short description and definition of <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> clarified (organizational affiliation, represented in <code class="language-plaintext highlighter-rouge">Organization.name</code>). The section on Organization was removed from the Profiles page; a note is now on the <a href="logical-models.html">Logical Models</a> page.</li>
+  <li><strong>Logical model</strong>: short description and definition of <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> clarified (organizational affiliation, represented in <code class="language-plaintext highlighter-rouge">Organization.name</code>). The section on Organization was removed from the Profiles page; a note is now on the <a href="logical-models.html">Logical Models</a> page. <code class="language-plaintext highlighter-rouge">Studiendesign.Rekrutierungsstand</code> is now a <code class="language-plaintext highlighter-rouge">BackboneElement</code> with the child elements <code class="language-plaintext highlighter-rouge">Anzahl</code> (<code class="language-plaintext highlighter-rouge">Count</code>), <code class="language-plaintext highlighter-rouge">Genauigkeit</code> and <code class="language-plaintext highlighter-rouge">Datum</code> (<code class="language-plaintext highlighter-rouge">0..1</code> each); it used to be a <code class="language-plaintext highlighter-rouge">Count</code> with child elements, which FHIR does not allow. The count now sits at <code class="language-plaintext highlighter-rouge">Studiendesign.Rekrutierungsstand.Anzahl</code>.</li>
   <li><strong>ClinicalTrials.gov</strong>: the preferred identifier system is now <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov/nctid</code> from HL7 Terminology, previously <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov</code>.</li>
   <li><strong>CapabilityStatement</strong>: <code class="language-plaintext highlighter-rouge">format</code> uses MIME types (<code class="language-plaintext highlighter-rouge">application/fhir+xml</code>, <code class="language-plaintext highlighter-rouge">application/fhir+json</code>).</li>
   <li><strong>Examples</strong>: adapted to the changes above, including role codes from <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/research-study-party-role</code> and an NCIt code for the study category.</li>
 </ul>
 
-<h5 id="deprecated">Deprecated</h5>
+<h4 id="deprecated">Deprecated</h4>
 
 <ul>
   <li><strong>Extension MII EX Studie Eligibility</strong>: replaced by MII EX Studie Backport Recruitment Eligibility. Retained for compatibility, no longer must support.</li>
@@ -424,9 +420,9 @@ by category:</p>
      migration-log/page-map.tsv;
      NOTE queue-②: newest entry is v2026.0.1 — no 2027 section exists yet in the source;
      owner-authored translation from the 2027-EN guide tree) -->
-<h4 id="changes-ballot-version-v202700-ballot-as-of-14092026">Changes Ballot version v2027.0.0-ballot (as of 14.09.2026)</h4>
+<h3 id="changes-ballot-version-v202700-ballot-as-of-14092026">Changes Ballot version v2027.0.0-ballot (as of 14.09.2026)</h3>
 
-<h5 id="new-profiles-and-functionality">New Profiles and Functionality</h5>
+<h4 id="new-profiles-and-functionality">New Profiles and Functionality</h4>
 
 <ul>
   <li>
@@ -442,7 +438,7 @@ by category:</p>
   </li>
 </ul>
 
-<h5 id="bug-fixes">Bug Fixes</h5>
+<h4 id="bug-fixes">Bug Fixes</h4>
 
 <ul>
   <li><strong>Extension context restricted</strong>: Context of the ResearchStudy extensions (study registry, eligibility, acronym, recruitment, funding, ethics approval, backport AssociatedParty/Label) explicitly restricted to ResearchStudy</li>
@@ -458,7 +454,7 @@ by category:</p>
   <li><strong>Broken link fixed</strong>: Reference to the IPS rules on must-support elements updated, warning icon added to the associated table</li>
 </ul>
 
-<h5 id="harmonization-and-technical-improvements">Harmonization and Technical Improvements</h5>
+<h4 id="harmonization-and-technical-improvements">Harmonization and Technical Improvements</h4>
 
 <ul>
   <li><strong>Aliases harmonized</strong>: Terminology aliases unified and standardized (including $SCT, $LNC, $UCUM), usage in examples and profiles adjusted accordingly</li>
@@ -472,9 +468,9 @@ by category:</p>
   <li><strong>Language setting added</strong>: Language tag "de-DE" added to sushi-config.yaml</li>
 </ul>
 
-<h4 id="changes-final-version-v202601-published-09012026">Changes final version v2026.0.1 (published 09.01.2026)</h4>
+<h3 id="changes-final-version-v202601-published-09012026">Changes final version v2026.0.1 (published 09.01.2026)</h3>
 
-<h3 id="new-profiles-and-functionality-1">New Profiles and Functionality</h3>
+<h4 id="new-profiles-and-functionality-1">New Profiles and Functionality</h4>
 
 <ul>
   <li><strong>ResearchSubject Profile</strong>: Adoption of the profile for capturing study participants (subjects) from the Person module
@@ -498,7 +494,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="implementation-guide-improvements">Implementation Guide Improvements</h3>
+<h4 id="implementation-guide-improvements">Implementation Guide Improvements</h4>
 
 <ul>
   <li><strong>Documentation updated</strong>:
@@ -513,7 +509,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="example-data-extensions">Example Data Extensions</h3>
+<h4 id="example-data-extensions">Example Data Extensions</h4>
 
 <ul>
   <li><strong>Test bundle and examples added</strong>:
@@ -530,7 +526,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="validation-and-quality-improvements">Validation and Quality Improvements</h3>
+<h4 id="validation-and-quality-improvements">Validation and Quality Improvements</h4>
 
 <ul>
   <li><strong>HDB issues resolved</strong>:
@@ -550,7 +546,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="technical-improvements">Technical Improvements</h3>
+<h4 id="technical-improvements">Technical Improvements</h4>
 
 <ul>
   <li><strong>Dependencies and Package Management</strong>:
@@ -563,7 +559,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="conformance-and-standards">Conformance and Standards</h3>
+<h4 id="conformance-and-standards">Conformance and Standards</h4>
 
 <ul>
   <li><strong>KDS Release Guideline 2025.0.0 Conformance</strong>:
@@ -575,7 +571,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="translations">Translations</h3>
+<h4 id="translations">Translations</h4>
 
 <ul>
   <li>Translations pull request merged</li>
@@ -607,7 +603,7 @@ by category:</p>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
+          Generated <span title="Fri, Dec 11, 2026 15:01+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

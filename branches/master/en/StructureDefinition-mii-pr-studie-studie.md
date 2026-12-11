@@ -14,7 +14,7 @@
  
 This profile describes a study within the Medical Informatics Initiative. 
 
-## Study (ResearchStudy)
+### Study (ResearchStudy)
 
 -------
 
@@ -32,9 +32,9 @@ This profile describes a study in the Medical Informatics Initiative.
 | ResearchStudy.meta | Must-support, but optional |
 | ResearchStudy.meta.profile | Mandatory for querying in the DIC repository, including the version number of the profile. See[CapabilityStatement](capability-statements.md). Optional in all other cases. |
 | ResearchStudy.identifier | In most cases, there will be no NamingSystem for assigning the business IDs. A local NamingSystem of your own should therefore be used. |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
 | ResearchStudy.extension:Randomisierungsmethode | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
-| ResearchStudy.extension:associatedParty | This extension can be used if more contact persons need to be specified for the study than the cardinality of ResearchStudy.principalInvestigator or ResearchStudy.sponsor allows. |
+| ResearchStudy.extension:AssociatedParty | This extension can be used if more contact persons need to be specified for the study than the cardinality of ResearchStudy.principalInvestigator or ResearchStudy.sponsor allows. |
 | ResearchStudy.category | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
 
 -------
@@ -55,18 +55,18 @@ The identifier systems of the study registries to be used for `ResearchStudy.ide
 | ResearchStudy.extension:Label (type = plain-language) | Forschungsvorhaben.Titel.OeffentlicherTitel |
 | ResearchStudy.extension:Label (type = scientific) | Forschungsvorhaben.Titel.WissenschaftlicherTitel |
 | ResearchStudy.extension:Label (type = acronym) | Forschungsvorhaben.Titel.Akronym |
-| ResearchStudy.extension:Rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
 | ResearchStudy.arm.name | Forschungsvorhaben.Studiendesign.Studienarm.Name |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Studientyp |
-| ResearchStudy.extension:Rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
-| ResearchStudy.extension:Rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit |
-| ResearchStudy.extension:RekrutierungsstandDatum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Anzahl |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Genauigkeit |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Datum |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Randomisierungsmethode |
 
 | | |
 | :--- | :--- |
-| ResearchStudy.extension:finanzierung | Forschungsvorhaben.Finanzierung |
+| ResearchStudy.extension:Finanzierung | Forschungsvorhaben.Finanzierung |
 
 | | |
 | :--- | :--- |

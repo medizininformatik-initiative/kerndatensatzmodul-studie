@@ -14,7 +14,7 @@
  
 Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative. 
 
-## Studie (ResearchStudy)
+### Studie (ResearchStudy)
 
 -------
 
@@ -32,9 +32,9 @@ Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative.
 | ResearchStudy.meta | Must-support, jedoch optional |
 | ResearchStudy.meta.profile | Verpflichtend für die Abfrage im DIZ-Repository inkl. Versionsnummer des Profils. Siehe[CapabilityStatement](capability-statements.md). In allen anderen Fällen optional. |
 | ResearchStudy.identifier | In den meisten Fällen wird kein NamingSystem für die Vergabe der BusinessIDs geben. Ein eigenes lokales NamingSystem sollte daher verwendet werden. |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
 | ResearchStudy.extension:Randomisierungsmethode | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
-| ResearchStudy.extension:associatedParty | Diese Extension kann verwendet werden, falls mehr Kontaktpersonen zu der Studie angegeben werden sollen, als die Kardinalität von ResearchStudy.principalInvestigator oder ResearchStudy.sponsor dies erlaubt. |
+| ResearchStudy.extension:AssociatedParty | Diese Extension kann verwendet werden, falls mehr Kontaktpersonen zu der Studie angegeben werden sollen, als die Kardinalität von ResearchStudy.principalInvestigator oder ResearchStudy.sponsor dies erlaubt. |
 | ResearchStudy.category | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
 
 -------
@@ -55,18 +55,18 @@ Die für `ResearchStudy.identifier` zu verwendenden Identifier-Systeme der Studi
 | ResearchStudy.extension:Label (type = plain-language) | Forschungsvorhaben.Titel.OeffentlicherTitel |
 | ResearchStudy.extension:Label (type = scientific) | Forschungsvorhaben.Titel.WissenschaftlicherTitel |
 | ResearchStudy.extension:Label (type = acronym) | Forschungsvorhaben.Titel.Akronym |
-| ResearchStudy.extension:Rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
 | ResearchStudy.arm.name | Forschungsvorhaben.Studiendesign.Studienarm.Name |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Studientyp |
-| ResearchStudy.extension:Rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
-| ResearchStudy.extension:Rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit |
-| ResearchStudy.extension:RekrutierungsstandDatum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Anzahl |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Genauigkeit |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Datum |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Randomisierungsmethode |
 
 | | |
 | :--- | :--- |
-| ResearchStudy.extension:finanzierung | Forschungsvorhaben.Finanzierung |
+| ResearchStudy.extension:Finanzierung | Forschungsvorhaben.Finanzierung |
 
 | | |
 | :--- | :--- |

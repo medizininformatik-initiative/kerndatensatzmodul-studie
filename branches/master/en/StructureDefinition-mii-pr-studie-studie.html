@@ -443,7 +443,7 @@ MII PR Studie Studie
      the artifact page renders them natively; Suchparameter section moved to
      search-parameters.md per migration-log/page-map.tsv;
      owner-authored translation from the 2027-EN guide tree -->
-<h2 id="study-researchstudy">Study (ResearchStudy)</h2>
+<h3 id="study-researchstudy">Study (ResearchStudy)</h3>
 
 <hr />
 
@@ -480,7 +480,7 @@ MII PR Studie Studie
       <td>In most cases, there will be no NamingSystem for assigning the business IDs. A local NamingSystem of your own should therefore be used.</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:RekrutierungsstandGenauigkeit</td>
+      <td>ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit</td>
       <td>In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet.</td>
     </tr>
     <tr>
@@ -488,7 +488,7 @@ MII PR Studie Studie
       <td>In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet.</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:associatedParty</td>
+      <td>ResearchStudy.extension:AssociatedParty</td>
       <td>This extension can be used if more contact persons need to be specified for the study than the cardinality of ResearchStudy.principalInvestigator or ResearchStudy.sponsor allows.</td>
     </tr>
     <tr>
@@ -541,7 +541,7 @@ MII PR Studie Studie
       <td>Forschungsvorhaben.Titel.Akronym</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:Rekrutierungsstart</td>
+      <td>ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart</td>
       <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstart</td>
     </tr>
     <tr>
@@ -553,20 +553,20 @@ MII PR Studie Studie
       <td>Forschungsvorhaben.Studiendesign.Studientyp</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:Rekrutierungsziel</td>
+      <td>ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel</td>
       <td>Forschungsvorhaben.Studiendesign.Rekrutierungsziel</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:Rekrutierungsstand</td>
-      <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstand</td>
+      <td>ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand</td>
+      <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Anzahl</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:RekrutierungsstandGenauigkeit</td>
-      <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit</td>
+      <td>ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit</td>
+      <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Genauigkeit</td>
     </tr>
     <tr>
-      <td>ResearchStudy.extension:RekrutierungsstandDatum</td>
-      <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum</td>
+      <td>ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum</td>
+      <td>Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Datum</td>
     </tr>
     <tr>
       <td>ResearchStudy.category</td>
@@ -584,7 +584,7 @@ MII PR Studie Studie
   </thead>
   <tbody>
     <tr>
-      <td>ResearchStudy.extension:finanzierung</td>
+      <td>ResearchStudy.extension:Finanzierung</td>
       <td>Forschungsvorhaben.Finanzierung</td>
     </tr>
   </tbody>
@@ -829,7 +829,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">1..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Label for study arm</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 680250be-4f83-477f-ad93-3babe7d6af18
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2e2e5d80-a953-4eb3-88ed-aaab2c39c863
 document.getElementById('cbmii-pr-studie-studieK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-studie-studieK'), 'binding', document.getElementById('cbmii-pr-studie-studieK-binding').checked, document.getElementById('ppmii-pr-studie-studieK'));
 document.getElementById('cbmii-pr-studie-studieK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1158,7 +1158,7 @@ filterDesc(document.getElementById('mii-pr-studie-studieK'), 'obligation', docum
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">1</span><span style="opacity: 0.5">..</span><span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">Label for study arm</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 680250be-4f83-477f-ad93-3babe7d6af18
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2e2e5d80-a953-4eb3-88ed-aaab2c39c863
 document.getElementById('cbmii-pr-studie-studieD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-studie-studieD'), 'binding', document.getElementById('cbmii-pr-studie-studieD-binding').checked, document.getElementById('ppmii-pr-studie-studieD'));
 document.getElementById('cbmii-pr-studie-studieD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1538,7 +1538,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">primary | secondary | exploratory<br class="binding"/><span style="font-weight:bold" title="null" class="binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-research-study-objective-type.html" title="http://hl7.org/fhir/ValueSet/research-study-objective-type" class="binding">ResearchStudyObjectiveType</a><span title="null" class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span title="null" class="binding">)</span><span title="null" class="binding">: </span><span title="null" class="binding">Codes for the kind of study objective.</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 680250be-4f83-477f-ad93-3babe7d6af18
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2e2e5d80-a953-4eb3-88ed-aaab2c39c863
 document.getElementById('cbmii-pr-studie-studieS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-studie-studieS'), 'binding', document.getElementById('cbmii-pr-studie-studieS-binding').checked, document.getElementById('ppmii-pr-studie-studieS'));
 document.getElementById('cbmii-pr-studie-studieS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2170,7 +2170,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">1..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Label for study arm</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 680250be-4f83-477f-ad93-3babe7d6af18
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2e2e5d80-a953-4eb3-88ed-aaab2c39c863
 document.getElementById('cbmii-pr-studie-studieKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-studie-studieKA'), 'binding', document.getElementById('cbmii-pr-studie-studieKA-binding').checked, document.getElementById('ppmii-pr-studie-studieKA'));
 document.getElementById('cbmii-pr-studie-studieKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2498,7 +2498,7 @@ filterDesc(document.getElementById('mii-pr-studie-studieKA'), 'obligation', docu
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">1</span><span style="opacity: 0.5">..</span><span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">Label for study arm</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 680250be-4f83-477f-ad93-3babe7d6af18
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2e2e5d80-a953-4eb3-88ed-aaab2c39c863
 document.getElementById('cbmii-pr-studie-studieDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-studie-studieDA'), 'binding', document.getElementById('cbmii-pr-studie-studieDA-binding').checked, document.getElementById('ppmii-pr-studie-studieDA'));
 document.getElementById('cbmii-pr-studie-studieDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2875,7 +2875,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">primary | secondary | exploratory<br class="binding"/><span style="font-weight:bold" title="null" class="binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-research-study-objective-type.html" title="http://hl7.org/fhir/ValueSet/research-study-objective-type" class="binding">ResearchStudyObjectiveType</a><span title="null" class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#preferred" title="Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant." class="binding">preferred</a><span title="null" class="binding">)</span><span title="null" class="binding">: </span><span title="null" class="binding">Codes for the kind of study objective.</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 680250be-4f83-477f-ad93-3babe7d6af18
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2e2e5d80-a953-4eb3-88ed-aaab2c39c863
 document.getElementById('cbmii-pr-studie-studieSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-studie-studieSA'), 'binding', document.getElementById('cbmii-pr-studie-studieSA-binding').checked, document.getElementById('ppmii-pr-studie-studieSA'));
 document.getElementById('cbmii-pr-studie-studieSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3378,7 +3378,7 @@ Summary
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 17:02+0000">2026-11-30</span>
+          Generated <span title="Fri, Dec 11, 2026 15:01+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

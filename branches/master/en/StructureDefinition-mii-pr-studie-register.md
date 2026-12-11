@@ -14,7 +14,7 @@
  
 This profile describes a research registry within the Medical Informatics Initiative. 
 
-## Registry (Library)
+### Registry (Library)
 
 -------
 
