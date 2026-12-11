@@ -14,7 +14,7 @@
  
 Dieses Profil beschreibt die Rolle einer an einer Studie beteiligten Person, z. B. die Studienleitung, einschließlich der zugehörigen Organisation und Kontaktdaten in der Medizininformatik-Initiative. 
 
-## Rolle beteiligte Person (PractitionerRole)
+### Rolle beteiligte Person (PractitionerRole)
 
 -------
 

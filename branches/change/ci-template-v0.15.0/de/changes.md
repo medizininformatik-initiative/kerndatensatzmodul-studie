@@ -14,17 +14,17 @@ Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach 
 * **Abgekündigt** — Artefakte, die noch existieren, aber nicht mehr genutzt werden sollen.
 * **Entfernt** — zurückgezogene Artefakte.
 
-#### Version 2027.0.0 (in Vorbereitung)
+### Version 2027.0.0 (in Vorbereitung)
 
 Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-ballot. Es wurden keine inkompatiblen Änderungen vorgenommen: Abgekündigte Artefakte bleiben erhalten, Canonical-URLs sind unverändert.
 
-##### Hinzugefügt
+#### Hinzugefügt
 
 * **Extension MII EX Studie Backport Recruitment Eligibility**: R5-Backport von `ResearchStudy.recruitment.eligibility` (`Reference(Group | EvidenceVariable)`) zur Referenzierung der Ein- und Ausschlusskriterien. Im Profil MII PR Studie Studie als Must Support.
 * **NamingSystems für Studienregister**: NamingSystem-Ressourcen für DRKS, UTN und EudraCT unter den bisherigen URLs sowie eine neue Seite [NamingSystems](naming-systems.md) mit allen verwendeten Identifier-Systemen, einschließlich ClinicalTrials.gov und CTIS aus HL7 Terminology.
 * **Anleitung zu Studienprotokoll und Erhebungszeitpunkten**: Beschreibung der Modellierung mit PlanDefinition (Studienprotokoll) und CarePlan (Probandenplan) nach dem HL7-IG Clinical Study Schedule of Activities. Eigene Profile sind für eine spätere Version vorgesehen.
 
-##### Geändert
+#### Geändert
 
 * **MII PR Studie Studie**: 
 * `ResearchStudy.protocol` ist Must Support.
@@ -32,25 +32,26 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * Weitere Titel einschließlich des Akronyms werden einheitlich über die Label-Extension abgebildet: öffentlicher Titel `type = plain-language`, wissenschaftlicher Titel `type = scientific`, Akronym `type = acronym`. Hinweis auf die voraussichtliche Aufteilung von `label` in FHIR R6.
 * Der Suchparameter `akronym` durchsucht die Label-Extension mit `type = acronym` und die abgekündigte Akronym-Extension.
 * Kommentar an `ResearchStudy.enrollment`: Kriterien sind über die Recruitment-Eligibility-Extension anzugeben.
-* Mapping-Tabelle korrigiert: Sie verwies auf nicht existierende Extensions für öffentlichen und wissenschaftlichen Titel.
+* Mapping-Tabelle korrigiert: Sie verwies auf nicht existierende Extensions für öffentlichen und wissenschaftlichen Titel. Die Rekrutierungsangaben stehen jetzt mit ihren tatsächlichen Pfaden unter `extension:Rekrutierung`.
+* Hinweistabelle korrigiert: Die Zeile zur nicht existierenden Extension `Randomisierungsmethode` ist entfernt, die Randomisierungsmethode wird über `ResearchStudy.category` abgebildet. `rekrutierungsstand-genauigkeit` ist als Freitext beschrieben.
  
 * **Extension MII EX Studie Rekrutierung**: `rekrutierungsziel` und `rekrutierungsstand` von `integer` auf `unsignedInt` geändert. Die Entsprechung zu R5 `ResearchStudy.recruitment` ist dokumentiert.
 * **MII PR Studie Rolle beteiligte Person** (bisher „MII PR Studie Beteiligte Person“): Titel und technischer Name angepasst, die Canonical-URL bleibt unverändert. `PractitionerRole.code` beschreibt die berufliche Rolle in der Organisation und ist nicht mehr Must Support. Hinweis auf Name und Grad im referenzierten Practitioner, vollständiges Mapping. Tippfehler in der Erklärung zu `PractitionerRole.telecom` korrigiert.
 * **MII PR Studie EinAuschlussKriterium**: Hinweis auf die voraussichtliche Modellierung von Ein- und Ausschlusskriterien als Group in FHIR R6.
-* **Logisches Modell**: Kurzbeschreibung und Definition von `Zugehoerigkeit` präzisiert (organisatorische Zugehörigkeit, abgebildet in `Organization.name`). Der Abschnitt zur Organisation wurde von der Seite Profile entfernt, ein Hinweis steht jetzt auf der Seite [Logische Modelle](logical-models.md).
+* **Logisches Modell**: Kurzbeschreibung und Definition von `Zugehoerigkeit` präzisiert (organisatorische Zugehörigkeit, abgebildet in `Organization.name`). Der Abschnitt zur Organisation wurde von der Seite Profile entfernt, ein Hinweis steht jetzt auf der Seite [Logische Modelle](logical-models.md). `Studiendesign.Rekrutierungsstand` ist jetzt ein `BackboneElement` mit den Kindelementen `Anzahl` (`Count`), `Genauigkeit` und `Datum` (je `0..1`); bisher war es ein `Count` mit Kindelementen, was FHIR nicht zulässt. Die Zahl steht damit unter `Studiendesign.Rekrutierungsstand.Anzahl`. Typen und Kardinalitäten des Rekrutierungsblocks an die Extension MII EX Studie Rekrutierung angeglichen: `Rekrutierungsziel` ist `Count` statt `Quantity`, `Rekrutierungsstand.Genauigkeit` ist `string` statt `code`, `Rekrutierungsstart`, `Rekrutierungsziel` und `Rekrutierungsstand` sind `0..1` statt `0..*`.
 * **ClinicalTrials.gov**: Bevorzugtes Identifier-System ist jetzt `https://clinicaltrials.gov/nctid` aus HL7 Terminology, bisher `https://clinicaltrials.gov`.
 * **CapabilityStatement**: `format` verwendet MIME-Types (`application/fhir+xml`, `application/fhir+json`).
 * **Beispiele**: an die oben genannten Änderungen angepasst, u. a. Rollen-Codes aus `http://hl7.org/fhir/research-study-party-role` und NCIt-Code für die Studienkategorie.
 
-##### Abgekündigt
+#### Abgekündigt
 
 * **Extension MII EX Studie Eligibility**: ersetzt durch MII EX Studie Backport Recruitment Eligibility. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.
 * **Extension MII EX Studie Akronym**: ersetzt durch die Label-Extension mit `type = acronym`. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.
 * **CodeSystems und ValueSets Associated Party Role und Research Study Category** (`http://example.org/…`): zurückgezogen (`status = retired`). Für Rollen gilt `http://hl7.org/fhir/research-study-party-role`, `ResearchStudy.category` ist mit Standardterminologien zu kodieren.
 
-#### Änderungen Ballot-Version v2027.0.0-ballot (Stand 14.09.2026)
+### Änderungen Ballot-Version v2027.0.0-ballot (Stand 14.09.2026)
 
-##### Neue Profile und Funktionalität
+#### Neue Profile und Funktionalität
 
 * **ProbandIn im Logical Model ergänzt**: Neues BackboneElement "ProbandIn" (Person, die an einer Studie teilnimmt) hinzugefügt 
 * Felder: SubjektIdentifizierungscode, Rechtsgrundlage, BeginnTeilnahme, EndeTeilnahme, StatusDerTeilnahme, BezeichnungDerStudie
@@ -61,7 +62,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * Englische Version des Implementation Guide
  
 
-##### Fehlerkorrekturen
+#### Fehlerkorrekturen
 
 * **Extension-Context eingeschränkt**: Kontext der ResearchStudy-Extensions (Studienregister, Eligibility, Akronym, Rekrutierung, Finanzierung, Ethikvotum, Backport AssociatedParty/Label) explizit auf ResearchStudy beschränkt
 * **Logical Model korrigiert**: Element "id" der BusinessID zu "identifier" umbenannt, da der Logical-Model-Namespace jedem Element bereits eine eigene id vergibt
@@ -73,7 +74,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * **Rechtschreibfehler behoben**: Tippfehler im Titel des deutschen Implementation Guide korrigiert, Kennzeichnung "DE" im Titel ergänzt
 * **Defekter Link korrigiert**: Verweis auf die IPS-Regeln zu must-support-Elementen aktualisiert, Warnhinweis-Symbol in der zugehörigen Tabelle ergänzt
 
-##### Harmonisierung und technische Verbesserungen
+#### Harmonisierung und technische Verbesserungen
 
 * **Aliases harmonisiert**: Terminologie-Aliases vereinheitlicht und standardisiert (u. a. $SCT, $LNC, $UCUM), Verwendung in Beispielen und Profilen entsprechend angepasst
 * **Rulesets standardisiert**: 
@@ -83,9 +84,9 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
  
 * **Spracheinstellung ergänzt**: Sprachkennzeichnung "de-DE" in sushi-config.yaml hinzugefügt
 
-#### Änderungen finale Version v2026.0.1 (veröffentlicht 09.01.2026)
+### Änderungen finale Version v2026.0.1 (veröffentlicht 09.01.2026)
 
-### Neue Profile und Funktionalität
+#### Neue Profile und Funktionalität
 
 * **ResearchSubject Profil**: Übernahme des Profils zur Erfassung von Studienteilnehmern (Probanden) aus dem Modul Person 
 * **Integration**: In Implementation Guide mit Capability Statements
@@ -101,7 +102,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * **Visuelle Dokumentation**: Der Modularchitektur verbessert
  
 
-### Implementation Guide Verbesserungen
+#### Implementation Guide Verbesserungen
 
 * **Dokumentation aktualisiert**: 
 * CapabilityStatement-Dokumentation korrigiert (Tippfehler behoben)
@@ -112,7 +113,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * Verweise auf Basis- und Erweiterungsmodule wo nicht mehr anwendbar entfernt
  
 
-### Beispieldaten-Erweiterungen
+#### Beispieldaten-Erweiterungen
 
 * **Test-Bundle und Beispiele hinzugefügt**: 
 * Umfassendes Beispiel-Bundle für Tests hinzugefügt
@@ -125,7 +126,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * ValueSets für Beispiele hinzugefügt
  
 
-### Validierung und Qualitätsverbesserungen
+#### Validierung und Qualitätsverbesserungen
 
 * **HDB-Issues behoben**: 
 * HDB-722: FHIR-Profile in FHIR-Profile Unterordner verschoben
@@ -139,7 +140,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * MS-Flag von reasonReference entfernt wo nicht anwendbar
  
 
-### Technische Verbesserungen
+#### Technische Verbesserungen
 
 * **Dependencies und Package Management**: 
 * package.json Abhängigkeiten aktualisiert
@@ -148,7 +149,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * Versionsinformationen im gesamten Modul aktualisiert
  
 
-### Konformität und Standards
+#### Konformität und Standards
 
 * **KDS Release Guideline 2025.0.0 Konformität**: 
 * Konformität mit KDS Release Guideline 2025.0.0 sichergestellt
@@ -156,7 +157,7 @@ Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-bal
 * Checkliste für Implementation Guide Veröffentlichung für Kommentierungsversion abgeschlossen
  
 
-### Translations
+#### Translations
 
 * Translations Pull Request zusammengeführt
 * Mehrsprachige Unterstützung verbessert

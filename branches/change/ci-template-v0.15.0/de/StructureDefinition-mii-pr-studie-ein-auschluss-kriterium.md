@@ -14,7 +14,7 @@
  
 Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative. 
 
-## Ein- und Ausschlusskriterium (EvidenceVariable)
+### Ein- und Ausschlusskriterium (EvidenceVariable)
 
 -------
 

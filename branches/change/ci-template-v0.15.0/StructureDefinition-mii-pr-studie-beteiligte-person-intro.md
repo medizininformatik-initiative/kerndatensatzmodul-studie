@@ -2,7 +2,7 @@
      directives crosswalked: profile-metadata FQL + diff/snapshot trees removed —
      the artifact page renders them natively; Suchparameter section moved to
      search-parameters.md per migration-log/page-map.tsv -->
-## Rolle beteiligte Person (PractitionerRole)
+### Rolle beteiligte Person (PractitionerRole)
 
 ---
 

@@ -38,7 +38,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **MII EX Studie Studienregister**: [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md)
 
-**MII EX Studie Backport Recruitment Eligibility**: [EvidenceVariable: url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium; version = 2027.0.0-ballot; status = active; date = 2026-12-10 10:49:34+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
+**MII EX Studie Backport Recruitment Eligibility**: [EvidenceVariable: url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium; version = 2027.0.0-ballot; status = active; date = 2026-12-11 15:53:58+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
 
 > **MII EX Studie Rekrutierung**
 * rekrutierungsstart: 2009-01-01

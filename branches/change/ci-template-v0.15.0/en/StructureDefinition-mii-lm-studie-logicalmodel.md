@@ -1215,7 +1215,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsstart einer Studie",
       "definition" : "Rekrutierungsstart einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]
@@ -1400,40 +1400,51 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsziel einer Studie",
       "definition" : "Rekrutierungsziel einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
-        "code" : "Quantity"
+        "code" : "Count"
       }]
     },
     {
       "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "short" : "Rekrutierungsstand einer Studie",
-      "definition" : "Rekrutierungsstand einer Studie",
+      "definition" : "Rekrutierungsstand einer Studie mit Anzahl, Genauigkeit und Datum",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "short" : "Anzahl der rekrutierten Teilnehmenden",
+      "definition" : "Anzahl der zum angegebenen Datum rekrutierten Teilnehmenden",
+      "min" : 0,
+      "max" : "1",
       "type" : [{
         "code" : "Count"
       }]
     },
     {
-      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit",
-      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit",
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Genauigkeit",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Genauigkeit",
       "short" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "definition" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
-        "code" : "code"
+        "code" : "string"
       }]
     },
     {
-      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum",
-      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum",
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Datum",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Datum",
       "short" : "Datum eines Rekrutierungsstands einer Studie",
       "definition" : "Datum eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]

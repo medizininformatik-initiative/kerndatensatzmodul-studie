@@ -302,13 +302,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#neue-profile-und-funktionalität-1" id="markdown-toc-neue-profile-und-funktionalität-1">Neue Profile und Funktionalität</a></li>
-  <li><a href="#implementation-guide-verbesserungen" id="markdown-toc-implementation-guide-verbesserungen">Implementation Guide Verbesserungen</a></li>
-  <li><a href="#beispieldaten-erweiterungen" id="markdown-toc-beispieldaten-erweiterungen">Beispieldaten-Erweiterungen</a></li>
-  <li><a href="#validierung-und-qualitätsverbesserungen" id="markdown-toc-validierung-und-qualitätsverbesserungen">Validierung und Qualitätsverbesserungen</a></li>
-  <li><a href="#technische-verbesserungen" id="markdown-toc-technische-verbesserungen">Technische Verbesserungen</a></li>
-  <li><a href="#konformität-und-standards" id="markdown-toc-konformität-und-standards">Konformität und Standards</a></li>
-  <li><a href="#translations" id="markdown-toc-translations">Translations</a></li>
+  <li><a href="#version-202700-in-vorbereitung" id="markdown-toc-version-202700-in-vorbereitung">Version 2027.0.0 (in Vorbereitung)</a></li>
+  <li><a href="#änderungen-ballot-version-v202700-ballot-stand-14092026" id="markdown-toc-änderungen-ballot-version-v202700-ballot-stand-14092026">Änderungen Ballot-Version v2027.0.0-ballot (Stand 14.09.2026)</a></li>
+  <li><a href="#änderungen-finale-version-v202601-veröffentlicht-09012026" id="markdown-toc-änderungen-finale-version-v202601-veröffentlicht-09012026">Änderungen finale Version v2026.0.1 (veröffentlicht 09.01.2026)</a></li>
 </ul>
 
 </div>
@@ -322,7 +318,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      MII-IG-Modul--Modul/Release-notes.page.md), die "Keep a Changelog" vorgibt.
 
      Pflegeregel: Für jedes Release oben einen neuen Abschnitt
-     `#### Version <x>` ergänzen, in BEIDEN Sprachen, als Teil des
+     `### Version <x>` ergänzen, in BEIDEN Sprachen, als Teil des
      Release-Pull-Requests. Einen veröffentlichten Abschnitt danach nicht mehr
      ändern. -->
 
@@ -347,13 +343,13 @@ werden sollen.</li>
 <!-- Ballot-Auflösung 2027 (Branch 2027-ballot-issues). Vor dem Release:
      Versionsbezeichnung und Datum festlegen, Platzhalter für noch offene
      Tickets ersetzen. -->
-<h4 id="version-202700-in-vorbereitung">Version 2027.0.0 (in Vorbereitung)</h4>
+<h3 id="version-202700-in-vorbereitung">Version 2027.0.0 (in Vorbereitung)</h3>
 
 <p>Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-ballot. Es wurden keine inkompatiblen Änderungen vorgenommen: Abgekündigte Artefakte bleiben erhalten, Canonical-URLs sind unverändert.</p>
 
 <!-- TODO: Änderungen aus noch in Bearbeitung befindlichen Kommentaren hier ergänzen. -->
 
-<h5 id="hinzugefügt">Hinzugefügt</h5>
+<h4 id="hinzugefügt">Hinzugefügt</h4>
 
 <ul>
   <li><strong>Extension MII EX Studie Backport Recruitment Eligibility</strong>: R5-Backport von <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment.eligibility</code> (<code class="language-plaintext highlighter-rouge">Reference(Group | EvidenceVariable)</code>) zur Referenzierung der Ein- und Ausschlusskriterien. Im Profil MII PR Studie Studie als Must Support.</li>
@@ -361,7 +357,7 @@ werden sollen.</li>
   <li><strong>Anleitung zu Studienprotokoll und Erhebungszeitpunkten</strong>: Beschreibung der Modellierung mit PlanDefinition (Studienprotokoll) und CarePlan (Probandenplan) nach dem HL7-IG Clinical Study Schedule of Activities. Eigene Profile sind für eine spätere Version vorgesehen.</li>
 </ul>
 
-<h5 id="geändert">Geändert</h5>
+<h4 id="geändert">Geändert</h4>
 
 <ul>
   <li><strong>MII PR Studie Studie</strong>:
@@ -371,19 +367,20 @@ werden sollen.</li>
       <li>Weitere Titel einschließlich des Akronyms werden einheitlich über die Label-Extension abgebildet: öffentlicher Titel <code class="language-plaintext highlighter-rouge">type = plain-language</code>, wissenschaftlicher Titel <code class="language-plaintext highlighter-rouge">type = scientific</code>, Akronym <code class="language-plaintext highlighter-rouge">type = acronym</code>. Hinweis auf die voraussichtliche Aufteilung von <code class="language-plaintext highlighter-rouge">label</code> in FHIR R6.</li>
       <li>Der Suchparameter <code class="language-plaintext highlighter-rouge">akronym</code> durchsucht die Label-Extension mit <code class="language-plaintext highlighter-rouge">type = acronym</code> und die abgekündigte Akronym-Extension.</li>
       <li>Kommentar an <code class="language-plaintext highlighter-rouge">ResearchStudy.enrollment</code>: Kriterien sind über die Recruitment-Eligibility-Extension anzugeben.</li>
-      <li>Mapping-Tabelle korrigiert: Sie verwies auf nicht existierende Extensions für öffentlichen und wissenschaftlichen Titel.</li>
+      <li>Mapping-Tabelle korrigiert: Sie verwies auf nicht existierende Extensions für öffentlichen und wissenschaftlichen Titel. Die Rekrutierungsangaben stehen jetzt mit ihren tatsächlichen Pfaden unter <code class="language-plaintext highlighter-rouge">extension:Rekrutierung</code>.</li>
+      <li>Hinweistabelle korrigiert: Die Zeile zur nicht existierenden Extension <code class="language-plaintext highlighter-rouge">Randomisierungsmethode</code> ist entfernt, die Randomisierungsmethode wird über <code class="language-plaintext highlighter-rouge">ResearchStudy.category</code> abgebildet. <code class="language-plaintext highlighter-rouge">rekrutierungsstand-genauigkeit</code> ist als Freitext beschrieben.</li>
     </ul>
   </li>
   <li><strong>Extension MII EX Studie Rekrutierung</strong>: <code class="language-plaintext highlighter-rouge">rekrutierungsziel</code> und <code class="language-plaintext highlighter-rouge">rekrutierungsstand</code> von <code class="language-plaintext highlighter-rouge">integer</code> auf <code class="language-plaintext highlighter-rouge">unsignedInt</code> geändert. Die Entsprechung zu R5 <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment</code> ist dokumentiert.</li>
   <li><strong>MII PR Studie Rolle beteiligte Person</strong> (bisher „MII PR Studie Beteiligte Person“): Titel und technischer Name angepasst, die Canonical-URL bleibt unverändert. <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code> beschreibt die berufliche Rolle in der Organisation und ist nicht mehr Must Support. Hinweis auf Name und Grad im referenzierten Practitioner, vollständiges Mapping. Tippfehler in der Erklärung zu <code class="language-plaintext highlighter-rouge">PractitionerRole.telecom</code> korrigiert.</li>
   <li><strong>MII PR Studie EinAuschlussKriterium</strong>: Hinweis auf die voraussichtliche Modellierung von Ein- und Ausschlusskriterien als Group in FHIR R6.</li>
-  <li><strong>Logisches Modell</strong>: Kurzbeschreibung und Definition von <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> präzisiert (organisatorische Zugehörigkeit, abgebildet in <code class="language-plaintext highlighter-rouge">Organization.name</code>). Der Abschnitt zur Organisation wurde von der Seite Profile entfernt, ein Hinweis steht jetzt auf der Seite <a href="logical-models.html">Logische Modelle</a>.</li>
+  <li><strong>Logisches Modell</strong>: Kurzbeschreibung und Definition von <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> präzisiert (organisatorische Zugehörigkeit, abgebildet in <code class="language-plaintext highlighter-rouge">Organization.name</code>). Der Abschnitt zur Organisation wurde von der Seite Profile entfernt, ein Hinweis steht jetzt auf der Seite <a href="logical-models.html">Logische Modelle</a>. <code class="language-plaintext highlighter-rouge">Studiendesign.Rekrutierungsstand</code> ist jetzt ein <code class="language-plaintext highlighter-rouge">BackboneElement</code> mit den Kindelementen <code class="language-plaintext highlighter-rouge">Anzahl</code> (<code class="language-plaintext highlighter-rouge">Count</code>), <code class="language-plaintext highlighter-rouge">Genauigkeit</code> und <code class="language-plaintext highlighter-rouge">Datum</code> (je <code class="language-plaintext highlighter-rouge">0..1</code>); bisher war es ein <code class="language-plaintext highlighter-rouge">Count</code> mit Kindelementen, was FHIR nicht zulässt. Die Zahl steht damit unter <code class="language-plaintext highlighter-rouge">Studiendesign.Rekrutierungsstand.Anzahl</code>. Typen und Kardinalitäten des Rekrutierungsblocks an die Extension MII EX Studie Rekrutierung angeglichen: <code class="language-plaintext highlighter-rouge">Rekrutierungsziel</code> ist <code class="language-plaintext highlighter-rouge">Count</code> statt <code class="language-plaintext highlighter-rouge">Quantity</code>, <code class="language-plaintext highlighter-rouge">Rekrutierungsstand.Genauigkeit</code> ist <code class="language-plaintext highlighter-rouge">string</code> statt <code class="language-plaintext highlighter-rouge">code</code>, <code class="language-plaintext highlighter-rouge">Rekrutierungsstart</code>, <code class="language-plaintext highlighter-rouge">Rekrutierungsziel</code> und <code class="language-plaintext highlighter-rouge">Rekrutierungsstand</code> sind <code class="language-plaintext highlighter-rouge">0..1</code> statt <code class="language-plaintext highlighter-rouge">0..*</code>.</li>
   <li><strong>ClinicalTrials.gov</strong>: Bevorzugtes Identifier-System ist jetzt <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov/nctid</code> aus HL7 Terminology, bisher <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov</code>.</li>
   <li><strong>CapabilityStatement</strong>: <code class="language-plaintext highlighter-rouge">format</code> verwendet MIME-Types (<code class="language-plaintext highlighter-rouge">application/fhir+xml</code>, <code class="language-plaintext highlighter-rouge">application/fhir+json</code>).</li>
   <li><strong>Beispiele</strong>: an die oben genannten Änderungen angepasst, u. a. Rollen-Codes aus <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/research-study-party-role</code> und NCIt-Code für die Studienkategorie.</li>
 </ul>
 
-<h5 id="abgekündigt">Abgekündigt</h5>
+<h4 id="abgekündigt">Abgekündigt</h4>
 
 <ul>
   <li><strong>Extension MII EX Studie Eligibility</strong>: ersetzt durch MII EX Studie Backport Recruitment Eligibility. Bleibt aus Kompatibilitätsgründen erhalten, nicht mehr Must Support.</li>
@@ -394,9 +391,9 @@ werden sollen.</li>
 <!-- Migrated 2026-08-31 from ImplementationGuide-2027.x.x-DE/MIIIGModulStudie/Release-Notes.page.md (verbatim transfer per
      migration-log/page-map.tsv;
      NOTE queue-②: newest entry is v2026.0.1 — no 2027 section exists yet in the source) -->
-<h4 id="änderungen-ballot-version-v202700-ballot-stand-14092026">Änderungen Ballot-Version v2027.0.0-ballot (Stand 14.09.2026)</h4>
+<h3 id="änderungen-ballot-version-v202700-ballot-stand-14092026">Änderungen Ballot-Version v2027.0.0-ballot (Stand 14.09.2026)</h3>
 
-<h5 id="neue-profile-und-funktionalität">Neue Profile und Funktionalität</h5>
+<h4 id="neue-profile-und-funktionalität">Neue Profile und Funktionalität</h4>
 
 <ul>
   <li><strong>ProbandIn im Logical Model ergänzt</strong>: Neues BackboneElement "ProbandIn" (Person, die an einer Studie teilnimmt) hinzugefügt
@@ -413,7 +410,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h5 id="fehlerkorrekturen">Fehlerkorrekturen</h5>
+<h4 id="fehlerkorrekturen">Fehlerkorrekturen</h4>
 
 <ul>
   <li><strong>Extension-Context eingeschränkt</strong>: Kontext der ResearchStudy-Extensions (Studienregister, Eligibility, Akronym, Rekrutierung, Finanzierung, Ethikvotum, Backport AssociatedParty/Label) explizit auf ResearchStudy beschränkt</li>
@@ -429,7 +426,7 @@ werden sollen.</li>
   <li><strong>Defekter Link korrigiert</strong>: Verweis auf die IPS-Regeln zu must-support-Elementen aktualisiert, Warnhinweis-Symbol in der zugehörigen Tabelle ergänzt</li>
 </ul>
 
-<h5 id="harmonisierung-und-technische-verbesserungen">Harmonisierung und technische Verbesserungen</h5>
+<h4 id="harmonisierung-und-technische-verbesserungen">Harmonisierung und technische Verbesserungen</h4>
 
 <ul>
   <li><strong>Aliases harmonisiert</strong>: Terminologie-Aliases vereinheitlicht und standardisiert (u. a. $SCT, $LNC, $UCUM), Verwendung in Beispielen und Profilen entsprechend angepasst</li>
@@ -443,9 +440,9 @@ werden sollen.</li>
   <li><strong>Spracheinstellung ergänzt</strong>: Sprachkennzeichnung "de-DE" in sushi-config.yaml hinzugefügt</li>
 </ul>
 
-<h4 id="änderungen-finale-version-v202601-veröffentlicht-09012026">Änderungen finale Version v2026.0.1 (veröffentlicht 09.01.2026)</h4>
+<h3 id="änderungen-finale-version-v202601-veröffentlicht-09012026">Änderungen finale Version v2026.0.1 (veröffentlicht 09.01.2026)</h3>
 
-<h3 id="neue-profile-und-funktionalität-1">Neue Profile und Funktionalität</h3>
+<h4 id="neue-profile-und-funktionalität-1">Neue Profile und Funktionalität</h4>
 
 <ul>
   <li><strong>ResearchSubject Profil</strong>: Übernahme des Profils zur Erfassung von Studienteilnehmern (Probanden) aus dem Modul Person
@@ -469,7 +466,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h3 id="implementation-guide-verbesserungen">Implementation Guide Verbesserungen</h3>
+<h4 id="implementation-guide-verbesserungen">Implementation Guide Verbesserungen</h4>
 
 <ul>
   <li><strong>Dokumentation aktualisiert</strong>:
@@ -484,7 +481,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h3 id="beispieldaten-erweiterungen">Beispieldaten-Erweiterungen</h3>
+<h4 id="beispieldaten-erweiterungen">Beispieldaten-Erweiterungen</h4>
 
 <ul>
   <li><strong>Test-Bundle und Beispiele hinzugefügt</strong>:
@@ -501,7 +498,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h3 id="validierung-und-qualitätsverbesserungen">Validierung und Qualitätsverbesserungen</h3>
+<h4 id="validierung-und-qualitätsverbesserungen">Validierung und Qualitätsverbesserungen</h4>
 
 <ul>
   <li><strong>HDB-Issues behoben</strong>:
@@ -521,7 +518,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h3 id="technische-verbesserungen">Technische Verbesserungen</h3>
+<h4 id="technische-verbesserungen">Technische Verbesserungen</h4>
 
 <ul>
   <li><strong>Dependencies und Package Management</strong>:
@@ -534,7 +531,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h3 id="konformität-und-standards">Konformität und Standards</h3>
+<h4 id="konformität-und-standards">Konformität und Standards</h4>
 
 <ul>
   <li><strong>KDS Release Guideline 2025.0.0 Konformität</strong>:
@@ -546,7 +543,7 @@ werden sollen.</li>
   </li>
 </ul>
 
-<h3 id="translations">Translations</h3>
+<h4 id="translations">Translations</h4>
 
 <ul>
   <li>Translations Pull Request zusammengeführt</li>
@@ -578,7 +575,7 @@ werden sollen.</li>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 10:49+0000">2026-12-10</span>
+          Erstellt <span title="Fri, Dec 11, 2026 15:53+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

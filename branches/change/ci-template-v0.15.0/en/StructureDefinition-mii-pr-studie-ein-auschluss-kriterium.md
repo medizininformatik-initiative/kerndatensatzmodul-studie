@@ -14,7 +14,7 @@
  
 This profile describes an inclusion and exclusion criterion within a study in the Medical Informatics Initiative. 
 
-## Inclusion and Exclusion Criterion (EvidenceVariable)
+### Inclusion and Exclusion Criterion (EvidenceVariable)
 
 -------
 

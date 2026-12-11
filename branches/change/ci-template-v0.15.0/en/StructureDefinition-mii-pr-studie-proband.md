@@ -14,7 +14,7 @@
  
 This profile describes a study subject within the Medical Informatics Initiative. 
 
-## Subject (ResearchSubject)
+### Subject (ResearchSubject)
 
 -------
 

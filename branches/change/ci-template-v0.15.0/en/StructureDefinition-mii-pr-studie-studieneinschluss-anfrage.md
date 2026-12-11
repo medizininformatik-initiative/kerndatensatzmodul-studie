@@ -14,7 +14,7 @@
  
 Anfrage zum Studieneinschluss 
 
-## Study Inclusion Recommendations (StudyInclusion)
+### Study Inclusion Recommendations (StudyInclusion)
 
 -------
 

@@ -14,7 +14,7 @@
  
 Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative. 
 
-## Register (Library)
+### Register (Library)
 
 -------
 

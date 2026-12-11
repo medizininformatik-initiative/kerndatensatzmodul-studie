@@ -14,7 +14,7 @@
  
 This profile describes a document/publication within the Medical Informatics Initiative. 
 
-## Document (DocumentReference)
+### Document (DocumentReference)
 
 -------
 
