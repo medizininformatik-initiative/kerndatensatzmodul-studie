@@ -1,7 +1,7 @@
 MII_IG_Medizinisches_Forschungsvorhaben : Validation Results
 =========================================
 
-err = 0, warn = 740, info = 1873
+err = 0, warn = 741, info = 1873
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.studie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-studie)
  Build Errors : 0 / 16 / 0
@@ -13,7 +13,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/DocumentReference-mii-exa-studie-dokument : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium : 0 / 1 / 14
  /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction : 0 / 0 / 3
- /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/ImplementationGuide-mii-ig-studie : 0 / 4 / 60
+ /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/ImplementationGuide-mii-ig-studie : 0 / 5 / 60
  /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/Library-mii-exa-studie-register : 0 / 4 / 4
  /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/NamingSystem-mii-ns-studie-drks : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-studie/kerndatensatzmodul-studie/fsh-generated/resources/NamingSystem-mii-ns-studie-eudract : 0 / 1 / 2
@@ -338,6 +338,7 @@ WARNING: ImplementationGuide/mii-ig-studie: ImplementationGuide.extension[4].ext
 INFORMATION: ImplementationGuide/mii-ig-studie: ImplementationGuide.extension[18].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 INFORMATION: ImplementationGuide/mii-ig-studie: ImplementationGuide.extension[19].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: ImplementationGuide/mii-ig-studie: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+WARNING: ImplementationGuide/mii-ig-studie: ImplementationGuide.dependsOn[0]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2026.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-studie: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package hl7.terminology.r4#7.3.0 released on 2026-07-27, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-studie: ImplementationGuide.dependsOn[4]: The ImplementationGuide uses package hl7.fhir.uv.extensions.r4#5.3.0 released on 2026-05-16, but the most recent appropriate version is 5.4.1. This reference is getting old and the more recent version should be considered
 INFORMATION: ImplementationGuide/mii-ig-studie: ImplementationGuide.extension[0]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0 überein.
