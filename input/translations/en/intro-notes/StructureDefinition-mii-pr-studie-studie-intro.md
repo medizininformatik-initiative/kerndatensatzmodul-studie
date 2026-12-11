@@ -23,8 +23,7 @@ This profile describes a study in the Medical Informatics Initiative.
 | ResearchStudy.meta       | Must-support, but optional         |
 | ResearchStudy.meta.profile       | Mandatory for querying in the DIC repository, including the version number of the profile. See [CapabilityStatement](capability-statements.html). Optional in all other cases.         |
 | ResearchStudy.identifier | In most cases, there will be no NamingSystem for assigning the business IDs. A local NamingSystem of your own should therefore be used. |
-| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit      | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
-| ResearchStudy.extension:Randomisierungsmethode      | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit      | Free text. Standardization via a ValueSet is planned for a later version. |
 | ResearchStudy.extension:AssociatedParty | This extension can be used if more contact persons need to be specified for the study than the cardinality of ResearchStudy.principalInvestigator or ResearchStudy.sponsor allows. |
 | ResearchStudy.category    | In-house coding may be used here. The next version of this module is expected to require further specifications for standardizing a ValueSet. |
 
