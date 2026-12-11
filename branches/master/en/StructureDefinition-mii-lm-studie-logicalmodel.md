@@ -1215,7 +1215,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsstart einer Studie",
       "definition" : "Rekrutierungsstart einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]
@@ -1400,9 +1400,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsziel einer Studie",
       "definition" : "Rekrutierungsziel einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
-        "code" : "Quantity"
+        "code" : "Count"
       }]
     },
     {
@@ -1411,7 +1411,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsstand einer Studie",
       "definition" : "Rekrutierungsstand einer Studie mit Anzahl, Genauigkeit und Datum",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "BackboneElement"
       }]
@@ -1435,7 +1435,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "min" : 0,
       "max" : "1",
       "type" : [{
-        "code" : "code"
+        "code" : "string"
       }]
     },
     {
