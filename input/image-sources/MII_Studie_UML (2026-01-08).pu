@@ -101,10 +101,14 @@ class Studiendesign <<core>> {
   + Ausschlusskriterium : Ausschlusskriterium
   + Studientyp : Code
   + Rekrutierungsziel : Quantity
-  + Rekrutierungsstand : Count
-  + Rekrutierungsstand Genauigkeit : Code
-  + Rekrutierungsstand Datum : Date
+  + Rekrutierungsstand : Rekrutierungsstand
   + Randomisierungsmethode : String
+}
+
+class Rekrutierungsstand {
+  + Anzahl : Count
+  + Genauigkeit : Code
+  + Datum : Date
 }
 
 class Studienarm {
@@ -255,6 +259,7 @@ Studiendesign --> Studienarm : Studienarm
 Studiendesign --> Einschlusskriterium : Einschlusskriterium
 Studiendesign --> Ausschlusskriterium : Ausschlusskriterium
 Studiendesign --> Studientyp
+Studiendesign --> Rekrutierungsstand : Rekrutierungsstand
 Ausschlusskriterium --> Masseinheit
 Ausschlusskriterium --> Komparator
 Studienarm --> Einschlusskriterium : Einschlusskriterium

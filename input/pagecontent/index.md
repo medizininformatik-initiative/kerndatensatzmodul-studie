@@ -39,13 +39,13 @@ Medizinisches Forschungsvorhaben im Rahmen der Medizininformatik sind geplante e
 Dieser Implementierungsleitfaden richtet sich an:
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementierende</h5>
+<h4>Implementierende</h4>
 <p>Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.<br/>
 → siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Forschende</h5>
+<h4>Forschende</h4>
 <p>Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.<br/>
 → siehe <a href="guidance.html">Anleitung für Forschende</a>.</p>
 </div>
