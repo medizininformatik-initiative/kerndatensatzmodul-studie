@@ -1,9 +1,9 @@
 // TestDataLabel (HTEST security label) now lives in input/fsh/rulesets/test-data-label.fsh
-RuleSet: AddBundleEntry(resource, url)
-* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/{url}/{resource}"
+RuleSet: AddBundleEntry(resource, type)
+* entry[+].fullUrl = "https://www.medizininformatik-initiative.de/{type}/{resource}"
 * entry[=].resource = {resource}
 * entry[=].request.method = #POST
-* entry[=].request.url = "{url}"
+* entry[=].request.url = "{type}"
 
 
 // =============================================================================
@@ -16,13 +16,13 @@ Description: "Bundle: Example Study"
 * insert TestDataLabel
 * type = #transaction
 * timestamp = "2025-12-04T12:00:00+00:00"
-* insert AddBundleEntry(mii-exa-studie-dokument, MII_PR_Studie_Dokument)
-* insert AddBundleEntry(mii-exa-studie-ein-auschluss-kriterium, MII_PR_Studie_EinAuschlussKriterium)
-* insert AddBundleEntry(mii-exa-studie-studie, MII_PR_Studie_Studie)
-* insert AddBundleEntry(mii-exa-studie-cohort, MII_PR_Studie_Cohort)
-* insert AddBundleEntry(mii-exa-studie-proband, MII_PR_Studie_Proband)
-* insert AddBundleEntry(mii-exa-studie-beteiligte-person, MII_PR_Studie_Rolle_Beteiligte_Person)
-* insert AddBundleEntry(mii-exa-studie-register, MII_PR_Studie_Register)
+* insert AddBundleEntry(mii-exa-studie-dokument, DocumentReference)
+* insert AddBundleEntry(mii-exa-studie-ein-auschluss-kriterium, EvidenceVariable)
+* insert AddBundleEntry(mii-exa-studie-studie, ResearchStudy)
+* insert AddBundleEntry(mii-exa-studie-cohort, ResearchStudy)
+* insert AddBundleEntry(mii-exa-studie-proband, ResearchSubject)
+* insert AddBundleEntry(mii-exa-studie-beteiligte-person, PractitionerRole)
+* insert AddBundleEntry(mii-exa-studie-register, Library)
 * insert AddBundleEntry(mii-exa-studie-author, Organization)
 * insert AddBundleEntry(mii-exa-studie-custodian, Organization)
 * insert AddBundleEntry(mii-exa-studie-practitioner-organization, Organization)
