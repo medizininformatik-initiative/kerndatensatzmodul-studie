@@ -1,0 +1,43 @@
+{
+  "resourceType" : "NamingSystem",
+  "id" : "mii-ns-studie-utn",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: NamingSystem mii-ns-studie-utn</b></p><a name=\"en-mii-ns-studie-utn\"> </a><a name=\"en-hcmii-ns-studie-utn\"> </a><h3>Summary</h3><table class=\"grid\"><tr><td>Defining URL</td><td>https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-utn</td></tr><tr><td>Version</td><td>2027.0.0-ballot</td></tr><tr><td>Name</td><td>MII_NS_Studie_UTN</td></tr><tr><td>Status</td><td>active</td></tr><tr><td>Definition</td><td><div><p>Identifier-System für die Universal Trial Number (UTN) der WHO, z. B. U1111-1234-5678.</p>\n</div></td></tr><tr><td>Publisher</td><td>NUM-DIZ</td></tr></table><h3>Identifiers</h3><table class=\"grid\"><tr><td><b>Type</b></td><td><b>Value</b></td><td><b>Preferred</b></td></tr><tr><td>URI</td><td>https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn</td><td>true</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url",
+    "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-utn"
+  },
+  {
+    "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
+    "valueString" : "2027.0.0-ballot"
+  }],
+  "name" : "MII_NS_Studie_UTN",
+  "status" : "active",
+  "kind" : "identifier",
+  "date" : "2026-11-30",
+  "publisher" : "NUM-DIZ",
+  "contact" : [{
+    "name" : "NUM-DIZ",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.netzwerk-universitaetsmedizin.de"
+    }]
+  }],
+  "responsible" : "World Health Organization (WHO), International Clinical Trials Registry Platform (ICTRP)",
+  "description" : "Identifier system for the WHO Universal Trial Number (UTN), e.g. U1111-1234-5678.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "uniqueId" : [{
+    "type" : "uri",
+    "value" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn",
+    "preferred" : true
+  }]
+}
