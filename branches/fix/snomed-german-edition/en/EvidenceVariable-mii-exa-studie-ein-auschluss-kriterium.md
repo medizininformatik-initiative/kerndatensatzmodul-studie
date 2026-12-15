@@ -12,19 +12,19 @@ Profile: [MII PR Studie EinAuschlussKriterium](StructureDefinition-mii-pr-studie
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**url**: [EvidenceVariable: extension = ,,,,,,,,; url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium; version = 2027.0.0-ballot; status = active; date = 2026-12-15 14:54:17+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
+**url**: [EvidenceVariable: extension = ,,,,,,,,; url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium; version = 2027.0.0-ballot; status = active; date = 2026-12-15 15:10:34+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
 
 **version**: 2027.0.0-ballot
 
 **status**: Active
 
-**date**: 2026-12-15 14:54:17+0000
+**date**: 2026-12-15 15:10:34+0000
 
 **publisher**: NUM-DIZ
 
 **contact**: NUM-DIZ: [https://www.netzwerk-universitaetsmedizin.de](https://www.netzwerk-universitaetsmedizin.de)
 
-> **characteristic****MII EX Studie Backport definitionReference**: [EvidenceVariable: url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction; version = 2027.0.0-ballot; status = active; date = 2026-12-15 14:54:17+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md)**description**: Altersbeschränkung**definition**: Altersbeschränkung
+> **characteristic****MII EX Studie Backport definitionReference**: [EvidenceVariable: url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction; version = 2027.0.0-ballot; status = active; date = 2026-12-15 15:10:34+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md)**description**: Altersbeschränkung**definition**: Altersbeschränkung
 
 > **characteristic****MII EX Studie Backport definitionCanonical**: `https://www.medizininformatik-initiative.de/fhir/EvidenceVariable/administrative-gender`**description**: Geschlecht**definition**: Alle**exclude**: false
 
@@ -48,7 +48,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 > **characteristic**
 > **MII EX Studie Backport DefinitionByTypeAndValue**
-* type: Aktuelles chronologisches Alter
+* type: Current chronological age
 * value: >=18 year (Details: UCUM codea = 'a')
 
 **description**: Alter mindestens 18 Jahre**definition**: Mindestalter**exclude**: false
@@ -72,7 +72,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium",
   "version" : "2027.0.0-ballot",
   "status" : "active",
-  "date" : "2026-12-15T14:54:17+00:00",
+  "date" : "2026-12-15T15:10:34+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -195,7 +195,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
           "coding" : [{
             "system" : "http://snomed.info/sct",
             "code" : "424144002",
-            "display" : "Aktuelles chronologisches Alter"
+            "display" : "Current chronological age"
           }]
         }
       },
