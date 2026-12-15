@@ -36,7 +36,7 @@ SearchParameter-ResearchStudy-rekrutierungsstand.json                         Re
 SearchParameter-ResearchStudy-rekrutierungsstart.json                         ResearchStudy-rekrutierungsstart                     Instance    profiles/ResearchStudy.fsh      613 - 629
 SearchParameter-ResearchStudy-rekrutierungsziel.json                          ResearchStudy-rekrutierungsziel                      Instance    profiles/ResearchStudy.fsh      595 - 611
 SearchParameter-ResearchStudy-studienregister.json                            ResearchStudy-studienregister                        Instance    profiles/ResearchStudy.fsh      523 - 539
-SearchParameter-ServiceRequest-supporting-info.json                           ServiceRequest-supporting-info                       Instance    profiles/StudyInclusion.fsh     87 - 103
+SearchParameter-ServiceRequest-supporting-info.json                           ServiceRequest-supporting-info                       Instance    profiles/StudyInclusion.fsh     89 - 105
 ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.json                  mii-exa-studie-studieneinschluss-anfrage             Instance    examples.fsh                    153 - 165
 StructureDefinition-mii-ex-studie-akronym.json                                MII_EX_Studie_Akronym                                Extension   profiles/ResearchStudy.fsh      254 - 281
 StructureDefinition-mii-ex-studie-backport-associatedParty.json               MII_EX_Studie_Backport_AssociatedParty               Extension   profiles/ResearchStudy.fsh      381 - 419
@@ -53,13 +53,13 @@ StructureDefinition-mii-ex-studie-finanzierung.json                           MI
 StructureDefinition-mii-ex-studie-quell-register.json                         MII_EX_Studie_Quell_Register                         Extension   profiles/Library.fsh            62 - 84
 StructureDefinition-mii-ex-studie-rekrutierung.json                           MII_EX_Studie_Rekrutierung                           Extension   profiles/ResearchStudy.fsh      283 - 326
 StructureDefinition-mii-ex-studie-studienregister.json                        MII_EX_Studie_Studienregister                        Extension   profiles/ResearchStudy.fsh      171 - 194
-StructureDefinition-mii-lm-studie-logicalmodel.json                           MII_LM_Studie_LogicalModel                           Logical     LogicalModel.fsh                2 - 224
+StructureDefinition-mii-lm-studie-logicalmodel.json                           MII_LM_Studie_LogicalModel                           Logical     LogicalModel.fsh                2 - 225
 StructureDefinition-mii-pr-studie-beteiligte-person.json                      MII_PR_Studie_Rolle_Beteiligte_Person                Profile     profiles/PractitionerRole.fsh   2 - 59
 StructureDefinition-mii-pr-studie-dokument.json                               MII_PR_Studie_Dokument                               Profile     profiles/DocumentReference.fsh  2 - 67
 StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.json                MII_PR_Studie_EinAuschlussKriterium                  Profile     profiles/EvidenceVariable.fsh   2 - 57
 StructureDefinition-mii-pr-studie-proband.json                                MII_PR_Studie_Proband                                Profile     profiles/ResearchSubject.fsh    2 - 83
 StructureDefinition-mii-pr-studie-register.json                               MII_PR_Studie_Register                               Profile     profiles/Library.fsh            2 - 60
 StructureDefinition-mii-pr-studie-studie.json                                 MII_PR_Studie_Studie                                 Profile     profiles/ResearchStudy.fsh      2 - 169
-StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.json              MII_PR_Studie_Studieneinschluss_Anfrage              Profile     profiles/StudyInclusion.fsh     2 - 85
+StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.json              MII_PR_Studie_Studieneinschluss_Anfrage              Profile     profiles/StudyInclusion.fsh     2 - 87
 ValueSet-associated-party-role-vs.json                                        AssociatedPartyRoleVS                                ValueSet    examples.fsh                    365 - 389
 ValueSet-research-study-category-vs.json                                      ResearchStudyCategoryVS                              ValueSet    examples.fsh                    297 - 321
