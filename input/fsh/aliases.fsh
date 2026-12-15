@@ -14,7 +14,10 @@ Alias: $capabilitystatement-expectation = http://hl7.org/fhir/StructureDefinitio
 // v0.13.2 input/fsh/aliases.fsh) — per-DEFINITION merge, module definitions win:
 // skipped as already defined by the module: $v2-0203, $identifier-type-de-basis.
 // ─────────────────────────────────────────────────────────────────────────────
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701
+// $sct: SNOMED CT release bound to the v2027.* line (German Edition 2026-11-15,
+// MII Terminology Version Policy); keep in sync with
+// input/resources/Parameters-expansion-manifest.json.
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 Alias: $loinc = http://loinc.org
 Alias: $icd-10 = http://hl7.org/fhir/sid/icd-10

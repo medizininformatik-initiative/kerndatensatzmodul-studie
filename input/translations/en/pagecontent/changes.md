@@ -55,6 +55,7 @@ Resolution of the comments from the ballot of version v2027.0.0-ballot. No break
 - **ClinicalTrials.gov**: the preferred identifier system is now `https://clinicaltrials.gov/nctid` from HL7 Terminology, previously `https://clinicaltrials.gov`.
 - **CapabilityStatement**: `format` uses MIME types (`application/fhir+xml`, `application/fhir+json`).
 - **Examples**: adapted to the changes above, including role codes from `http://hl7.org/fhir/research-study-party-role` and an NCIt code for the study category.
+- **Dependencies and terminology**: Meta 2027.0.0, `hl7.fhir.uv.crmi` 3.0.0-ballot, `hl7.terminology.r4` 7.5.0, `hl7.fhir.uv.extensions.r4` 5.4.1. SNOMED CT is pinned to the German Edition 2026-11-15 in the expansion manifest (`http://snomed.info/sct/11000274103/version/20261115`), previously International 2025-07-01.
 
 #### Deprecated
 
