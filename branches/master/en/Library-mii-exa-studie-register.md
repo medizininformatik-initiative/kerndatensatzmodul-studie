@@ -58,7 +58,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-12-15T15:54:45+00:00",
+  "date" : "2026-12-15T16:35:21+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

@@ -13,7 +13,7 @@
   <type value="transaction"/>
   <timestamp value="2025-12-04T12:00:00+00:00"/>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_Dokument/mii-exa-studie-dokument"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/DocumentReference/mii-exa-studie-dokument"/>
     <resource>
       <DocumentReference>
         <id value="mii-exa-studie-dokument"/>
@@ -53,11 +53,11 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_Dokument"/>
+      <url value="DocumentReference"/>
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_EinAuschlussKriterium/mii-exa-studie-ein-auschluss-kriterium"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium"/>
     <resource>
       <EvidenceVariable>
         <id value="mii-exa-studie-ein-auschluss-kriterium"/>
@@ -203,11 +203,11 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_EinAuschlussKriterium"/>
+      <url value="EvidenceVariable"/>
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_Studie/mii-exa-studie-studie"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/ResearchStudy/mii-exa-studie-studie"/>
     <resource>
       <ResearchStudy>
         <id value="mii-exa-studie-studie"/>
@@ -320,11 +320,11 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_Studie"/>
+      <url value="ResearchStudy"/>
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_Cohort/mii-exa-studie-cohort"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/ResearchStudy/mii-exa-studie-cohort"/>
     <resource>
       <ResearchStudy>
         <id value="mii-exa-studie-cohort"/>
@@ -462,11 +462,11 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_Cohort"/>
+      <url value="ResearchStudy"/>
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_Proband/mii-exa-studie-proband"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/ResearchSubject/mii-exa-studie-proband"/>
     <resource>
       <ResearchSubject>
         <id value="mii-exa-studie-proband"/>
@@ -510,11 +510,11 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_Proband"/>
+      <url value="ResearchSubject"/>
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_Rolle_Beteiligte_Person/mii-exa-studie-beteiligte-person"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/PractitionerRole/mii-exa-studie-beteiligte-person"/>
     <resource>
       <PractitionerRole>
         <id value="mii-exa-studie-beteiligte-person"/>
@@ -550,11 +550,11 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_Rolle_Beteiligte_Person"/>
+      <url value="PractitionerRole"/>
     </request>
   </entry>
   <entry>
-    <fullUrl value="https://www.medizininformatik-initiative.de/MII_PR_Studie_Register/mii-exa-studie-register"/>
+    <fullUrl value="https://www.medizininformatik-initiative.de/Library/mii-exa-studie-register"/>
     <resource>
       <Library>
         <id value="mii-exa-studie-register"/>
@@ -789,7 +789,7 @@
     </resource>
     <request>
       <method value="POST"/>
-      <url value="MII_PR_Studie_Register"/>
+      <url value="Library"/>
     </request>
   </entry>
   <entry>

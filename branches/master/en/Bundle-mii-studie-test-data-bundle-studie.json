@@ -12,7 +12,7 @@
   "type" : "transaction",
   "timestamp" : "2025-12-04T12:00:00+00:00",
   "entry" : [{
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_Dokument/mii-exa-studie-dokument",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/DocumentReference/mii-exa-studie-dokument",
     "resource" : {
       "resourceType" : "DocumentReference",
       "id" : "mii-exa-studie-dokument",
@@ -51,11 +51,11 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_Dokument"
+      "url" : "DocumentReference"
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_EinAuschlussKriterium/mii-exa-studie-ein-auschluss-kriterium",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium",
     "resource" : {
       "resourceType" : "EvidenceVariable",
       "id" : "mii-exa-studie-ein-auschluss-kriterium",
@@ -211,11 +211,11 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_EinAuschlussKriterium"
+      "url" : "EvidenceVariable"
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_Studie/mii-exa-studie-studie",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/ResearchStudy/mii-exa-studie-studie",
     "resource" : {
       "resourceType" : "ResearchStudy",
       "id" : "mii-exa-studie-studie",
@@ -347,11 +347,11 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_Studie"
+      "url" : "ResearchStudy"
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_Cohort/mii-exa-studie-cohort",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/ResearchStudy/mii-exa-studie-cohort",
     "resource" : {
       "resourceType" : "ResearchStudy",
       "id" : "mii-exa-studie-cohort",
@@ -512,11 +512,11 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_Cohort"
+      "url" : "ResearchStudy"
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_Proband/mii-exa-studie-proband",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/ResearchSubject/mii-exa-studie-proband",
     "resource" : {
       "resourceType" : "ResearchSubject",
       "id" : "mii-exa-studie-proband",
@@ -559,11 +559,11 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_Proband"
+      "url" : "ResearchSubject"
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_Rolle_Beteiligte_Person/mii-exa-studie-beteiligte-person",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/PractitionerRole/mii-exa-studie-beteiligte-person",
     "resource" : {
       "resourceType" : "PractitionerRole",
       "id" : "mii-exa-studie-beteiligte-person",
@@ -598,11 +598,11 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_Rolle_Beteiligte_Person"
+      "url" : "PractitionerRole"
     }
   },
   {
-    "fullUrl" : "https://www.medizininformatik-initiative.de/MII_PR_Studie_Register/mii-exa-studie-register",
+    "fullUrl" : "https://www.medizininformatik-initiative.de/Library/mii-exa-studie-register",
     "resource" : {
       "resourceType" : "Library",
       "id" : "mii-exa-studie-register",
@@ -641,7 +641,7 @@
     },
     "request" : {
       "method" : "POST",
-      "url" : "MII_PR_Studie_Register"
+      "url" : "Library"
     }
   },
   {
