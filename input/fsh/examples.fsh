@@ -63,7 +63,7 @@ Usage: #example
   * extension[definitionByTypeAndValue]
     * extension[type].valueCodeableConcept.coding.system = "http://snomed.info/sct"
     * extension[type].valueCodeableConcept.coding.code = #424144002
-    * extension[type].valueCodeableConcept.coding.display = "Aktuelles chronologisches Alter"
+    * extension[type].valueCodeableConcept.coding.display = "Current chronological age"
     * extension[value].valueQuantity.value = 18
     * extension[value].valueQuantity.comparator = #>=
     * extension[value].valueQuantity.unit = "year"
