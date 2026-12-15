@@ -85,7 +85,7 @@
     "description" : "Used to express the reason and specific aspect for the variant title, such as language and specific language.",
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-title-type.html" : "Title Type"
+    "http://terminology.hl7.org/7.5.0/ValueSet-title-type.html" : "Title Type"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/usage-context-type",
@@ -97,6 +97,6 @@
     "oids" : ["2.16.840.1.113883.4.642.1.1068"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.3.0/ValueSet-usage-context-type.html" : "UsageContextType"
+    "http://terminology.hl7.org/7.5.0/ValueSet-usage-context-type.html" : "UsageContextType"
   }]
 }

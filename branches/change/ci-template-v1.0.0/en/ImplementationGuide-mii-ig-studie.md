@@ -56,12 +56,12 @@ This publication includes IP covered under the following statements.
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [DataAbsentReason](http://terminology.hl7.org/7.3.0/CodeSystem-data-absent-reason.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md) and [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
-* [LibraryType](http://terminology.hl7.org/7.3.0/CodeSystem-library-type.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md) and [MII_PR_Studie_Register](StructureDefinition-mii-pr-studie-register.md)
-* [Practitioner role](http://terminology.hl7.org/7.3.0/CodeSystem-practitioner-role.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md) and [PractitionerRole/mii-exa-studie-beteiligte-person](PractitionerRole-mii-exa-studie-beteiligte-person.md)
-* [UsageContextType](http://terminology.hl7.org/7.3.0/CodeSystem-usage-context-type.html): [MII_EX_Studie_Backport_Definition_By_Type_And_Value](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md)
-* [identifierType](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0203.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [MII_PR_Studie_Proband](StructureDefinition-mii-pr-studie-proband.md) and [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md)
-* [ActReason](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [Consent/mii-exa-studie-consent](Consent-mii-exa-studie-consent.md)... Show 15 more, [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md), [DocumentReference/mii-exa-studie-dokument](DocumentReference-mii-exa-studie-dokument.md), [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md), [EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md), [Example Organization for Author](Organization-mii-exa-studie-author.md), [Example Organization for Custodian](Organization-mii-exa-studie-custodian.md), [Example Organization for Practitioner](Organization-mii-exa-studie-practitioner-organization.md), [Patient/mii-exa-studie-patient](Patient-mii-exa-studie-patient.md), [Practitioner/mii-exa-studie-practitioner](Practitioner-mii-exa-studie-practitioner.md), [PractitionerRole/mii-exa-studie-beteiligte-person](PractitionerRole-mii-exa-studie-beteiligte-person.md), [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md), [ResearchStudy/mii-exa-studie-reference-study](ResearchStudy-mii-exa-studie-reference-study.md), [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md), [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md) and [ServiceRequest/mii-exa-studie-studieneinschluss-anfrage](ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.md)
+* [DataAbsentReason](http://terminology.hl7.org/7.5.0/CodeSystem-data-absent-reason.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md) and [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
+* [LibraryType](http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md) and [MII_PR_Studie_Register](StructureDefinition-mii-pr-studie-register.md)
+* [Practitioner role](http://terminology.hl7.org/7.5.0/CodeSystem-practitioner-role.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md) and [PractitionerRole/mii-exa-studie-beteiligte-person](PractitionerRole-mii-exa-studie-beteiligte-person.md)
+* [UsageContextType](http://terminology.hl7.org/7.5.0/CodeSystem-usage-context-type.html): [MII_EX_Studie_Backport_Definition_By_Type_And_Value](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md)
+* [identifierType](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0203.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [MII_PR_Studie_Proband](StructureDefinition-mii-pr-studie-proband.md) and [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md)
+* [ActReason](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html): [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [Consent/mii-exa-studie-consent](Consent-mii-exa-studie-consent.md)... Show 15 more, [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md), [DocumentReference/mii-exa-studie-dokument](DocumentReference-mii-exa-studie-dokument.md), [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md), [EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md), [Example Organization for Author](Organization-mii-exa-studie-author.md), [Example Organization for Custodian](Organization-mii-exa-studie-custodian.md), [Example Organization for Practitioner](Organization-mii-exa-studie-practitioner-organization.md), [Patient/mii-exa-studie-patient](Patient-mii-exa-studie-patient.md), [Practitioner/mii-exa-studie-practitioner](Practitioner-mii-exa-studie-practitioner.md), [PractitionerRole/mii-exa-studie-beteiligte-person](PractitionerRole-mii-exa-studie-beteiligte-person.md), [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md), [ResearchStudy/mii-exa-studie-reference-study](ResearchStudy-mii-exa-studie-reference-study.md), [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md), [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md) and [ServiceRequest/mii-exa-studie-studieneinschluss-anfrage](ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.md)
 
 
 ### IG Parameter Settings and Expansion Parameters
@@ -271,7 +271,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "id" : "de_medizininformatikinitiative_kerndatensatz_meta",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.meta",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "hl7_fhir_uv_xver_r5_r4",
@@ -283,19 +283,19 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
-    "version" : "2.0.0"
+    "version" : "3.0.0-ballot"
   },
   {
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   }],
   "definition" : {
     "extension" : [{

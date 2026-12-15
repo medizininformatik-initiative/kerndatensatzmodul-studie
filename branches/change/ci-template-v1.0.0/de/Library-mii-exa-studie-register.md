@@ -19,7 +19,7 @@
 * Metadata: Steward Contact
   * ?: NUM-DIZ
 * Metadata: Type
-  * ?: [http://terminology.hl7.org/CodeSystem/library-type](http://terminology.hl7.org/7.3.0/CodeSystem-library-type.html)#asset-collection
+  * ?: [http://terminology.hl7.org/CodeSystem/library-type](http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html)#asset-collection
 * Metadata:  Parameters
 * Metadata: Parameter
   * ?: None
@@ -58,7 +58,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-12-14T21:44:49+00:00",
+  "date" : "2026-12-15T14:19:18+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
