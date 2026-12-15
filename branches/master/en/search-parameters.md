@@ -1,8 +1,5 @@
 # Search Parameters - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Search Parameters**
-
 ## Search Parameters
 
 This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
@@ -11,7 +8,7 @@ This page lists the module-specific FHIR search parameters of the **Medizinische
 
 > **Written during migration - review before release.** The sections below are the **search parameter** sections of the eight profile pages of the Simplifier guide, merged per resource type; the profile prose now lives on the artifact pages (intro notes).
 
-#### DocumentReference
+### DocumentReference
 
 The following search parameters are relevant for the Study module, also in combination:
 
@@ -26,7 +23,7 @@ The following search parameters are relevant for the Study module, also in combi
 1. The search parameter "size" MUST be supported:Examples:`GET [base]/DocumentReference?size=1000`Usage notes: Further information on searching for "DocumentReference.content.attachment.size" can be found in the [FHIR base specification - section "Number Search"](http://hl7.org/fhir/R4/search.html#number).
 1. The search parameter "related" MUST be supported:Examples:`GET [base]/DocumentReference?related=ResearchStudy/example`Usage notes: Further information on searching for "DocumentReference.context.related" can be found in the [FHIR base specification - section "reference"](http://hl7.org/fhir/R4/search.html#reference).
 
-#### EvidenceVariable
+### EvidenceVariable
 
 The following search parameters are relevant for the Study module, also in combination:
 
@@ -35,7 +32,7 @@ The following search parameters are relevant for the Study module, also in combi
 1. The search parameter "status" MUST be supported:Examples`GET [base]/EvidenceVariable?status=active`Usage notes: Further information on searching for "EvidenceVariable.status" can be found in the [FHIR base specification - section "token"](http://hl7.org/fhir/R4/search.html#token).
 1. The search parameter "characteristicDescription" MUST be supported:Examples`GET [base]/EvidenceVariable?characteristicDescription=Höchstalter`Usage notes: Further information on searching for "EvidenceVariable.characteristic.description" can be found in the [FHIR base specification - section "string"](http://hl7.org/fhir/R4/search.html#string).
 
-#### Library
+### Library
 
 The following search parameters are relevant for the Study module, also in combination:
 
@@ -47,7 +44,7 @@ The following search parameters are relevant for the Study module, also in combi
 1. The search parameter "type" MUST be supported:Examples`GET [base]/Library?type=http://terminology.hl7.org/CodeSystem/library-type|asset-collection`Usage notes: Further information on searching for "Library.type" can be found in the [FHIR base specification - section "token"](http://hl7.org/fhir/R4/search.html#token).
 1. The search parameter "relatedArtifactUrl" MUST be supported:Examples`GET [base]/Library?relatedArtifactUrl=https://drks.de/`Usage notes: Further information on searching for "Library.relatedArtifact.document.url" can be found in the [FHIR base specification - section "uri"](http://hl7.org/fhir/R4/search.html#uri).
 
-#### PractitionerRole
+### PractitionerRole
 
 The following search parameters are relevant for the Study module, also in combination:
 
@@ -58,7 +55,7 @@ The following search parameters are relevant for the Study module, also in combi
 1. The search parameter "role" MUST be supported:Examples`GET [base]/PractitionerRole?role=http://example.org/fhir/CodeSystem/RolleBeteiligtePerson|studienleiter`Usage notes: Further information on searching for "PractitionerRole.code" can be found in the [FHIR base specification - section "token"](http://hl7.org/fhir/R4/search.html#token).
 1. The search parameter "telecom" MUST be supported:Examples`GET [base]/PractitionerRole?telecom=phone|+4915232584956`Usage notes: Further information on searching for "PractitionerRole.telecom" can be found in the [FHIR base specification - section "reference"](http://hl7.org/fhir/R4/search.html#token).
 
-#### ResearchStudy
+### ResearchStudy
 
 The following search parameters are relevant for the Study module, also in combination:
 
@@ -80,7 +77,7 @@ The following search parameters are relevant for the Study module, also in combi
 1. The search parameter "rekrutierungsstand-rekrutierungsziel" MUST be supported:Examples`GET [base]/ResearchStudy?rekrutierungsziel=40`Usage notes: Further information on searching for "ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel" can be found in the [FHIR base specification - section "number"](http://hl7.org/fhir/R4/search.html#number).
 1. The search parameter "rekrutierungsstand-rekrutierungsstart" MUST be supported:Examples`GET [base]/ResearchStudy?rekrutierungsstart=2023-01-12`Usage notes: Further information on searching for "ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart" can be found in the [FHIR base specification - section "date"](http://hl7.org/fhir/R4/search.html#date).
 
-#### ResearchSubject
+### ResearchSubject
 
 The following search parameters are relevant for the Medical Research Project module, also in combination:
 
@@ -93,7 +90,7 @@ The following search parameters are relevant for the Medical Research Project mo
 1. The search parameter "individual" MUST be supported:Examples:`GET [base]/ResearchSubject?individual=Patient/test`Usage notes: Further information on searching for "ResearchStudy.individual" can be found in the [FHIR base specification - section "reference"](http://hl7.org/fhir/R4/search.html#reference).
 1. The search parameter "consent" MUST be supported:Examples:`GET [base]/ResearchSubject?consent=Consent/test`Usage notes: Further information on searching for "ResearchStudy.consent" can be found in the [FHIR base specification - section "reference"](http://hl7.org/fhir/R4/search.html#reference).
 
-#### ServiceRequest
+### ServiceRequest
 
 The following search parameters are relevant for the Study module, also in combination:
 

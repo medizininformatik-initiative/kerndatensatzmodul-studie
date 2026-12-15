@@ -1,8 +1,5 @@
 # CapabilityStatements - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **CapabilityStatements**
-
 ## CapabilityStatements
 
 Die CapabilityStatements des Moduls **Medizinisches Forschungsvorhaben** beschreiben die erwarteten Server-/Client-Fähigkeiten (unterstützte Ressourcen und Interaktionen).

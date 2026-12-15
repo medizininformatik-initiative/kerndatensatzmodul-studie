@@ -1,17 +1,6 @@
 # MII EX Studie Eligibility - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX Studie Eligibility**
-
 ## Extension: MII EX Studie Eligibility 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility | *Version*:2027.0.0-ballot |
-| * Standards status: *[Deprecated](http://hl7.org/fhir/R4/versions.html#std-process) | *Maschinenlesbarer Name*:MII_EX_Studie_Eligibility |
-
-Extension zur Referenzierung der Ein- und Ausschlusskriterien des Forschungsvorhabens.
 
 **Context of Use**
 
@@ -30,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -38,11 +27,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Simple Extension with the type Reference: Extension zur Referenzierung der Ein- und Ausschlusskriterien des Forschungsvorhabens.
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -51,10 +36,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Simple Extension with the type Reference: Extension zur Referenzierung der Ein- und Ausschlusskriterien des Forschungsvorhabens.
 
  
 

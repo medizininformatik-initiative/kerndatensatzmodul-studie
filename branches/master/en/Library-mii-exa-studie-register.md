@@ -1,16 +1,6 @@
 # mii-exa-studie-register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-studie-register**
-
 ## Library: mii-exa-studie-register 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/Library/mii-exa-studie-register | *Version*:2027.0.0-ballot |
-| Active as of 2026-12-11 | *Computable Name*:DRKS - Deutsches Register Klinischer Studien |
-| *Other Identifiers:*https://example.com/fhir/sid/drks#DRKS | |
 
 -------
 
@@ -18,7 +8,25 @@
 
 -------
 
-**Exception parsing generated Narrative (see /tmp/liquid-36c72be9-a2aa-48e4-a93c-e702ba098c19.html): unexpected non-end of element null::a at line 130 column 50**
+* Metadata: Version
+  * ?: 2027.0.0-ballot
+* Metadata: Identifier
+  * ?: DRKS
+* Metadata: Jurisdiction
+  * ?: Germany
+* Metadata: Steward (Publisher)
+  * ?: NUM-DIZ
+* Metadata: Steward Contact
+  * ?: NUM-DIZ
+* Metadata: Type
+  * ?: [http://terminology.hl7.org/CodeSystem/library-type](http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html)#asset-collection
+* Metadata:  Parameters
+* Metadata: Parameter
+  * ?: None
+* Metadata:  Citations and References
+* Metadata: Documentation
+  * ?: **Content URL**:[https://drks.de/](https://drks.de/)**Document**:[https://drks.de/ ![](external.png)](https://drks.de/)
+* Metadata: Generated using version 0.5.8 of the sample-content-ig Liquid templates
 
 
 
@@ -50,7 +58,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-12-11T15:28:37+00:00",
+  "date" : "2026-12-15T14:27:58+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

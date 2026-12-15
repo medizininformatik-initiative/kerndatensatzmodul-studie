@@ -1,18 +1,6 @@
 # DocumentReference-size - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DocumentReference-size**
-
 ## SearchParameter: DocumentReference-size 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/DocumentReference-size | *Version*:2027.0.0-ballot |
-| Active as of 2026-08-31 | *Computable Name*:SP_MII_Studie_Size |
-
- 
-Suchparameter für DocumentReference.content.attachment.size 
 
 
 

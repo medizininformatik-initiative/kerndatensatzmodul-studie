@@ -1,18 +1,6 @@
 # MII PR Studie Proband - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Proband**
-
 ## Ressourcenprofil: MII PR Studie Proband 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-proband | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Proband |
-
- 
-Dieses Profil beschreibt eine Proband*in in der Medizininformatik-Initiative. 
 
 ### Proband:in (ResearchSubject)
 
@@ -58,9 +46,9 @@ Siehe Beispiel (minimal):
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
-* Examples for this Profile: [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Refer to this Profil: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
+* Examples for this Profil: [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-proband.json)
 
@@ -86,17 +74,6 @@ Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/resea
 
 Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/researchsubject.html) 
 
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 15 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ResearchSubject.identifier
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -114,17 +91,6 @@ Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/resea
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/researchsubject.html) 
-
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 15 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ResearchSubject.identifier
 
  
 

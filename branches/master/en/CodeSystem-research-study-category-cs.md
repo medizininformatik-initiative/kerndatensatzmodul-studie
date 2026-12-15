@@ -1,18 +1,6 @@
 # Research Study Category Code System - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Research Study Category Code System**
-
 ## CodeSystem: Research Study Category Code System 
-
-| | |
-| :--- | :--- |
-| *Official URL*:http://example.org/fhir/CodeSystem/research-study-category | *Version*:2027.0.0-ballot |
-| Retired as of 2026-01-09 | *Computable Name*:ResearchStudyCategoryCS |
-
- 
-Retired: high-level categories describing the type of a research study. This code system was only used for examples. ResearchStudy.category is not bound, standard terminologies such as SNOMED CT or NCIt should be used. Retained for compatibility only. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -78,16 +66,6 @@ This Code system is referenced in the definition of the following value sets:
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -182,6 +160,16 @@ This Code system is referenced in the definition of the following value sets:
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-01-09"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "http://example.org/fhir/CodeSystem/research-study-category",

@@ -1,18 +1,6 @@
 # MII PR Studie Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Studie**
-
 ## Ressourcenprofil: MII PR Studie Studie 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Studie |
-
- 
-Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative. 
 
 ### Studie (ResearchStudy)
 
@@ -82,9 +70,9 @@ Siehe Beispiel (minimal):
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
-* Examples for this Profile: [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md) and [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Refer to this Profil: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
+* Examples for this Profil: [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md) and [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-studie.json)
 
@@ -110,24 +98,6 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 
 Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researchstudy.html) 
 
-** Summary **
-
-Must-Support: 22 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label](StructureDefinition-mii-ex-studie-backport-label.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty](StructureDefinition-mii-ex-studie-backport-associatedParty.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-ethikvotum](StructureDefinition-mii-ex-studie-ethikvotum.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-studienregister](StructureDefinition-mii-ex-studie-studienregister.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility](StructureDefinition-mii-ex-studie-eligibility.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym](StructureDefinition-mii-ex-studie-akronym.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung](StructureDefinition-mii-ex-studie-rekrutierung.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-finanzierung](StructureDefinition-mii-ex-studie-finanzierung.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -145,24 +115,6 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researchstudy.html) 
-
-** Summary **
-
-Must-Support: 22 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label](StructureDefinition-mii-ex-studie-backport-label.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty](StructureDefinition-mii-ex-studie-backport-associatedParty.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-ethikvotum](StructureDefinition-mii-ex-studie-ethikvotum.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-studienregister](StructureDefinition-mii-ex-studie-studienregister.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility](StructureDefinition-mii-ex-studie-eligibility.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym](StructureDefinition-mii-ex-studie-akronym.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung](StructureDefinition-mii-ex-studie-rekrutierung.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-finanzierung](StructureDefinition-mii-ex-studie-finanzierung.md)
 
  
 

@@ -1,18 +1,6 @@
 # MII PR Studie EinAuschlussKriterium - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie EinAuschlussKriterium**
-
 ## Ressourcenprofil: MII PR Studie EinAuschlussKriterium 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-ein-auschluss-kriterium | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_EinAuschlussKriterium |
-
- 
-Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative. 
 
 ### Ein- und Ausschlusskriterium (EvidenceVariable)
 
@@ -62,8 +50,8 @@ Beispiel (minimal):
 
 **Usages:**
 
-* Examples for this Profile: [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Examples for this Profil: [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.json)
 
@@ -89,27 +77,6 @@ Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evid
 
 Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evidencevariable.html) 
 
-** Summary **
-
-Must-Support: 11 elements
- Prohibited: 5 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.linkId](StructureDefinition-mii-ex-studie-backport-linkId.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionReference](StructureDefinition-mii-ex-studie-backport-definitionReference.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionCanonical](StructureDefinition-mii-ex-studie-backport-definitionCanonical.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByTypeAndValue](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByCombination](StructureDefinition-mii-ex-studie-backport-definition-by-combination.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of EvidenceVariable.characteristic.definition[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -127,27 +94,6 @@ Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evid
 #### Constraints
 
 Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evidencevariable.html) 
-
-** Summary **
-
-Must-Support: 11 elements
- Prohibited: 5 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.linkId](StructureDefinition-mii-ex-studie-backport-linkId.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionReference](StructureDefinition-mii-ex-studie-backport-definitionReference.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionCanonical](StructureDefinition-mii-ex-studie-backport-definitionCanonical.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByTypeAndValue](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByCombination](StructureDefinition-mii-ex-studie-backport-definition-by-combination.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of EvidenceVariable.characteristic.definition[x]
 
  
 

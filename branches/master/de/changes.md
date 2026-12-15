@@ -1,8 +1,5 @@
 # Änderungshistorie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
 
 Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des Moduls **Medizinisches Forschungsvorhaben** fest, die neueste Version zuerst. Sie folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und dem KDS-CalVer-Schema, das die Seite [Versionierung](version-history.md) beschreibt.

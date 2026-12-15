@@ -1,9 +1,5 @@
 # mii-exa-studie-studieneinschluss-anfrage - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-studie-studieneinschluss-anfrage**
-
 ## Beispiel ServiceRequest: mii-exa-studie-studieneinschluss-anfrage
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
+Profil: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **status**: Draft
 
@@ -24,12 +20,12 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **code**: Referral to clinical trial
 
-**subject**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer (use: official, ))](Patient-mii-exa-studie-patient.md)
+**subject**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))](Patient-mii-exa-studie-patient.md)
 
 **supportingInfo**: 
 
 * [ResearchStudy LIFE-Adult-Study](ResearchStudy-mii-exa-studie-cohort.md)
-* [ResearchSubject: identifier = Anonymous identifier; status = candidate; period = 2023-01-01 --> 2023-12-31](ResearchSubject-mii-exa-studie-proband.md)
+* [ResearchSubject: identifier = Anonymous identifier: 321123456; status = candidate; period = 2023-01-01 --> 2023-12-31](ResearchSubject-mii-exa-studie-proband.md)
 
 
 

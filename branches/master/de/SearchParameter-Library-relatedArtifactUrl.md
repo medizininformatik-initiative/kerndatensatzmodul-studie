@@ -1,18 +1,6 @@
 # Library-relatedArtifactUrl - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Library-relatedArtifactUrl**
-
 ## SearchParameter: Library-relatedArtifactUrl 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/Library-relatedArtifactUrl | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-08-31 | *Maschinenlesbarer Name*:SP_MII_Studie_RelatedArtifactUrl |
-
- 
-Suchparameter für Library.relatedArtifact.document.url 
 
 
 

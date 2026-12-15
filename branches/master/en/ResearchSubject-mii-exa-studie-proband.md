@@ -1,9 +1,5 @@
 # mii-exa-studie-proband - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-studie-proband**
-
 ## Example ResearchSubject: mii-exa-studie-proband
 
 -------
@@ -14,7 +10,7 @@
 
 Profile: [MII PR Studie Proband](StructureDefinition-mii-pr-studie-proband.md)
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **identifier**: Anonymous identifier/321123456
 
@@ -24,7 +20,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **study**: [ResearchStudy LIFE-Adult-Study](ResearchStudy-mii-exa-studie-cohort.md)
 
-**individual**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer (use: official, ))](Patient-mii-exa-studie-patient.md)
+**individual**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))](Patient-mii-exa-studie-patient.md)
 
 **consent**: [mii-exa-studie-consent](Consent-mii-exa-studie-consent.md)
 

@@ -1,8 +1,5 @@
 # Logische Modelle - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Logische Modelle**
-
 ## Logische Modelle
 
 ### Logische Modelle

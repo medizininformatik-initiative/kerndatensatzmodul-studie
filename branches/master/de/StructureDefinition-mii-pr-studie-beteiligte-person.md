@@ -1,18 +1,6 @@
 # MII PR Studie Rolle beteiligte Person - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Rolle beteiligte Person**
-
 ## Ressourcenprofil: MII PR Studie Rolle beteiligte Person 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-beteiligte-person | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Rolle_Beteiligte_Person |
-
- 
-Dieses Profil beschreibt die Rolle einer an einer Studie beteiligten Person, z. B. die Studienleitung, einschließlich der zugehörigen Organisation und Kontaktdaten in der Medizininformatik-Initiative. 
 
 ### Rolle beteiligte Person (PractitionerRole)
 
@@ -75,8 +63,8 @@ Beispiel (minimal):
 
 **Usages:**
 
-* Examples for this Profile: [PractitionerRole/mii-exa-studie-beteiligte-person](PractitionerRole-mii-exa-studie-beteiligte-person.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Examples for this Profil: [PractitionerRole/mii-exa-studie-beteiligte-person](PractitionerRole-mii-exa-studie-beteiligte-person.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-beteiligte-person.json)
 
@@ -102,10 +90,6 @@ Diese Struktur ist abgeleitet von [PractitionerRole](http://hl7.org/fhir/R4/prac
 
 Diese Struktur ist abgeleitet von [PractitionerRole](http://hl7.org/fhir/R4/practitionerrole.html) 
 
-** Summary **
-
-Must-Support: 3 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -123,10 +107,6 @@ Diese Struktur ist abgeleitet von [PractitionerRole](http://hl7.org/fhir/R4/prac
 #### Constraints
 
 Diese Struktur ist abgeleitet von [PractitionerRole](http://hl7.org/fhir/R4/practitionerrole.html) 
-
-** Summary **
-
-Must-Support: 3 elements
 
  
 

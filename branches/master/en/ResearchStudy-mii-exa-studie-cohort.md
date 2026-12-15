@@ -1,9 +1,5 @@
 # LIFE-Adult-Study - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **LIFE-Adult-Study**
-
 ## Example ResearchStudy: LIFE-Adult-Study
 
 -------
@@ -14,7 +10,7 @@
 
 Profile: [MII PR Studie Studie](StructureDefinition-mii-pr-studie-studie.md)
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 > **MII EX Studie Backport Label**
 * value: MII Modul Studie
@@ -25,11 +21,11 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 > **MII EX Studie Backport AssociatedParty**
 * role: sponsor
-* party: [Organization Example Organization for Author](Organization-mii-exa-studie-author.md)
+* party: [Example Organization for Author](Organization-mii-exa-studie-author.md)
 
 > **MII EX Studie Backport AssociatedParty**
 * role: general-contact
-* party: [PractitionerRole Doctor](PractitionerRole-mii-exa-studie-beteiligte-person.md)
+* party: [Max Mustermann: Doctor at Example Organization for Practitioner](PractitionerRole-mii-exa-studie-beteiligte-person.md)
 
 > **MII EX Studie Ethikvotum**
 * status: genehmigt
@@ -38,7 +34,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **MII EX Studie Studienregister**: [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md)
 
-**MII EX Studie Backport Recruitment Eligibility**: [EvidenceVariable: status = active](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
+**MII EX Studie Backport Recruitment Eligibility**: [EvidenceVariable: url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium; version = 2027.0.0-ballot; status = active; date = 2026-12-15 14:27:58+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
 
 > **MII EX Studie Rekrutierung**
 * rekrutierungsstart: 2009-01-01
@@ -67,7 +63,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.
 
-**principalInvestigator**: [PractitionerRole Doctor](PractitionerRole-mii-exa-studie-beteiligte-person.md)
+**principalInvestigator**: [Max Mustermann: Doctor at Example Organization for Practitioner](PractitionerRole-mii-exa-studie-beteiligte-person.md)
 
 ### Arms
 

@@ -1,9 +1,5 @@
 # Anleitung für Implementierende - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
-
 ## Anleitung für Implementierende
 
 Technische Hinweise für DIZ-Implementierende zur Umsetzung der Profile des Moduls **Medizinisches Forschungsvorhaben** (ETL aus Primärsystemen, FHIR-API, Validierung).

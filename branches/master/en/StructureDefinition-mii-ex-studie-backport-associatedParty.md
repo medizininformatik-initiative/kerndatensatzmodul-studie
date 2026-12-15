@@ -1,17 +1,6 @@
 # MII EX Studie Backport AssociatedParty - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Studie Backport AssociatedParty**
-
 ## Extension: MII EX Studie Backport AssociatedParty 
-
-| | |
-| :--- | :--- |
-| *Official URL*:http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty | *Version*:2027.0.0-ballot |
-| Active as of 2026-01-09 | *Computable Name*:MII_EX_Studie_Backport_AssociatedParty |
-
-R5 backport of the ResearchStudy.associatedParty element for representing parties involved in a research study in FHIR R4.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

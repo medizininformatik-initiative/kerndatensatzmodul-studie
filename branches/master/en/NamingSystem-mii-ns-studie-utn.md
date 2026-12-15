@@ -1,18 +1,6 @@
 # MII NS Studie UTN - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII NS Studie UTN**
-
 ## NamingSystem: MII NS Studie UTN 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-utn | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-30 | *Computable Name*:MII_NS_Studie_UTN |
-
- 
-Identifier system for the WHO Universal Trial Number (UTN), e.g. U1111-1234-5678. 
 
 
 

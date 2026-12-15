@@ -1,18 +1,6 @@
 # ResearchStudy-rekrutierungsstand-datum - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **ResearchStudy-rekrutierungsstand-datum**
-
 ## SearchParameter: ResearchStudy-rekrutierungsstand-datum 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsstand-datum | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-08-31 | *Maschinenlesbarer Name*:SP_MII_Studie_RekrutierungsstandDatum |
-
- 
-Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum 
 
 
 

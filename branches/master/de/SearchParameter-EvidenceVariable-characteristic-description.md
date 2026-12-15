@@ -1,18 +1,6 @@
 # EvidenceVariable-characteristic-description - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EvidenceVariable-characteristic-description**
-
 ## SearchParameter: EvidenceVariable-characteristic-description 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/EvidenceVariable-characteristic-description | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-08-31 | *Maschinenlesbarer Name*:SP_MII_Studie_CharacteristicDescription |
-
- 
-Suchparameter für EvidenceVariable.characteristic.description 
 
 
 

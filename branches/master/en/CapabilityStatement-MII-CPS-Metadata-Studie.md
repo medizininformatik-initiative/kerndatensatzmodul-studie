@@ -1,18 +1,6 @@
 # MII CPS Metadata Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CPS Metadata Studie**
-
 ## CapabilityStatement: MII CPS Metadata Studie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
-| Active as of 2026-08-31 | *Computable Name*:MII CPS Metadata Studie |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss um das Modul Studie der Medizininformatik Initiative zu implementieren. 
 
  [Raw OpenAPI-Swagger Definition file](../MII-CPS-Metadata-Studie.openapi.json) | [Download](../MII-CPS-Metadata-Studie.openapi.json) 
 

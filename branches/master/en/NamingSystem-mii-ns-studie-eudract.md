@@ -1,18 +1,6 @@
 # MII NS Studie EudraCT - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII NS Studie EudraCT**
-
 ## NamingSystem: MII NS Studie EudraCT 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-eudract | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-30 | *Computable Name*:MII_NS_Studie_EudraCT |
-
- 
-Identifier system for EudraCT numbers of clinical trials in the EU, e.g. 2019-001234-56. Applies to trials registered before the transition to the EU Clinical Trials Information System (CTIS). 
 
 
 

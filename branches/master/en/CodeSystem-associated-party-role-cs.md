@@ -1,18 +1,6 @@
 # Associated Party Role Code System - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Associated Party Role Code System**
-
 ## CodeSystem: Associated Party Role Code System 
-
-| | |
-| :--- | :--- |
-| *Official URL*:http://example.org/fhir/CodeSystem/associated-party-role | *Version*:2027.0.0-ballot |
-| Retired as of 2026-01-09 | *Computable Name*:AssociatedPartyRoleCS |
-
- 
-Retired: roles that an associated party may have in relation to a research study. Superseded by the HL7 code system http://hl7.org/fhir/research-study-party-role, to which the extension MII EX Studie Backport AssociatedParty is bound. Retained for compatibility only. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -78,16 +66,6 @@ This Code system is referenced in the definition of the following value sets:
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -182,6 +160,16 @@ This Code system is referenced in the definition of the following value sets:
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-01-09"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "http://example.org/fhir/CodeSystem/associated-party-role",

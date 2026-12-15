@@ -1,9 +1,5 @@
 # mii-exa-studie-patient - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-studie-patient**
-
 ## Beispiel Patient: mii-exa-studie-patient
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: `http://fhir.de/ConsentManagement/StructureDefinition/Patient`
+Profil: `http://fhir.de/ConsentManagement/StructureDefinition/Patient`
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer (use: official, ))
+Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))
 
 -------
 

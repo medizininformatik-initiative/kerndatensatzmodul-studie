@@ -1,18 +1,6 @@
 # MII NS Studie DRKS - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII NS Studie DRKS**
-
 ## NamingSystem: MII NS Studie DRKS 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/NamingSystem/mii-ns-studie-drks | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-30 | *Computable Name*:MII_NS_Studie_DRKS |
-
- 
-Identifier system for study IDs of the German Clinical Trials Register (DRKS), e.g. DRKS00031294. 
 
 
 

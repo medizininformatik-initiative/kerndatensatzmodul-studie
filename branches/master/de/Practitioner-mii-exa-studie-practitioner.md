@@ -1,9 +1,5 @@
 # mii-exa-studie-practitioner - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-studie-practitioner**
-
 ## Beispiel Practitioner: mii-exa-studie-practitioner
 
 -------
@@ -12,9 +8,11 @@
 
 -------
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**name**: Max Mustermann 
+Max Mustermann
+
+-------
 
 
 
