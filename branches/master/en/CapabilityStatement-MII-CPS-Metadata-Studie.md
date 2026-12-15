@@ -2,6 +2,10 @@
 
 ## CapabilityStatement: MII CPS Metadata Studie 
 
+### Usage
+
+A FHIR server implementing the module Medizinisches Forschungsvorhaben MUST expose a CapabilityStatement at `[BASE_URL]/metadata` and declare conformance to this CapabilityStatement in `CapabilityStatement.instantiates`. See the [CapabilityStatements](capability-statements.md) page for details.
+
  [Raw OpenAPI-Swagger Definition file](../MII-CPS-Metadata-Studie.openapi.json) | [Download](../MII-CPS-Metadata-Studie.openapi.json) 
 
 
