@@ -22,10 +22,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **subject**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))](Patient-mii-exa-studie-patient.md)
 
-**supportingInfo**: 
-
-* [ResearchStudy LIFE-Adult-Study](ResearchStudy-mii-exa-studie-cohort.md)
-* [ResearchSubject: identifier = Anonymous identifier: 321123456; status = candidate; period = 2023-01-01 --> 2023-12-31](ResearchSubject-mii-exa-studie-proband.md)
+**supportingInfo**: [ResearchStudy Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue](ResearchStudy-mii-exa-studie-studie.md)
 
 
 
@@ -63,10 +60,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
     "reference" : "Patient/mii-exa-studie-patient"
   },
   "supportingInfo" : [{
-    "reference" : "ResearchStudy/mii-exa-studie-cohort"
-  },
-  {
-    "reference" : "ResearchSubject/mii-exa-studie-proband"
+    "reference" : "ResearchStudy/mii-exa-studie-studie"
   }]
 }
 
