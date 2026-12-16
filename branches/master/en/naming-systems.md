@@ -1,4 +1,4 @@
-# Naming Systems - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Naming Systems - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Naming Systems
 

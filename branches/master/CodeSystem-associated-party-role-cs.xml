@@ -11,7 +11,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.studie"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot"/>
+        <valueString value="2027.0.0"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-studie"/>
@@ -131,7 +131,7 @@
     </valueContactDetail>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-01-09"/>
+    <valueDate value="2026-12-16"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
     <valuePeriod>
@@ -139,12 +139,12 @@
     </valuePeriod>
   </extension>
   <url value="http://example.org/fhir/CodeSystem/associated-party-role"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="AssociatedPartyRoleCS"/>
   <title value="Associated Party Role Code System"/>
   <status value="retired"/>
   <experimental value="false"/>
-  <date value="2026-01-09"/>
+  <date value="2026-12-16"/>
   <publisher value="NUM-DIZ"/>
   <contact>
     <name value="NUM-DIZ"/>

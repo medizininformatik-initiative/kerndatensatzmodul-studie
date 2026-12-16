@@ -11,7 +11,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.studie"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot"/>
+        <valueString value="2027.0.0"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-studie"/>
@@ -42,7 +42,7 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsziel"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="SP_MII_Studie_Rekrutierungsziel"/>
   <status value="active"/>
   <experimental value="false"/>

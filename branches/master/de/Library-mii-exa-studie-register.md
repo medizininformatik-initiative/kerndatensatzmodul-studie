@@ -1,4 +1,4 @@
-# mii-exa-studie-register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Library: mii-exa-studie-register 
 
@@ -9,7 +9,7 @@
 -------
 
 * Metadata: Version
-  * ?: 2027.0.0-ballot
+  * ?: 2027.0.0
 * Metadata: Identifier
   * ?: DRKS
 * Metadata: Jurisdiction
@@ -49,7 +49,7 @@
     "system" : "https://example.com/fhir/sid/drks",
     "value" : "DRKS"
   }],
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "DRKS - Deutsches Register Klinischer Studien",
   "status" : "active",
   "type" : {
@@ -58,7 +58,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-12-16T09:06:51+00:00",
+  "date" : "2026-12-16T09:53:10+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

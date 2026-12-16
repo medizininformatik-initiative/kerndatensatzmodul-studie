@@ -1,4 +1,4 @@
-# Capability Statements - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Capability Statements - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Capability Statements
 

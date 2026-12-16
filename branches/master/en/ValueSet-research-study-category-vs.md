@@ -1,4 +1,4 @@
-# Research Study Category - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Research Study Category - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## ValueSet: Research Study Category 
 
@@ -38,7 +38,7 @@ Expansions are not generated for retired value sets
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -177,7 +177,7 @@ Expansions are not generated for retired value sets
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -186,12 +186,12 @@ Expansions are not generated for retired value sets
     }
   }],
   "url" : "http://example.org/fhir/ValueSet/research-study-category",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "ResearchStudyCategoryVS",
   "title" : "Research Study Category",
   "status" : "retired",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

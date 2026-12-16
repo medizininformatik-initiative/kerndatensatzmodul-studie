@@ -1,4 +1,4 @@
-# mii-exa-studie-dokument - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-dokument - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example DocumentReference: mii-exa-studie-dokument
 

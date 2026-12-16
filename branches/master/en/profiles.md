@@ -1,4 +1,4 @@
-# Profiles - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Profiles - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Profiles
 

@@ -1,4 +1,4 @@
-# ValueSets - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# ValueSets - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## ValueSets
 

@@ -1,4 +1,4 @@
-# mii-exa-studie-custodian - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-custodian - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Beispiel Organization: mii-exa-studie-custodian
 

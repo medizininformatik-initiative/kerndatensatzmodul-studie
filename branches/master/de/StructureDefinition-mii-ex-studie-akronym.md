@@ -1,4 +1,4 @@
-# MII EX Studie Akronym - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# MII EX Studie Akronym - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Extension: MII EX Studie Akronym 
 
@@ -61,7 +61,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -105,7 +105,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -212,12 +212,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-studi
     "valueCode" : "deprecated"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Studie_Akronym",
   "title" : "MII EX Studie Akronym",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

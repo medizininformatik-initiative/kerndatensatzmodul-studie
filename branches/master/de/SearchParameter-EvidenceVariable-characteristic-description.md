@@ -1,4 +1,4 @@
-# EvidenceVariable-characteristic-description - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# EvidenceVariable-characteristic-description - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: EvidenceVariable-characteristic-description 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -52,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/EvidenceVariable-characteristic-description",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_CharacteristicDescription",
   "status" : "active",
   "experimental" : false,

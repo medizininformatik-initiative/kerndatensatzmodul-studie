@@ -1,4 +1,4 @@
-# mii-exa-studie-proband - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-proband - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example ResearchSubject: mii-exa-studie-proband
 

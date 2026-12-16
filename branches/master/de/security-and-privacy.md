@@ -1,4 +1,4 @@
-# Sicherheit und Datenschutz - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Sicherheit und Datenschutz - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Sicherheit und Datenschutz
 

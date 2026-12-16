@@ -1,4 +1,4 @@
-# MII PR Studie Register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# MII PR Studie Register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Resource Profile: MII PR Studie Register 
 
@@ -76,7 +76,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-reg
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -120,7 +120,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-reg
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -223,7 +223,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-reg
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-register",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_Register",
   "title" : "MII PR Studie Register",
   "_title" : {
@@ -252,7 +252,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-reg
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

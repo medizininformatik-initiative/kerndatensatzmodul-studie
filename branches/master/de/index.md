@@ -1,4 +1,4 @@
-# Startseite - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Startseite - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Startseite
 
@@ -8,8 +8,8 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 2026-09-14 |
-| Version | 2027.0.0-ballot (CalVer`JJJJ.n.n`, Ballot) |
+| Datum | 2026-12-16 |
+| Version | 2027.0.0 (CalVer`JJJJ.n.n`) |
 | Status | active |
 | Realm | DE |
 

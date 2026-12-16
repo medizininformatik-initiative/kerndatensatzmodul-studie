@@ -1,4 +1,4 @@
-# DocumentReference-title - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# DocumentReference-title - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: DocumentReference-title 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -52,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/DocumentReference-title",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_Title",
   "status" : "active",
   "experimental" : false,

@@ -1,4 +1,4 @@
-# Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Beispiel ResearchStudy: Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue
 

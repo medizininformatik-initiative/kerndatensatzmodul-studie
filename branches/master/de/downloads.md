@@ -1,4 +1,4 @@
-# Downloads - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Downloads - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Downloads
 

@@ -1,4 +1,4 @@
-# Extensions - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Extensions - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Extensions
 

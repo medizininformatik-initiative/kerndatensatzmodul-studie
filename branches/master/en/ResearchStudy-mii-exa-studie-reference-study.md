@@ -1,4 +1,4 @@
-# Example Reference Study - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Example Reference Study - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example ResearchStudy: Example Reference Study
 

@@ -1,4 +1,4 @@
-# MII EX Studie Backport Recruitment Eligibility - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# MII EX Studie Backport Recruitment Eligibility - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Extension: MII EX Studie Backport Recruitment Eligibility 
 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-bac
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -188,7 +188,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-bac
     "valueCode" : "brr"
   }],
   "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Studie_Backport_Recruitment_Eligibility",
   "title" : "MII EX Studie Backport Recruitment Eligibility",
   "status" : "active",

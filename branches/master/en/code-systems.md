@@ -1,4 +1,4 @@
-# Code Systems - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Code Systems - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Code Systems
 

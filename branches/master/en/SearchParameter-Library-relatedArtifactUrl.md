@@ -1,4 +1,4 @@
-# Library-relatedArtifactUrl - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Library-relatedArtifactUrl - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: Library-relatedArtifactUrl 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -52,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/Library-relatedArtifactUrl",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_RelatedArtifactUrl",
   "status" : "active",
   "experimental" : false,

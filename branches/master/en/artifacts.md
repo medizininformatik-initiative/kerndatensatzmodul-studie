@@ -1,4 +1,4 @@
-# Artifacts Summary - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Artifacts Summary - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Artifacts Summary
 

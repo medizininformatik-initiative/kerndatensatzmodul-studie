@@ -1,4 +1,4 @@
-# mii-exa-studie-patient - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-patient - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Beispiel Patient: mii-exa-studie-patient
 

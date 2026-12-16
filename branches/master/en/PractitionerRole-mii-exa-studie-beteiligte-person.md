@@ -1,4 +1,4 @@
-# mii-exa-studie-beteiligte-person - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-beteiligte-person - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example PractitionerRole: mii-exa-studie-beteiligte-person
 

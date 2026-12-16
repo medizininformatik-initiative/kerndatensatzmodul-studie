@@ -1,4 +1,4 @@
-# mii-exa-studie-practitioner - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-practitioner - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Beispiel Practitioner: mii-exa-studie-practitioner
 

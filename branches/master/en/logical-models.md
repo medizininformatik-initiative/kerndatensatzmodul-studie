@@ -1,4 +1,4 @@
-# Logical Models - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Logical Models - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Logical Models
 

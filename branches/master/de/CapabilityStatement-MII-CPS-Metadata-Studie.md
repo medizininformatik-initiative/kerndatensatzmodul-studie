@@ -1,4 +1,4 @@
-# MII CPS Metadata Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# MII CPS Metadata Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## CapabilityStatement: MII CPS Metadata Studie 
 
@@ -28,7 +28,7 @@ Ein FHIR-Server, der das Modul Medizinisches Forschungsvorhaben implementiert, M
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -72,7 +72,7 @@ Ein FHIR-Server, der das Modul Medizinisches Forschungsvorhaben implementiert, M
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -175,12 +175,12 @@ Ein FHIR-Server, der das Modul Medizinisches Forschungsvorhaben implementiert, M
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII CPS Metadata Studie",
   "title" : "MII CPS Metadata Studie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-31",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -200,7 +200,7 @@ Ein FHIR-Server, der das Modul Medizinisches Forschungsvorhaben implementiert, M
   "kind" : "requirements",
   "fhirVersion" : "4.0.1",
   "format" : ["application/fhir+xml", "application/fhir+json"],
-  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide|2027.0.0-ballot"],
+  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide|2027.0.0"],
   "rest" : [{
     "mode" : "server",
     "resource" : [{

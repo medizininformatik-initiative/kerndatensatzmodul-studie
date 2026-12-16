@@ -1,4 +1,4 @@
-# MII ImplementationGuide Resource - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# MII ImplementationGuide Resource - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## MII ImplementationGuide Resource
 
@@ -84,7 +84,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   "language" : "de",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -112,7 +112,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -242,12 +242,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Medizinisches_Forschungsvorhaben",
   "title" : "MII Implementation Guide Medizinisches Forschungsvorhaben",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

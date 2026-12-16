@@ -1,4 +1,4 @@
-# Changelog - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Changelog - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Changelog
 
@@ -13,7 +13,7 @@ Each version gets its own section with the release date and the changes grouped 
 * **Deprecated** — artifacts that still exist but should no longer be used.
 * **Removed** — artifacts that were withdrawn.
 
-### Version 2027.0.0 (in preparation)
+### Version 2027.0.0 (as of 16.12.2026)
 
 Resolution of the comments from the ballot of version v2027.0.0-ballot. No breaking changes were made: deprecated artifacts are retained, canonical URLs are unchanged.
 

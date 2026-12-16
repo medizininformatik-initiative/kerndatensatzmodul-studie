@@ -1,4 +1,4 @@
-# Translation Information - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Translation Information - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Translation Information
 

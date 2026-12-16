@@ -1,4 +1,4 @@
-# Änderungshistorie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Änderungshistorie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Änderungshistorie
 
@@ -11,7 +11,7 @@ Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach 
 * **Abgekündigt** — Artefakte, die noch existieren, aber nicht mehr genutzt werden sollen.
 * **Entfernt** — zurückgezogene Artefakte.
 
-### Version 2027.0.0 (in Vorbereitung)
+### Version 2027.0.0 (Stand 16.12.2026)
 
 Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-ballot. Es wurden keine inkompatiblen Änderungen vorgenommen: Abgekündigte Artefakte bleiben erhalten, Canonical-URLs sind unverändert.
 

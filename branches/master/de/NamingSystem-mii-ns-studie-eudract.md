@@ -1,4 +1,4 @@
-# MII NS Studie EudraCT - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# MII NS Studie EudraCT - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## NamingSystem: MII NS Studie EudraCT 
 
@@ -16,7 +16,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-    "valueString" : "2027.0.0-ballot"
+    "valueString" : "2027.0.0"
   }],
   "name" : "MII_NS_Studie_EudraCT",
   "status" : "active",

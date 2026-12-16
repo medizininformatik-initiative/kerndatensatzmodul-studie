@@ -1,4 +1,4 @@
-# mii-exa-studie-author - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-author - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example Organization: mii-exa-studie-author
 

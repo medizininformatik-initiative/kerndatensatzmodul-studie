@@ -1,4 +1,4 @@
-# ResearchStudy-rekrutierungsstart - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# ResearchStudy-rekrutierungsstart - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: ResearchStudy-rekrutierungsstart 
 
@@ -22,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -52,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-rekrutierungsstart",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_Rekrutierungsstart",
   "status" : "active",
   "experimental" : false,

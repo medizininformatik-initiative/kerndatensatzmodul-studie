@@ -1,4 +1,4 @@
-# Home - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Home - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Home
 
@@ -10,8 +10,8 @@ This specification describes the FHIR representation of the Core Data Set Module
 
 | | |
 | :--- | :--- |
-| Date | 2026-09-14 |
-| Version | 2027.0.0-ballot (CalVer`YYYY.n.n`, ballot) |
+| Date | 2026-12-16 |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 

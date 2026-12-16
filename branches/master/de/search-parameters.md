@@ -1,4 +1,4 @@
-# Suchparameter - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Suchparameter - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Suchparameter
 

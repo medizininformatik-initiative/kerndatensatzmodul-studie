@@ -1,4 +1,4 @@
-# Anleitung für Implementierende - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# Anleitung für Implementierende - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Anleitung für Implementierende
 
