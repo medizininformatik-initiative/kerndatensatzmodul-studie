@@ -25,7 +25,7 @@ The Medical Research Project module defines the following resource profiles:
 | [MII PR Studie Studie](StructureDefinition-mii-pr-studie-studie.html) | ResearchStudy | Describes a study in the Medical Informatics Initiative. |
 | [MII PR Studie Rolle beteiligte Person](StructureDefinition-mii-pr-studie-beteiligte-person.html) | PractitionerRole | Describes the role of a person involved in a study in the Medical Informatics Initiative. |
 | [MII PR Studie Proband](StructureDefinition-mii-pr-studie-proband.html) | ResearchSubject | Describes a research subject in the Medical Informatics Initiative. |
-| [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) | ServiceRequest | Request for inclusion of a subject in a study. |
+| [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) | ServiceRequest | Recommendation to include a patient in a specific clinical trial, for example after a molecular tumor board or in the genome sequencing model project. |
 | [MII PR Studie Register](StructureDefinition-mii-pr-studie-register.html) | Library | Describes a research registry in the Medical Informatics Initiative. |
 | [MII PR Studie EinAuschlussKriterium](StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html) | EvidenceVariable | Describes an inclusion/exclusion criterion within a study in the Medical Informatics Initiative. |
 | [MII PR Studie Dokument](StructureDefinition-mii-pr-studie-dokument.html) | DocumentReference | Describes a document / publication in the Medical Informatics Initiative. |

@@ -3,7 +3,9 @@ Profile: MII_PR_Studie_Studieneinschluss_Anfrage
 Parent: ServiceRequest
 Id: mii-pr-studie-studieneinschluss-anfrage
 Title: "MII PR Studie Studieneinschluss Anfrage"
-Description: "Anfrage zum Studieneinschluss"
+Description: "Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus, ob die Person eingewilligt hat oder eingeschlossen wurde, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab."
+* insert Translation(^description, de, Empfehlung\, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen\, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus\, ob die Person eingewilligt hat oder eingeschlossen wurde\, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab.)
+* insert Translation(^description, en, Recommendation to include a patient in a specific clinical trial\, for example as the result of a molecular tumor board or of an analysis in the genome sequencing model project (Modellvorhaben Genomsequenzierung\). The recommendation is a proposal and not an order: it does not state whether the person has consented or has been enrolled\, and the trial does not have to be conducted at the recommending site. Actual study participation is represented by the profile MII PR Studie Proband.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40

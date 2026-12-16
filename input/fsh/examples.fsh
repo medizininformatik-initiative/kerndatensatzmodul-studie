@@ -161,8 +161,7 @@ Usage: #example
 * category = $SCT#110465008 "Clinical trial"
 * code = $SCT#702475000 "Referral to clinical trial"
 * subject = Reference(mii-exa-studie-patient)
-* supportingInfo[Studie] = Reference(mii-exa-studie-cohort)
-* supportingInfo[Proband] = Reference(mii-exa-studie-proband)  
+* supportingInfo[Studie] = Reference(mii-exa-studie-studie)
 
 // ---------------------------------------------------------
 // Reference Ressources:
