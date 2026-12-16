@@ -1,8 +1,4 @@
-# mii-exa-studie-practitioner-organization - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-studie-practitioner-organization**
+# mii-exa-studie-practitioner-organization - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example Organization: mii-exa-studie-practitioner-organization
 
@@ -12,9 +8,11 @@
 
 -------
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**name**: Example Organization for Practitioner
+Example Organization for Practitioner
+
+-------
 
 
 

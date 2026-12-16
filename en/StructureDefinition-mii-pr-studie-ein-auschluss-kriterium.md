@@ -1,26 +1,16 @@
-# MII PR Studie EinAuschlussKriterium - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Studie EinAuschlussKriterium**
+# MII PR Studie EinAuschlussKriterium - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Resource Profile: MII PR Studie EinAuschlussKriterium 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-ein-auschluss-kriterium | *Version*:2027.0.0-ballot |
-| Active as of 2026-01-09 | *Computable Name*:MII_PR_Studie_EinAuschlussKriterium |
-
- 
-This profile describes an inclusion and exclusion criterion within a study in the Medical Informatics Initiative. 
-
-## Inclusion and Exclusion Criterion (EvidenceVariable)
+### Inclusion and Exclusion Criterion (EvidenceVariable)
 
 -------
 
 **Description**
 
 This profile describes an inclusion and exclusion criterion within a study in the Medical Informatics Initiative.
+
+**Note on FHIR R6:** The profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as `Group` with `membership = definitional`, which then also takes over the combination logic. A Group can already be referenced via the extension [MII EX Studie Backport Recruitment Eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.md).
 
 -------
 
@@ -67,7 +57,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -93,7 +83,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-ein
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -137,7 +127,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-ein
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -240,7 +230,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-ein
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-ein-auschluss-kriterium",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_EinAuschlussKriterium",
   "title" : "MII PR Studie EinAuschlussKriterium",
   "_title" : {
@@ -269,7 +259,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-ein
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -334,7 +324,32 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-studie-ein
   "differential" : {
     "element" : [{
       "id" : "EvidenceVariable",
-      "path" : "EvidenceVariable"
+      "path" : "EvidenceVariable",
+      "comment" : "Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "This profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as Group with membership = definitional, which then also takes over the combination logic."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      }
     },
     {
       "id" : "EvidenceVariable.status",

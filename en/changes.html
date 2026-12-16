@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot</title>
+    <title>Changelog - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,13 +64,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"13"}
-    h3,h4,h5,h6{--heading-prefix:"13"}</style>
+    <style type="text/css">h2{--heading-prefix:"14"}
+    h3,h4,h5,h6{--heading-prefix:"14"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Medizinisches Forschungsvorhaben</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -237,6 +240,8 @@
       <li><a href="logical-models.html">Logical Models</a></li>
       <li><a href="value-sets.html">Value Sets</a></li>
       <li><a href="code-systems.html">Code Systems</a></li>
+      <!-- Module-specific (HDB-1122), not part of the TF-KDS standard structure -->
+      <li><a href="naming-systems.html">Naming Systems</a></li>
       <li><a href="examples.html">Examples</a></li>
     </ul>
   </li>
@@ -261,9 +266,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -276,6 +282,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -283,7 +290,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Changelog</b></li>
@@ -306,11 +313,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Medizinisches Forschungsvorhaben (v2027.0.0-ballot: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Medizinisches Forschungsvorhaben (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found <a href="translationinfo.html">here</a>.</p>
+
+
+</div>
 
 
 
@@ -324,13 +339,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#new-profiles-and-functionality-1" id="markdown-toc-new-profiles-and-functionality-1">New Profiles and Functionality</a></li>
-  <li><a href="#implementation-guide-improvements" id="markdown-toc-implementation-guide-improvements">Implementation Guide Improvements</a></li>
-  <li><a href="#example-data-extensions" id="markdown-toc-example-data-extensions">Example Data Extensions</a></li>
-  <li><a href="#validation-and-quality-improvements" id="markdown-toc-validation-and-quality-improvements">Validation and Quality Improvements</a></li>
-  <li><a href="#technical-improvements" id="markdown-toc-technical-improvements">Technical Improvements</a></li>
-  <li><a href="#conformance-and-standards" id="markdown-toc-conformance-and-standards">Conformance and Standards</a></li>
-  <li><a href="#translations" id="markdown-toc-translations">Translations</a></li>
+  <li><a href="#version-202700-as-of-16122026" id="markdown-toc-version-202700-as-of-16122026">Version 2027.0.0 (as of 16.12.2026)</a></li>
+  <li><a href="#changes-ballot-version-v202700-ballot-as-of-14092026" id="markdown-toc-changes-ballot-version-v202700-ballot-as-of-14092026">Changes Ballot version v2027.0.0-ballot (as of 14.09.2026)</a></li>
+  <li><a href="#changes-final-version-v202601-published-09012026" id="markdown-toc-changes-final-version-v202601-published-09012026">Changes final version v2026.0.1 (published 09.01.2026)</a></li>
 </ul>
 
 </div>
@@ -343,7 +354,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      German mirror: input/translations/de/pagecontent/changes.md — both files
      must say the same thing.
 
-     Maintenance rule: add a new `#### Version <x>` section on top for every
+     Maintenance rule: add a new `### Version <x>` section on top for every
      release, in BOTH languages, as part of the release pull request. Never edit
      a released section afterwards. -->
 
@@ -362,13 +373,58 @@ by category:</p>
   <li><strong>Removed</strong> — artifacts that were withdrawn.</li>
 </ul>
 
+<h3 id="version-202700-as-of-16122026">Version 2027.0.0 (as of 16.12.2026)</h3>
+
+<p>Resolution of the comments from the ballot of version v2027.0.0-ballot. No breaking changes were made: deprecated artifacts are retained, canonical URLs are unchanged.</p>
+
+<h4 id="added">Added</h4>
+
+<ul>
+  <li><strong>Extension MII EX Studie Backport Recruitment Eligibility</strong>: R5 backport of <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment.eligibility</code> (<code class="language-plaintext highlighter-rouge">Reference(Group | EvidenceVariable)</code>) referencing the inclusion and exclusion criteria. Must support in the profile MII PR Studie Studie.</li>
+  <li><strong>NamingSystems for study registries</strong>: NamingSystem resources for DRKS, UTN and EudraCT under the existing URLs, and a new page <a href="naming-systems.html">Naming Systems</a> listing all identifier systems used, including ClinicalTrials.gov and CTIS from HL7 Terminology.</li>
+  <li><strong>Guidance on study protocol and data collection time points</strong>: description of the modelling with PlanDefinition (study protocol) and CarePlan (subject plan) following the HL7 IG Clinical Study Schedule of Activities. Dedicated profiles are planned for a later version.</li>
+</ul>
+
+<h4 id="changed">Changed</h4>
+
+<ul>
+  <li><strong>MII PR Studie Studie</strong>:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">ResearchStudy.protocol</code> is must support.</li>
+      <li>The study lead is referenced via <code class="language-plaintext highlighter-rouge">ResearchStudy.principalInvestigator</code>, further involved persons via the AssociatedParty extension. The role in the study is given in <code class="language-plaintext highlighter-rouge">AssociatedParty.extension:role</code>.</li>
+      <li>Further titles including the acronym are represented uniformly via the label extension: public title <code class="language-plaintext highlighter-rouge">type = plain-language</code>, scientific title <code class="language-plaintext highlighter-rouge">type = scientific</code>, acronym <code class="language-plaintext highlighter-rouge">type = acronym</code>. Note on the expected split of <code class="language-plaintext highlighter-rouge">label</code> in FHIR R6.</li>
+      <li>The search parameter <code class="language-plaintext highlighter-rouge">akronym</code> searches the label extension with <code class="language-plaintext highlighter-rouge">type = acronym</code> and the deprecated acronym extension.</li>
+      <li>Comment on <code class="language-plaintext highlighter-rouge">ResearchStudy.enrollment</code>: criteria are to be given via the recruitment eligibility extension.</li>
+      <li>Mapping table corrected: it referred to non-existent extensions for the public and scientific title. The recruitment data now use their actual paths under <code class="language-plaintext highlighter-rouge">extension:Rekrutierung</code>.</li>
+      <li>Guidance table corrected: the row for the non-existent extension <code class="language-plaintext highlighter-rouge">Randomisierungsmethode</code> is removed; the randomization method is represented via <code class="language-plaintext highlighter-rouge">ResearchStudy.category</code>. <code class="language-plaintext highlighter-rouge">rekrutierungsstand-genauigkeit</code> is described as free text.</li>
+    </ul>
+  </li>
+  <li><strong>MII PR Studie Studieneinschluss Anfrage</strong>: Description clarified (HDB-1121). The profile describes the recommendation to include a patient in a clinical trial, for example after a molecular tumor board or in the genome sequencing model project, independent of consent and actual enrolment. The profile page explains the coding, the relation to the module Molecular Tumor Board and the mapping to the data set of the model project and to the DNPM data model. No change to the elements.</li>
+  <li><strong>Extension MII EX Studie Rekrutierung</strong>: <code class="language-plaintext highlighter-rouge">rekrutierungsziel</code> and <code class="language-plaintext highlighter-rouge">rekrutierungsstand</code> changed from <code class="language-plaintext highlighter-rouge">integer</code> to <code class="language-plaintext highlighter-rouge">unsignedInt</code>. The correspondence to R5 <code class="language-plaintext highlighter-rouge">ResearchStudy.recruitment</code> is documented.</li>
+  <li><strong>MII PR Studie Rolle beteiligte Person</strong> (formerly "MII PR Studie Beteiligte Person"): title and technical name adjusted, the canonical URL is unchanged. <code class="language-plaintext highlighter-rouge">PractitionerRole.code</code> describes the professional role within the organization and is no longer must support. Note on name and degree in the referenced Practitioner, complete mapping. Typo in the explanation of <code class="language-plaintext highlighter-rouge">PractitionerRole.telecom</code> corrected.</li>
+  <li><strong>MII PR Studie EinAuschlussKriterium</strong>: note on the expected modelling of inclusion and exclusion criteria as Group in FHIR R6.</li>
+  <li><strong>Logical model</strong>: short description and definition of <code class="language-plaintext highlighter-rouge">Zugehoerigkeit</code> clarified (organizational affiliation, represented in <code class="language-plaintext highlighter-rouge">Organization.name</code>). The section on Organization was removed from the Profiles page; a note is now on the <a href="logical-models.html">Logical Models</a> page. <code class="language-plaintext highlighter-rouge">Studiendesign.Rekrutierungsstand</code> is now a <code class="language-plaintext highlighter-rouge">BackboneElement</code> with the child elements <code class="language-plaintext highlighter-rouge">Anzahl</code> (<code class="language-plaintext highlighter-rouge">Count</code>), <code class="language-plaintext highlighter-rouge">Genauigkeit</code> and <code class="language-plaintext highlighter-rouge">Datum</code> (<code class="language-plaintext highlighter-rouge">0..1</code> each); it used to be a <code class="language-plaintext highlighter-rouge">Count</code> with child elements, which FHIR does not allow. The count now sits at <code class="language-plaintext highlighter-rouge">Studiendesign.Rekrutierungsstand.Anzahl</code>. Types and cardinalities of the recruitment block aligned with the extension MII EX Studie Rekrutierung: <code class="language-plaintext highlighter-rouge">Rekrutierungsziel</code> is <code class="language-plaintext highlighter-rouge">Count</code> instead of <code class="language-plaintext highlighter-rouge">Quantity</code>, <code class="language-plaintext highlighter-rouge">Rekrutierungsstand.Genauigkeit</code> is <code class="language-plaintext highlighter-rouge">string</code> instead of <code class="language-plaintext highlighter-rouge">code</code>, <code class="language-plaintext highlighter-rouge">Rekrutierungsstart</code>, <code class="language-plaintext highlighter-rouge">Rekrutierungsziel</code> and <code class="language-plaintext highlighter-rouge">Rekrutierungsstand</code> are <code class="language-plaintext highlighter-rouge">0..1</code> instead of <code class="language-plaintext highlighter-rouge">0..*</code>.</li>
+  <li><strong>ClinicalTrials.gov</strong>: the preferred identifier system is now <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov/nctid</code> from HL7 Terminology, previously <code class="language-plaintext highlighter-rouge">https://clinicaltrials.gov</code>.</li>
+  <li><strong>CapabilityStatement</strong>: <code class="language-plaintext highlighter-rouge">format</code> uses MIME types (<code class="language-plaintext highlighter-rouge">application/fhir+xml</code>, <code class="language-plaintext highlighter-rouge">application/fhir+json</code>).</li>
+  <li><strong>Examples</strong>: adapted to the changes above, including role codes from <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/research-study-party-role</code> and an NCIt code for the study category.</li>
+  <li><strong>Dependencies and terminology</strong>: Meta 2027.0.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.4.1. SNOMED CT is pinned to the German Edition 2026-11-15 in the expansion manifest (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>), previously International 2025-07-01.</li>
+</ul>
+
+<h4 id="deprecated">Deprecated</h4>
+
+<ul>
+  <li><strong>Extension MII EX Studie Eligibility</strong>: replaced by MII EX Studie Backport Recruitment Eligibility. Retained for compatibility, no longer must support.</li>
+  <li><strong>Extension MII EX Studie Akronym</strong>: replaced by the label extension with <code class="language-plaintext highlighter-rouge">type = acronym</code>. Retained for compatibility, no longer must support.</li>
+  <li><strong>CodeSystems and ValueSets Associated Party Role and Research Study Category</strong> (<code class="language-plaintext highlighter-rouge">http://example.org/…</code>): retired (<code class="language-plaintext highlighter-rouge">status = retired</code>). For roles, <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/research-study-party-role</code> applies; <code class="language-plaintext highlighter-rouge">ResearchStudy.category</code> is to be coded with standard terminologies.</li>
+</ul>
+
 <!-- Migrated 2026-08-31 from ImplementationGuide-2027.x.x-EN/MIIIGModulStudie/Release-Notes.page.md (verbatim transfer per
      migration-log/page-map.tsv;
      NOTE queue-②: newest entry is v2026.0.1 — no 2027 section exists yet in the source;
      owner-authored translation from the 2027-EN guide tree) -->
-<h4 id="changes-ballot-version-v202700-ballot-as-of-31082026">Changes Ballot version v2027.0.0-ballot (as of 31.08.2026)</h4>
+<h3 id="changes-ballot-version-v202700-ballot-as-of-14092026">Changes Ballot version v2027.0.0-ballot (as of 14.09.2026)</h3>
 
-<h5 id="new-profiles-and-functionality">New Profiles and Functionality</h5>
+<h4 id="new-profiles-and-functionality">New Profiles and Functionality</h4>
 
 <ul>
   <li>
@@ -384,7 +440,7 @@ by category:</p>
   </li>
 </ul>
 
-<h5 id="bug-fixes">Bug Fixes</h5>
+<h4 id="bug-fixes">Bug Fixes</h4>
 
 <ul>
   <li><strong>Extension context restricted</strong>: Context of the ResearchStudy extensions (study registry, eligibility, acronym, recruitment, funding, ethics approval, backport AssociatedParty/Label) explicitly restricted to ResearchStudy</li>
@@ -400,7 +456,7 @@ by category:</p>
   <li><strong>Broken link fixed</strong>: Reference to the IPS rules on must-support elements updated, warning icon added to the associated table</li>
 </ul>
 
-<h5 id="harmonization-and-technical-improvements">Harmonization and Technical Improvements</h5>
+<h4 id="harmonization-and-technical-improvements">Harmonization and Technical Improvements</h4>
 
 <ul>
   <li><strong>Aliases harmonized</strong>: Terminology aliases unified and standardized (including $SCT, $LNC, $UCUM), usage in examples and profiles adjusted accordingly</li>
@@ -414,9 +470,9 @@ by category:</p>
   <li><strong>Language setting added</strong>: Language tag "de-DE" added to sushi-config.yaml</li>
 </ul>
 
-<h4 id="changes-final-version-v202601-published-09012026">Changes final version v2026.0.1 (published 09.01.2026)</h4>
+<h3 id="changes-final-version-v202601-published-09012026">Changes final version v2026.0.1 (published 09.01.2026)</h3>
 
-<h3 id="new-profiles-and-functionality-1">New Profiles and Functionality</h3>
+<h4 id="new-profiles-and-functionality-1">New Profiles and Functionality</h4>
 
 <ul>
   <li><strong>ResearchSubject Profile</strong>: Adoption of the profile for capturing study participants (subjects) from the Person module
@@ -440,7 +496,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="implementation-guide-improvements">Implementation Guide Improvements</h3>
+<h4 id="implementation-guide-improvements">Implementation Guide Improvements</h4>
 
 <ul>
   <li><strong>Documentation updated</strong>:
@@ -455,7 +511,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="example-data-extensions">Example Data Extensions</h3>
+<h4 id="example-data-extensions">Example Data Extensions</h4>
 
 <ul>
   <li><strong>Test bundle and examples added</strong>:
@@ -472,7 +528,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="validation-and-quality-improvements">Validation and Quality Improvements</h3>
+<h4 id="validation-and-quality-improvements">Validation and Quality Improvements</h4>
 
 <ul>
   <li><strong>HDB issues resolved</strong>:
@@ -492,7 +548,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="technical-improvements">Technical Improvements</h3>
+<h4 id="technical-improvements">Technical Improvements</h4>
 
 <ul>
   <li><strong>Dependencies and Package Management</strong>:
@@ -505,7 +561,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="conformance-and-standards">Conformance and Standards</h3>
+<h4 id="conformance-and-standards">Conformance and Standards</h4>
 
 <ul>
   <li><strong>KDS Release Guideline 2025.0.0 Conformance</strong>:
@@ -517,7 +573,7 @@ by category:</p>
   </li>
 </ul>
 
-<h3 id="translations">Translations</h3>
+<h4 id="translations">Translations</h4>
 
 <ul>
   <li>Translations pull request merged</li>
@@ -538,9 +594,11 @@ by category:</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -548,8 +606,12 @@ by category:</p>
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Sep 14, 2026 17:03+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-16 14:41:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -559,9 +621,8 @@ by category:</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -572,10 +633,25 @@ by category:</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

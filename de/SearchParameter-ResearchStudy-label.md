@@ -1,18 +1,6 @@
-# ResearchStudy-label - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **ResearchStudy-label**
+# ResearchStudy-label - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: ResearchStudy-label 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-label | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-08-31 | *Maschinenlesbarer Name*:SP_MII_Studie_Label |
-
- 
-Suchparameter für ResearchStudy.extension:label 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ResearchStudy.extension:label
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ResearchStudy.extension:label
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-label",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_Label",
   "status" : "active",
   "experimental" : false,

@@ -7,7 +7,7 @@
       "name": "Creative Commons Attribution 4.0 International",
       "url": "http://spdx.org/licenses/CC-BY-4.0.html"
     },
-    "version": "2027.0.0-ballot",
+    "version": "2027.0.0",
     "contact": {
       "name": "NUM-DIZ",
       "url": "https://www.netzwerk-universitaetsmedizin.de"
@@ -742,7 +742,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "Suchparameter für ResearchStudy.extension:Akronym"
+            "description": "Suchparameter für das Akronym: ResearchStudy.extension:Label mit type \u003d acronym sowie die abgekündigte ResearchStudy.extension:Akronym"
           },
           {
             "name": "finanzierung",

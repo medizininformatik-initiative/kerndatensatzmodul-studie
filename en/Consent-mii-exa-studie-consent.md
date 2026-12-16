@@ -1,8 +1,4 @@
-# mii-exa-studie-consent - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-studie-consent**
+# mii-exa-studie-consent - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example Consent: mii-exa-studie-consent
 
@@ -12,12 +8,12 @@
 
 -------
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-## Participants
+### Participants
 
 * **Role**: Patient
-  * **Details**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer (use: official, ))](Patient-mii-exa-studie-patient.md)
+  * **Details**: [Jane Doe Female, DoB: 1980-11-12 ( Krankenversichertennummer: D92345678 (use: official))](Patient-mii-exa-studie-patient.md)
 
 This consent is made under the policy `urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791` .
 

@@ -1,10 +1,6 @@
-# mii-exa-studie-evidence-variable-age-restriction - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
+# mii-exa-studie-evidence-variable-age-restriction - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-studie-evidence-variable-age-restriction**
-
-## Beispiel EvidenceVariable: mii-exa-studie-evidence-variable-age-restriction
+## EvidenceVariable: mii-exa-studie-evidence-variable-age-restriction 
 
 -------
 
@@ -12,9 +8,19 @@
 
 -------
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
+
+**url**: [EvidenceVariable: extension = ,; url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction; version = 2027.0.0; status = active; date = 2026-12-16 14:41:36+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md)
+
+**version**: 2027.0.0
 
 **status**: Active
+
+**date**: 2026-12-16 14:41:36+0000
+
+**publisher**: NUM-DIZ
+
+**contact**: NUM-DIZ: [https://www.netzwerk-universitaetsmedizin.de](https://www.netzwerk-universitaetsmedizin.de)
 
 > **characteristic****description**: Höchstalter**definition**: kein Höchstalter**exclude**: false
 
@@ -35,7 +41,18 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "display" : "test health data"
     }]
   },
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction",
+  "version" : "2027.0.0",
   "status" : "active",
+  "date" : "2026-12-16T14:41:36+00:00",
+  "publisher" : "NUM-DIZ",
+  "contact" : [{
+    "name" : "NUM-DIZ",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.netzwerk-universitaetsmedizin.de"
+    }]
+  }],
   "characteristic" : [{
     "description" : "Höchstalter",
     "definitionCodeableConcept" : {

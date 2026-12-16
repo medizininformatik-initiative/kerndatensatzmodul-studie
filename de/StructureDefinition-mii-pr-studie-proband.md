@@ -1,20 +1,8 @@
-# MII PR Studie Proband - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Proband**
+# MII PR Studie Proband - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Ressourcenprofil: MII PR Studie Proband 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-proband | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Proband |
-
- 
-Dieses Profil beschreibt eine Proband*in in der Medizininformatik-Initiative. 
-
-## Proband:in (ResearchSubject)
+### Proband:in (ResearchSubject)
 
 -------
 
@@ -58,9 +46,9 @@ Siehe Beispiel (minimal):
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
-* Examples for this Profile: [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Refer to this Profil: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
+* Examples for this Profil: [ResearchSubject/mii-exa-studie-proband](ResearchSubject-mii-exa-studie-proband.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-proband.json)
 
@@ -86,17 +74,6 @@ Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/resea
 
 Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/researchsubject.html) 
 
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 15 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ResearchSubject.identifier
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -114,17 +91,6 @@ Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/resea
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ResearchSubject](http://hl7.org/fhir/R4/researchsubject.html) 
-
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 15 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ResearchSubject.identifier
 
  
 
@@ -150,7 +116,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -194,7 +160,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -297,7 +263,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-proband",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_Proband",
   "title" : "MII PR Studie Proband",
   "_title" : {
@@ -326,7 +292,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

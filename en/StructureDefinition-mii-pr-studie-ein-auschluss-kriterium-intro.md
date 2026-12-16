@@ -1,15 +1,18 @@
+### Inclusion and Exclusion Criterion (EvidenceVariable)
+
 <!-- Migrated 2026-08-31 from ImplementationGuide-2027.x.x-EN/MIIIGModulStudie/TechnischeImplementierung/FHIR-Profile/EvidenceVariable.page.md (verbatim transfer; Simplifier
      directives crosswalked: profile-metadata FQL + diff/snapshot trees removed —
      the artifact page renders them natively; Suchparameter section moved to
      search-parameters.md per migration-log/page-map.tsv;
      owner-authored translation from the 2027-EN guide tree -->
-## Inclusion and Exclusion Criterion (EvidenceVariable)
 
 ---
 
 **Description**
 
 This profile describes an inclusion and exclusion criterion within a study in the Medical Informatics Initiative.
+
+**Note on FHIR R6:** The profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as `Group` with `membership = definitional`, which then also takes over the combination logic. A Group can already be referenced via the extension [MII EX Studie Backport Recruitment Eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.html).
 
 
 

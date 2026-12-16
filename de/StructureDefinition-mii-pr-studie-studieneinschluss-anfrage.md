@@ -1,26 +1,46 @@
-# MII PR Studie Studieneinschluss Anfrage - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Studieneinschluss Anfrage**
+# MII PR Studie Studieneinschluss Anfrage - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Ressourcenprofil: MII PR Studie Studieneinschluss Anfrage 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Studieneinschluss_Anfrage |
-
- 
-Anfrage zum Studieneinschluss 
-
-## Studieneinschlussempfehlungen (StudyInclusion)
+### Studieneinschlussempfehlungen (StudyInclusion)
 
 -------
 
 **Beschreibung**
 
-Dieses Profil beschreibt die Studieneinschlussempfehlungen in der Medizininformatik-Initiative.
+Dieses Profil beschreibt die Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen. Eine solche Empfehlung entsteht zum Beispiel als Beschluss eines Molekularen Tumorboards oder nach einer Analyse im Modellvorhaben Genomsequenzierung (§ 64e SGB V).
+
+Die Empfehlung ist ein Vorschlag (`intent = proposal`) und kein Auftrag. Deshalb ist sie als ServiceRequest modelliert:
+
+* Sie sagt nicht aus, ob die Person informiert wurde, eingewilligt hat oder eingeschlossen wurde.
+* Die empfohlene Studie muss nicht am eigenen Standort durchgeführt werden.
+* Die empfohlene Studie wird über `supportingInfo:Studie` referenziert.
+* Die tatsächliche Studienteilnahme bildet das Profil [MII PR Studie Proband](StructureDefinition-mii-pr-studie-proband.md) ab. Sobald die Person eingeschlossen ist, kann es über `supportingInfo:Proband` mit der Empfehlung verknüpft werden.
+
+**Kodierung**
+
+`category` (SNOMED CT `110465008`, Clinical trial) und `code` (SNOMED CT `702475000`, Referral to clinical trial) sind fest vorgegeben. Das Profil ist auf Empfehlungen für klinische Studien ausgerichtet. SNOMED CT enthält kein eigenes Konzept für eine Empfehlung zum Studieneinschluss und keines für die Überweisung in andere Studientypen wie Register- oder Beobachtungsstudien.
+
+**Abgrenzung zum Modul Molekulares Tumorboard**
+
+Das Modul Molekulares Tumorboard enthält ein eigenes Profil für die Studieneinschlussempfehlung aus dem MTB-Beschluss. Es verfolgt zusätzlich den Umsetzungsstand der Empfehlung (Status, Grund einer Ablehnung, Priorität). Das Profil in diesem Modul beschreibt nur die Empfehlung selbst.
+
+**Mapping zum Modellvorhaben Genomsequenzierung**
+
+Der Datenkranz des Modellvorhabens (Schema der Klinischen Datenknoten, Version 1.7.1) führt die Studienempfehlung für Onkologie und Seltene Erkrankungen unter `recommendedStudies`, das DNPM-Datenmodell (V2.1) unter `carePlans.studyEnrollmentRecommendations`. Die Elemente lassen sich so auf dieses Profil abbilden:
+
+| | | |
+| :--- | :--- | :--- |
+| `studyRecommended` | Eintrag vorhanden | ServiceRequest vorhanden |
+| `recommendedStudies.register`,`recommendedStudies.id` | `studies.system`,`studies.id` | `ServiceRequest.supportingInfo:Studie`, in der referenzierten Studie`ResearchStudy.identifier` |
+| `recommendedStudies.name` | – | in der referenzierten Studie`ResearchStudy.title` |
+| `recommendedStudies.register = yesButStudyIsUnknown` | – | ServiceRequest ohne`supportingInfo:Studie` |
+| `recommendedStudies.variants` | `supportingVariants` | `ServiceRequest.supportingInfo` |
+| – | `patient` | `ServiceRequest.subject` |
+| – | `issuedOn` | `ServiceRequest.authoredOn` |
+| – | `indication` | `ServiceRequest.reasonReference` |
+
+Die nur für die Onkologie vorgesehenen Angaben `substances`, `evidenceLevel` und `priority` haben in diesem Profil kein eigenes Element.
 
 -------
 
@@ -32,8 +52,8 @@ Siehe Beispiel (minimal):
 
 **Usages:**
 
-* Examples for this Profile: [ServiceRequest/mii-exa-studie-studieneinschluss-anfrage](ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-studie-studieneinschluss-anfrage](ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.json)
 
@@ -59,24 +79,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
 
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 8 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Studie Studie (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie)](StructureDefinition-mii-pr-studie-studie.md)
-* [MII PR Studie Proband (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-proband)](StructureDefinition-mii-pr-studie-proband.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -94,24 +96,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 8 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Studie Studie (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie)](StructureDefinition-mii-pr-studie-studie.md)
-* [MII PR Studie Proband (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-proband)](StructureDefinition-mii-pr-studie-proband.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
 
  
 
@@ -137,7 +121,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -181,7 +165,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -284,12 +268,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_Studieneinschluss_Anfrage",
   "title" : "MII PR Studie Studieneinschluss Anfrage",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -298,7 +282,31 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Anfrage zum Studieneinschluss",
+  "description" : "Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus, ob die Person eingewilligt hat oder eingeschlossen wurde, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus, ob die Person eingewilligt hat oder eingeschlossen wurde, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    },
+    {
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "en"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Recommendation to include a patient in a specific clinical trial, for example as the result of a molecular tumor board or of an analysis in the genome sequencing model project (Modellvorhaben Genomsequenzierung). The recommendation is a proposal and not an order: it does not state whether the person has consented or has been enrolled, and the trial does not have to be conducted at the recommending site. Actual study participation is represented by the profile MII PR Studie Proband."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

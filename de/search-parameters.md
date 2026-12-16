@@ -1,7 +1,4 @@
-# Suchparameter - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Suchparameter**
+# Suchparameter - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Suchparameter
 
@@ -9,7 +6,7 @@ Diese Seite listet die modul-spezifischen FHIR-Suchparameter des Moduls **Medizi
 
 > **Written during migration - review before release.** Die folgenden Abschnitte sind die **Suchparameter**-Abschnitte der acht Profilseiten des Simplifier-Leitfadens, je Ressourcentyp zusammengeführt; die Profil-Prosa steht jetzt auf den Artefakt-Seiten (intro-notes).
 
-#### DocumentReference
+### DocumentReference
 
 Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 
@@ -24,7 +21,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 1. Der Suchparameter "size" MUSS unterstützt werden:Beispiele:`GET [base]/DocumentReference?size=1000`Anwendungshinweise: Weitere Informationen zur Suche nach "DocumentReference.content.attachment.size" finden sich in der [FHIR-Basisspezifikation - Abschnitt "Number Search"](http://hl7.org/fhir/R4/search.html#number).
 1. Der Suchparameter "related" MUSS unterstützt werden:Beispiele:`GET [base]/DocumentReference?related=ResearchStudy/example`Anwendungshinweise: Weitere Informationen zur Suche nach "DocumentReference.context.related" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference).
 
-#### EvidenceVariable
+### EvidenceVariable
 
 Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 
@@ -33,7 +30,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 1. Der Suchparameter "status" MUSS unterstützt werden:Beispiele`GET [base]/EvidenceVariable?status=active`Anwendungshinweise: Weitere Informationen zur Suche nach "EvidenceVariable.status" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
 1. Der Suchparameter "characteristicDescription" MUSS unterstützt werden:Beispiele`GET [base]/EvidenceVariable?characteristicDescription=Höchstalter`Anwendungshinweise: Weitere Informationen zur Suche nach "EvidenceVariable.characteristic.description" finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
 
-#### Library
+### Library
 
 Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 
@@ -45,7 +42,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 1. Der Suchparameter "type" MUSS unterstützt werden:Beispiele`GET [base]/Library?type=http://terminology.hl7.org/CodeSystem/library-type|asset-collection`Anwendungshinweise: Weitere Informationen zur Suche nach "Library.type" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
 1. Der Suchparameter "relatedArtifactUrl" MUSS unterstützt werden:Beispiele`GET [base]/Library?relatedArtifactUrl=https://drks.de/`Anwendungshinweise: Weitere Informationen zur Suche nach "Library.relatedArtifact.document.url" finden sich in der [FHIR-Basisspezifikation - Abschnitt "uri"](http://hl7.org/fhir/R4/search.html#uri).
 
-#### PractitionerRole
+### PractitionerRole
 
 Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 
@@ -56,7 +53,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 1. Der Suchparameter "role" MUSS unterstützt werden:Beispiele`GET [base]/PractitionerRole?role=http://example.org/fhir/CodeSystem/RolleBeteiligtePerson|studienleiter`Anwendungshinweise: Weitere Informationen zur Suche nach "PractitionerRole.code" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
 1. Der Suchparameter "telecom" MUSS unterstützt werden:Beispiele`GET [base]/PractitionerRole?telecom=phone|+4915232584956`Anwendungshinweise: Weitere Informationen zur Suche nach "PractitionerRole.telecom" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#token).
 
-#### ResearchStudy
+### ResearchStudy
 
 Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 
@@ -69,7 +66,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 1. Der Suchparameter "category" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?category=interventional`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.category" finden sich in der [FHIR-Basisspezifikation - Abschnitt "token"](http://hl7.org/fhir/R4/search.html#token).
 1. Der Suchparameter "armName" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?armName=frontale anodale tDCS (verum condition)`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.arm.name" finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
 1. Der Suchparameter "label" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?label=Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Label" finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
-1. Der Suchparameter "akronym" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?akronym=LIFE ADULT`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Akronym" finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
+1. Der Suchparameter "akronym" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?akronym=LIFE ADULT`Anwendungshinweise: Der Suchparameter durchsucht das Akronym in "ResearchStudy.extension:Label" mit `type = acronym` sowie in der abgekündigten "ResearchStudy.extension:Akronym". Weitere Informationen zur Suche nach Zeichenketten finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
 1. Der Suchparameter "finanzierung" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?finanzierung=Deutsches Bundesministerium für Bildung und Forschung (BMBF)`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Finanzierung" finden sich in der [FHIR-Basisspezifikation - Abschnitt "string"](http://hl7.org/fhir/R4/search.html#string).
 1. Der Suchparameter "studienregister" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?studienregister=Library/example`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Studienregister" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference).
 1. Der Suchparameter "rekrutierungsstand-datum" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsstand-datum=2023-02-17`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum" finden sich in der [FHIR-Basisspezifikation - Abschnitt "date"](http://hl7.org/fhir/R4/search.html#date).
@@ -78,7 +75,7 @@ Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 1. Der Suchparameter "rekrutierungsstand-rekrutierungsziel" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsziel=40`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel" finden sich in der [FHIR-Basisspezifikation - Abschnitt "number"](http://hl7.org/fhir/R4/search.html#number).
 1. Der Suchparameter "rekrutierungsstand-rekrutierungsstart" MUSS unterstützt werden:Beispiele`GET [base]/ResearchStudy?rekrutierungsstart=2023-01-12`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart" finden sich in der [FHIR-Basisspezifikation - Abschnitt "date"](http://hl7.org/fhir/R4/search.html#date).
 
-#### ResearchSubject
+### ResearchSubject
 
 Folgende Suchparameter sind für das Modul Medizinisches Forschungsvorhaben relevant, auch in Kombination:
 
@@ -91,7 +88,7 @@ Folgende Suchparameter sind für das Modul Medizinisches Forschungsvorhaben rele
 1. Der Suchparameter "individual" MUSS unterstützt werden:Beispiele:`GET [base]/ResearchSubject?individual=Patient/test`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.individual" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference).
 1. Der Suchparameter "consent" MUSS unterstützt werden:Beispiele:`GET [base]/ResearchSubject?consent=Consent/test`Anwendungshinweise: Weitere Informationen zur Suche nach "ResearchStudy.consent" finden sich in der [FHIR-Basisspezifikation - Abschnitt "reference"](http://hl7.org/fhir/R4/search.html#reference).
 
-#### ServiceRequest
+### ServiceRequest
 
 Folgende Suchparameter sind für das Modul Studie relevant, auch in Kombination:
 

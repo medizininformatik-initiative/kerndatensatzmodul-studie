@@ -1,8 +1,4 @@
-# Anleitung für Implementierende - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
+# Anleitung für Implementierende - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Anleitung für Implementierende
 
@@ -25,6 +21,16 @@ Das in Erarbeitung befindliche Modul STRUKTURDATEN beschreibt Organisationsstruk
 #### Relation zu anderen Modulen
 
 In der Modulbeschreibung zur Charakterisierung des Moduls medizinisches Forschungsvorhaben (siehe Beschluss der AG Interoperabilität vom 17.03.2021) werden Abhängigkeiten von/zu weiteren Modulen erwähnt. Diese beziehen sich auf mögliche Abhängigkeiten in zukünftigen, inhaltlich erweiterten Versionen dieses Moduls und werden gegenwärtig nicht adressiert: **1.** Das hier vorliegende Informationsmodell beschäftigt sich aktuell nicht mit der Abbildung einzelner klinischer Parameter, wie sie bspw. In CRF-Bögen erhoben werden. **2.** Das hier vorliegende Informationsmodell benutzt aktuell keine erweiterten Metadaten zu Provenance oder Qualität. Weitere Abhängigkeiten zu anderen Modulen sind dem Team nicht bekannt.
+
+### Studienprotokoll und Erhebungszeitpunkte
+
+Das Modul beschreibt die Studie, die Proband:innen und die Ein- und Ausschlusskriterien. Für die Zuordnung erhobener Daten (z. B. QuestionnaireResponse, Observation, Probe) zu einer Position im Studienablauf wird zusätzlich der zeitliche Erhebungsplan benötigt. Dafür ist folgendes Modell vorgesehen, das dem HL7-IG [Clinical Study Schedule of Activities](https://hl7.org/fhir/uv/vulcan-schedule/) folgt:
+
+* **Studienprotokoll:** `ResearchStudy.protocol` (must-support) verweist auf eine `PlanDefinition` mit `type = clinical-protocol`. Jeder protokollierte Zeitpunkt ist eine `action` mit einer innerhalb der PlanDefinition eindeutigen `action.id` als Visitencode. Der Zeitbezug zu einem Referenzereignis (z. B. Einschluss, Entlassung, OP) wird über `action.relatedAction` mit `offsetDuration` angegeben, Wiederholungen über `action.timing[x]`. Das einzusetzende Instrument oder die Aktivität steht in `action.definition[x]` (Questionnaire bzw. ActivityDefinition).
+* **Probandenplan:** Ein `CarePlan` instanziiert das Protokoll je Proband:in (`instantiatesCanonical` auf die PlanDefinition, `subject` = Patient). Je Zeitpunkt gibt es eine `activity` mit dem Visitencode in `detail.code`, dem Soll-Fenster in `detail.scheduled[x]` und dem Ergebnis in `outcomeReference`.
+* **Erhobene Daten** verweisen über `basedOn` auf den Probandenplan.
+
+Eigene MII-Profile für Studienprotokoll (PlanDefinition) und Probandenplan (CarePlan) sind für eine spätere Version des Moduls vorgesehen und werden mit dem Modul PRO (Erhebungskontext) abgestimmt. Bis dahin werden die FHIR-Basisressourcen gemäß dem obigen Modell verwendet.
 
 ### Referenzen
 

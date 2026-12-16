@@ -1,20 +1,8 @@
-# MII PR Studie Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Studie**
+# MII PR Studie Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Ressourcenprofil: MII PR Studie Studie 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Studie |
-
- 
-Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative. 
-
-## Studie (ResearchStudy)
+### Studie (ResearchStudy)
 
 -------
 
@@ -32,23 +20,15 @@ Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative.
 | ResearchStudy.meta | Must-support, jedoch optional |
 | ResearchStudy.meta.profile | Verpflichtend für die Abfrage im DIZ-Repository inkl. Versionsnummer des Profils. Siehe[CapabilityStatement](capability-statements.md). In allen anderen Fällen optional. |
 | ResearchStudy.identifier | In den meisten Fällen wird kein NamingSystem für die Vergabe der BusinessIDs geben. Ein eigenes lokales NamingSystem sollte daher verwendet werden. |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
-| ResearchStudy.extension:Randomisierungsmethode | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
-| ResearchStudy.extension:associatedParty | Diese Extension kann verwendet werden, falls mehr Kontaktpersonen zu der Studie angegeben werden sollen, als die Kardinalität von ResearchStudy.principalInvestigator oder ResearchStudy.sponsor dies erlaubt. |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit | Freitext. Eine Standardisierung über ein ValueSet ist für eine spätere Version vorgesehen. |
+| ResearchStudy.extension:AssociatedParty | Diese Extension kann verwendet werden, falls mehr Kontaktpersonen zu der Studie angegeben werden sollen, als die Kardinalität von ResearchStudy.principalInvestigator oder ResearchStudy.sponsor dies erlaubt. |
 | ResearchStudy.category | Hausinterne Kodierung kann hier verwendet werden. Die nächste Version des vorliegenden Moduls wird hier voraussichtlich weitere Vorgaben zur Standardisierung eines ValueSets fordern. |
 
 -------
 
 **NamingSystems**
 
-Für folgende Studienregister werden bereits Preferred URLs für die dazugehörigen NamingSystems definiert:
-
-| | |
-| :--- | :--- |
-| clinicaltrials.gov | https://clinicaltrials.gov |
-| Deutsches Register Klinischer Studien (DRKS) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/drks |
-| Universal Trial Number (UTN) | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/utn |
-| EudraCT | https://www.medizininformatik-initiative.de/fhir/modul-studie/sid/eudract |
+Die für `ResearchStudy.identifier` zu verwendenden Identifier-Systeme der Studienregister (ClinicalTrials.gov, DRKS, UTN, EudraCT, CTIS) sind zentral auf der Seite [NamingSystems](naming-systems.md) zusammengestellt.
 
 -------
 
@@ -59,21 +39,21 @@ Für folgende Studienregister werden bereits Preferred URLs für die dazugehöri
 | ResearchStudy.title | Forschungsvorhaben.Titel |
 | ResearchStudy.focus | Forschungsvorhaben.Studienfokus |
 | ResearchStudy.keyword | Forschungsvorhaben.Schlagwort |
-| ResearchStudy.extension:OeffentlicherTitel | Forschungsvorhaben.Titel.OeffentlicherTitel |
-| ResearchStudy.extension:WissenschaftlicherTitel | Forschungsvorhaben.Titel.WissenschaftlicherTitel |
-| ResearchStudy.extension:Akronym | Forschungsvorhaben.Titel.Akronym |
-| ResearchStudy.extension:Rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
+| ResearchStudy.extension:Label (type = plain-language) | Forschungsvorhaben.Titel.OeffentlicherTitel |
+| ResearchStudy.extension:Label (type = scientific) | Forschungsvorhaben.Titel.WissenschaftlicherTitel |
+| ResearchStudy.extension:Label (type = acronym) | Forschungsvorhaben.Titel.Akronym |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart | Forschungsvorhaben.Studiendesign.Rekrutierungsstart |
 | ResearchStudy.arm.name | Forschungsvorhaben.Studiendesign.Studienarm.Name |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Studientyp |
-| ResearchStudy.extension:Rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
-| ResearchStudy.extension:Rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand |
-| ResearchStudy.extension:RekrutierungsstandGenauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit |
-| ResearchStudy.extension:RekrutierungsstandDatum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel | Forschungsvorhaben.Studiendesign.Rekrutierungsziel |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Anzahl |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Genauigkeit |
+| ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum | Forschungsvorhaben.Studiendesign.Rekrutierungsstand.Datum |
 | ResearchStudy.category | Forschungsvorhaben.Studiendesign.Randomisierungsmethode |
 
 | | |
 | :--- | :--- |
-| ResearchStudy.extension:finanzierung | Forschungsvorhaben.Finanzierung |
+| ResearchStudy.extension:Finanzierung | Forschungsvorhaben.Finanzierung |
 
 | | |
 | :--- | :--- |
@@ -90,9 +70,9 @@ Siehe Beispiel (minimal):
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
-* Examples for this Profile: [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md) and [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Refer to this Profil: [MII PR Studie Studieneinschluss Anfrage](StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.md)
+* Examples for this Profil: [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md) and [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-studie.json)
 
@@ -118,23 +98,6 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 
 Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researchstudy.html) 
 
-** Summary **
-
-Must-Support: 22 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label](StructureDefinition-mii-ex-studie-backport-label.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty](StructureDefinition-mii-ex-studie-backport-associatedParty.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-ethikvotum](StructureDefinition-mii-ex-studie-ethikvotum.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-studienregister](StructureDefinition-mii-ex-studie-studienregister.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility](StructureDefinition-mii-ex-studie-eligibility.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym](StructureDefinition-mii-ex-studie-akronym.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung](StructureDefinition-mii-ex-studie-rekrutierung.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-finanzierung](StructureDefinition-mii-ex-studie-finanzierung.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -152,23 +115,6 @@ Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researc
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ResearchStudy](http://hl7.org/fhir/R4/researchstudy.html) 
-
-** Summary **
-
-Must-Support: 22 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.label](StructureDefinition-mii-ex-studie-backport-label.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.associatedParty](StructureDefinition-mii-ex-studie-backport-associatedParty.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-ethikvotum](StructureDefinition-mii-ex-studie-ethikvotum.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-studienregister](StructureDefinition-mii-ex-studie-studienregister.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility](StructureDefinition-mii-ex-studie-eligibility.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym](StructureDefinition-mii-ex-studie-akronym.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung](StructureDefinition-mii-ex-studie-rekrutierung.md)
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-finanzierung](StructureDefinition-mii-ex-studie-finanzierung.md)
 
  
 
@@ -194,7 +140,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -238,7 +184,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -341,7 +287,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_Studie",
   "title" : "MII PR Studie Studie",
   "_title" : {
@@ -370,7 +316,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -505,6 +451,31 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           {
             "url" : "content",
             "valueString" : "Optional Extension Element - found in all resources."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens, z. B. den öffentlichen Titel mit type = plain-language, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt, u. a. acronym, layTitle, officialTitle und shortTitle.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Für alle weiteren Titel und Bezeichnungen des Forschungsvorhabens, z. B. den öffentlichen Titel mit type = plain-language, den wissenschaftlichen Titel mit type = scientific und das Akronym mit type = acronym. Hinweis: In FHIR R6 wird ResearchStudy.label voraussichtlich in eigene Elemente aufgeteilt, u. a. acronym, layTitle, officialTitle und shortTitle."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "For all further titles and designations of the research study, e.g. the public title with type = plain-language, the scientific title with type = scientific and the acronym with type = acronym. Note: in FHIR R6, ResearchStudy.label is expected to be split into separate elements, including acronym, layTitle, officialTitle and shortTitle."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -704,10 +675,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       "mustSupport" : true
     },
     {
-      "id" : "ResearchStudy.extension:Eligibility",
+      "id" : "ResearchStudy.extension:RecruitmentEligibility",
       "path" : "ResearchStudy.extension",
-      "sliceName" : "Eligibility",
-      "short" : "Eligibility",
+      "sliceName" : "RecruitmentEligibility",
+      "short" : "RecruitmentEligibility",
       "_short" : {
         "extension" : [{
           "extension" : [{
@@ -716,7 +687,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "MII EX Studie Eligibility"
+            "valueString" : "MII EX Studie Backport Recruitment Eligibility"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -727,12 +698,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "MII EX Studie Eligibility"
+            "valueString" : "MII EX Studie Backport Recruitment Eligibility"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Optionales Erweiterungselement – in allen Ressourcen vorhanden.",
+      "definition" : "Ein- und Ausschlusskriterien des Forschungsvorhabens als R5-Backport von ResearchStudy.recruitment.eligibility. Ersetzt die abgekündigte Extension MII EX Studie Eligibility.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -741,7 +712,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "Optionales Erweiterungselement – in allen Ressourcen vorhanden."
+            "valueString" : "Ein- und Ausschlusskriterien des Forschungsvorhabens als R5-Backport von ResearchStudy.recruitment.eligibility. Ersetzt die abgekündigte Extension MII EX Studie Eligibility."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -752,7 +723,73 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "Optional Extension Element - found in all resources."
+            "valueString" : "Inclusion and exclusion criteria of the research study as R5 backport of ResearchStudy.recruitment.eligibility. Replaces the deprecated extension MII EX Studie Eligibility."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility"]
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "ResearchStudy.extension:Eligibility",
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+        "valueCode" : "deprecated"
+      }],
+      "path" : "ResearchStudy.extension",
+      "sliceName" : "Eligibility",
+      "short" : "Eligibility (abgekündigt)",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII EX Studie Eligibility - abgekündigt"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII EX Studie Eligibility - deprecated"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist stattdessen extension:RecruitmentEligibility zu verwenden.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist stattdessen extension:RecruitmentEligibility zu verwenden."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Deprecated: retained for compatibility only. New data should use extension:RecruitmentEligibility instead."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -762,14 +799,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       "type" : [{
         "code" : "Extension",
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-eligibility"]
-      }],
-      "mustSupport" : true
+      }]
     },
     {
       "id" : "ResearchStudy.extension:Akronym",
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+        "valueCode" : "deprecated"
+      }],
       "path" : "ResearchStudy.extension",
       "sliceName" : "Akronym",
-      "short" : "Akronym",
+      "short" : "Akronym (abgekündigt)",
       "_short" : {
         "extension" : [{
           "extension" : [{
@@ -778,7 +818,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "MII EX Studie Akronym"
+            "valueString" : "MII EX Studie Akronym - abgekündigt"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -789,12 +829,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "MII EX Studie Akronym"
+            "valueString" : "MII EX Studie Akronym - deprecated"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Optionales Erweiterungselement – in allen Ressourcen vorhanden.",
+      "definition" : "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -803,7 +843,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "Optionales Erweiterungselement – in allen Ressourcen vorhanden."
+            "valueString" : "Abgekündigt: Bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym in extension:Label mit type = acronym anzugeben."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -814,7 +854,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           },
           {
             "url" : "content",
-            "valueString" : "Optional Extension Element - found in all resources."
+            "valueString" : "Deprecated: retained for compatibility only. New data should give the acronym in extension:Label with type = acronym."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -824,8 +864,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       "type" : [{
         "code" : "Extension",
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym"]
-      }],
-      "mustSupport" : true
+      }]
     },
     {
       "id" : "ResearchStudy.extension:Rekrutierung",
@@ -1065,6 +1104,86 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
           {
             "url" : "content",
             "valueString" : "A short, descriptive user-friendly label for the study."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "ResearchStudy.protocol",
+      "path" : "ResearchStudy.protocol",
+      "short" : "Studienprotokoll mit dem Erhebungsplan der Studie.",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Studienprotokoll mit dem Erhebungsplan der Studie."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Study protocol containing the data collection schedule of the study."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Verweis auf das Studienprotokoll als PlanDefinition, das die protokollierten Zeitpunkte der Datenerhebung beschreibt, z. B. Befragungen, Untersuchungen und Follow-ups relativ zu einem Referenzereignis.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Verweis auf das Studienprotokoll als PlanDefinition, das die protokollierten Zeitpunkte der Datenerhebung beschreibt, z. B. Befragungen, Untersuchungen und Follow-ups relativ zu einem Referenzereignis."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reference to the study protocol as PlanDefinition describing the scheduled data collection time points, e.g. questionnaires, examinations and follow-ups relative to a reference event."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Die Modellierung folgt dem HL7-IG Clinical Study Schedule of Activities: PlanDefinition mit type = clinical-protocol, je Zeitpunkt eine action mit eindeutiger action.id als Visitencode, Zeitbezug über action.relatedAction. Siehe Anleitung für Implementierende. Ein eigenes MII-Profil für das Studienprotokoll ist für eine spätere Version vorgesehen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "The modelling follows the HL7 IG Clinical Study Schedule of Activities: PlanDefinition with type = clinical-protocol, one action per time point with a unique action.id as visit code, time relation via action.relatedAction. See Guidance for Implementers. A dedicated MII profile for the study protocol is planned for a later version."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -1355,6 +1474,35 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       "id" : "ResearchStudy.keyword.text",
       "path" : "ResearchStudy.keyword.text",
       "mustSupport" : true
+    },
+    {
+      "id" : "ResearchStudy.enrollment",
+      "path" : "ResearchStudy.enrollment",
+      "comment" : "Soll nicht verwendet werden. Ein- und Ausschlusskriterien sind über extension:RecruitmentEligibility anzugeben, die neben Group auch EvidenceVariable erlaubt.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Soll nicht verwendet werden. Ein- und Ausschlusskriterien sind über extension:RecruitmentEligibility anzugeben, die neben Group auch EvidenceVariable erlaubt."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Should not be used. Inclusion and exclusion criteria are to be provided via extension:RecruitmentEligibility, which allows EvidenceVariable in addition to Group."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      }
     },
     {
       "id" : "ResearchStudy.arm",

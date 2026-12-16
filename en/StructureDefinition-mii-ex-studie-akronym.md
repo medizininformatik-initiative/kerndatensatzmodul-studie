@@ -1,17 +1,6 @@
-# MII EX Studie Akronym - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Studie Akronym**
+# MII EX Studie Akronym - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Extension: MII EX Studie Akronym 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym | *Version*:2027.0.0-ballot |
-| Active as of 2026-01-09 | *Computable Name*:MII_EX_Studie_Akronym |
-
-Extension for the acronym of a research study.
 
 **Context of Use**
 
@@ -20,13 +9,12 @@ Extension for the acronym of a research study.
 **Usages:**
 
 * Use this Extension: [MII PR Studie Studie](StructureDefinition-mii-pr-studie-studie.md)
-* Examples for this Extension: [Bundle/mii-studie-test-data-bundle-studie](Bundle-mii-studie-test-data-bundle-studie.md), [ResearchStudy/mii-exa-studie-cohort](ResearchStudy-mii-exa-studie-cohort.md) and [ResearchStudy/mii-exa-studie-studie](ResearchStudy-mii-exa-studie-studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-ex-studie-akronym.json)
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -52,7 +40,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-akr
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -96,7 +84,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-akr
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -197,14 +185,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-akr
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+    "valueCode" : "deprecated"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Studie_Akronym",
   "title" : "MII EX Studie Akronym",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -258,7 +250,32 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-akr
   "differential" : {
     "element" : [{
       "id" : "Extension",
-      "path" : "Extension"
+      "path" : "Extension",
+      "comment" : "Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Abgekündigt: Diese Extension bleibt nur aus Kompatibilitätsgründen erhalten. Für neue Daten ist das Akronym über MII EX Studie Backport Label mit type = acronym anzugeben, den R5-Backport von ResearchStudy.label."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Deprecated: this extension is retained for compatibility only. New data should give the acronym via MII EX Studie Backport Label with type = acronym, the R5 backport of ResearchStudy.label."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      }
     },
     {
       "id" : "Extension.extension",

@@ -1,8 +1,4 @@
-# mii-exa-studie-beteiligte-person - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-studie-beteiligte-person**
+# mii-exa-studie-beteiligte-person - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Example PractitionerRole: mii-exa-studie-beteiligte-person
 
@@ -12,17 +8,20 @@
 
 -------
 
-Profile: [MII PR Studie Beteiligte Person](StructureDefinition-mii-pr-studie-beteiligte-person.md)
+Profile: [MII PR Studie Rolle beteiligte Person](StructureDefinition-mii-pr-studie-beteiligte-person.md)
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**practitioner**: [Practitioner Max Mustermann ](Practitioner-mii-exa-studie-practitioner.md)
+Max Mustermann: Doctor at Example Organization for Practitioner
 
-**organization**: [Organization Example Organization for Practitioner](Organization-mii-exa-studie-practitioner-organization.md)
+-------
 
-**code**: Doctor
-
-**telecom**: ph: 0123456789
+| | |
+| :--- | :--- |
+| Practitioner: | [Max Mustermann](Practitioner-mii-exa-studie-practitioner.md) |
+| Organization: | [Example Organization for Practitioner](Organization-mii-exa-studie-practitioner-organization.md) |
+| Role: | Doctor |
+| Contact Detail | ph: 0123456789 |
 
 
 

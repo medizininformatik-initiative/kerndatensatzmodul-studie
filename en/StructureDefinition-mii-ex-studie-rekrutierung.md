@@ -1,17 +1,6 @@
-# MII EX Studie Rekrutierung - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Studie Rekrutierung**
+# MII EX Studie Rekrutierung - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Extension: MII EX Studie Rekrutierung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung | *Version*:2027.0.0-ballot |
-| Active as of 2026-01-09 | *Computable Name*:MII_EX_Studie_Rekrutierung |
-
-Extension describing the recruitment status of a research study including current count, target, start date and precision of the data.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -52,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -96,7 +85,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -199,12 +188,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-rekrutierung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Studie_Rekrutierung",
   "title" : "MII EX Studie Rekrutierung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -258,7 +247,32 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
   "differential" : {
     "element" : [{
       "id" : "Extension",
-      "path" : "Extension"
+      "path" : "Extension",
+      "comment" : "Fachlich entspricht diese Extension dem FHIR-R5-Element ResearchStudy.recruitment: rekrutierungsziel entspricht recruitment.targetNumber, rekrutierungsstand entspricht recruitment.actualNumber. Für rekrutierungsstart, rekrutierungsstand-datum und rekrutierungsstand-genauigkeit gibt es in R5 keine Entsprechung. Die Extension researchStudy-siteRecruitment aus dem FHIR Extensions Pack ist kein Äquivalent, da sie die Anzahl der Studienzentren und nicht die der Teilnehmenden beschreibt.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Fachlich entspricht diese Extension dem FHIR-R5-Element ResearchStudy.recruitment: rekrutierungsziel entspricht recruitment.targetNumber, rekrutierungsstand entspricht recruitment.actualNumber. Für rekrutierungsstart, rekrutierungsstand-datum und rekrutierungsstand-genauigkeit gibt es in R5 keine Entsprechung. Die Extension researchStudy-siteRecruitment aus dem FHIR Extensions Pack ist kein Äquivalent, da sie die Anzahl der Studienzentren und nicht die der Teilnehmenden beschreibt."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "This extension corresponds to the FHIR R5 element ResearchStudy.recruitment: rekrutierungsziel maps to recruitment.targetNumber, rekrutierungsstand maps to recruitment.actualNumber. rekrutierungsstart, rekrutierungsstand-datum and rekrutierungsstand-genauigkeit have no R5 equivalent. The extension researchStudy-siteRecruitment from the FHIR Extensions Pack is not an equivalent, as it describes the number of study sites rather than the number of participants."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      }
     },
     {
       "id" : "Extension.extension:rekrutierungsstand-datum",
@@ -314,6 +328,56 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
       "id" : "Extension.extension:rekrutierungsstand",
       "path" : "Extension.extension",
       "sliceName" : "rekrutierungsstand",
+      "short" : "Bisher rekrutierte Anzahl Teilnehmender",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bisher rekrutierte Anzahl Teilnehmender"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Number of participants recruited so far"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Entspricht ResearchStudy.recruitment.actualNumber in FHIR R5. Der Stichtag wird in rekrutierungsstand-datum angegeben.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Entspricht ResearchStudy.recruitment.actualNumber in FHIR R5. Der Stichtag wird in rekrutierungsstand-datum angegeben."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Corresponds to ResearchStudy.recruitment.actualNumber in FHIR R5. The reference date is given in rekrutierungsstand-datum."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
@@ -332,13 +396,63 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
       "id" : "Extension.extension:rekrutierungsstand.value[x]",
       "path" : "Extension.extension.value[x]",
       "type" : [{
-        "code" : "integer"
+        "code" : "unsignedInt"
       }]
     },
     {
       "id" : "Extension.extension:rekrutierungsziel",
       "path" : "Extension.extension",
       "sliceName" : "rekrutierungsziel",
+      "short" : "Angestrebte Anzahl Teilnehmender",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Angestrebte Anzahl Teilnehmender"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Target number of participants"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Entspricht ResearchStudy.recruitment.targetNumber in FHIR R5.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Entspricht ResearchStudy.recruitment.targetNumber in FHIR R5."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Corresponds to ResearchStudy.recruitment.targetNumber in FHIR R5."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
@@ -357,7 +471,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-studie-rek
       "id" : "Extension.extension:rekrutierungsziel.value[x]",
       "path" : "Extension.extension.value[x]",
       "type" : [{
-        "code" : "integer"
+        "code" : "unsignedInt"
       }]
     },
     {

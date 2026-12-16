@@ -1,14 +1,6 @@
-# Startseite - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Startseite**
+# Startseite - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Startseite
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_IG_Medizinisches_Forschungsvorhaben |
 
 ### Einleitung
 
@@ -16,8 +8,8 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 2026-14-09 |
-| Version | 2027.0.0-ballot (CalVer`JJJJ.n.n`, Ballot-RC) |
+| Datum | 2026-12-16 |
+| Version | 2027.0.0 (CalVer`JJJJ.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -43,12 +35,12 @@ Medizinisches Forschungsvorhaben im Rahmen der Medizininformatik sind geplante e
 
 Dieser Implementierungsleitfaden richtet sich an:
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Anleitung für Forschende](guidance.md).

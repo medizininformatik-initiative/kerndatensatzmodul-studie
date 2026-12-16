@@ -1,18 +1,6 @@
-# ServiceRequest-supporting-info - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **ServiceRequest-supporting-info**
+# ServiceRequest-supporting-info - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: ServiceRequest-supporting-info 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ServiceRequest-supporting-info | *Version*:2027.0.0-ballot |
-| Active as of 2026-08-31 | *Computable Name*:SP_MII_Studie_SupportingInfo |
-
- 
-Suchparameter für ServiceRequest.supportingInfo 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ServiceRequest.supportingInfo
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ServiceRequest.supportingInfo
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ServiceRequest-supporting-info",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_SupportingInfo",
   "status" : "active",
   "experimental" : false,

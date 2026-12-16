@@ -1,18 +1,6 @@
-# ResearchStudy-studienregister - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **ResearchStudy-studienregister**
+# ResearchStudy-studienregister - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: ResearchStudy-studienregister 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-studienregister | *Version*:2027.0.0-ballot |
-| Active as of 2026-08-31 | *Computable Name*:SP_MII_Studie_Studienregister |
-
- 
-Suchparameter für ResearchStudy.extension:Studienregister 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ResearchStudy.extension:Studienregister
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ResearchStudy.extension:Studienregister
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/ResearchStudy-studienregister",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_Studienregister",
   "status" : "active",
   "experimental" : false,

@@ -1,9 +1,8 @@
-# Guidance - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Guidance**
+# Guidance - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Guidance
+
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 This section collects the domain guidance for implementing and using the **Medizinisches Forschungsvorhaben** module.
 

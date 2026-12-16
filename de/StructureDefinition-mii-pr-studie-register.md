@@ -1,20 +1,8 @@
-# MII PR Studie Register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie Register**
+# MII PR Studie Register - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Ressourcenprofil: MII PR Studie Register 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-register | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_Register |
-
- 
-Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative. 
-
-## Register (Library)
+### Register (Library)
 
 -------
 
@@ -55,8 +43,8 @@ Beispiel (minimal):
 
 **Usages:**
 
-* Examples for this Profile: [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Examples for this Profil: [DRKS - Deutsches Register Klinischer Studien](Library-mii-exa-studie-register.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-register.json)
 
@@ -82,17 +70,6 @@ Diese Struktur ist abgeleitet von [Library](http://hl7.org/fhir/R4/library.html)
 
 Diese Struktur ist abgeleitet von [Library](http://hl7.org/fhir/R4/library.html) 
 
-** Summary **
-
-Mandatory: 0 element(4 nested mandatory elements)
- Must-Support: 8 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-quell-register](StructureDefinition-mii-ex-studie-quell-register.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -110,17 +87,6 @@ Diese Struktur ist abgeleitet von [Library](http://hl7.org/fhir/R4/library.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Library](http://hl7.org/fhir/R4/library.html) 
-
-** Summary **
-
-Mandatory: 0 element(4 nested mandatory elements)
- Must-Support: 8 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-quell-register](StructureDefinition-mii-ex-studie-quell-register.md)
 
  
 
@@ -146,7 +112,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -190,7 +156,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -293,7 +259,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-register",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_Register",
   "title" : "MII PR Studie Register",
   "_title" : {
@@ -322,7 +288,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",

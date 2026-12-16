@@ -1,8 +1,4 @@
-# mii-exa-studie-custodian - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-studie-custodian**
+# mii-exa-studie-custodian - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Beispiel Organization: mii-exa-studie-custodian
 
@@ -12,9 +8,11 @@
 
 -------
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**name**: Example Organization for Custodian
+Example Organization for Custodian
+
+-------
 
 
 

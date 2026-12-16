@@ -1,14 +1,17 @@
+### Ein- und Ausschlusskriterium (EvidenceVariable)
+
 <!-- Migrated 2026-08-31 from ImplementationGuide-2027.x.x-DE/MIIIGModulStudie/TechnischeImplementierung/FHIR-Profile/EvidenceVariable.page.md (verbatim transfer; Simplifier
      directives crosswalked: profile-metadata FQL + diff/snapshot trees removed —
      the artifact page renders them natively; Suchparameter section moved to
      search-parameters.md per migration-log/page-map.tsv -->
-## Ein- und Ausschlusskriterium (EvidenceVariable)
 
 ---
 
 **Beschreibung**
 
 Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative.
+
+**Hinweis zu FHIR R6:** Das Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als `Group` mit `membership = definitional` abgebildet, die dann auch die Kombinationslogik übernimmt. Über die Extension [MII EX Studie Backport Recruitment Eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.html) kann bereits jetzt auch eine Group referenziert werden.
 
 
 

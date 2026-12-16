@@ -1,26 +1,16 @@
-# MII PR Studie EinAuschlussKriterium - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Studie EinAuschlussKriterium**
+# MII PR Studie EinAuschlussKriterium - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Ressourcenprofil: MII PR Studie EinAuschlussKriterium 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-ein-auschluss-kriterium | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-01-09 | *Maschinenlesbarer Name*:MII_PR_Studie_EinAuschlussKriterium |
-
- 
-Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative. 
-
-## Ein- und Ausschlusskriterium (EvidenceVariable)
+### Ein- und Ausschlusskriterium (EvidenceVariable)
 
 -------
 
 **Beschreibung**
 
 Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative.
+
+**Hinweis zu FHIR R6:** Das Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als `Group` mit `membership = definitional` abgebildet, die dann auch die Kombinationslogik übernimmt. Über die Extension [MII EX Studie Backport Recruitment Eligibility](StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.md) kann bereits jetzt auch eine Group referenziert werden.
 
 -------
 
@@ -60,8 +50,8 @@ Beispiel (minimal):
 
 **Usages:**
 
-* Examples for this Profile: [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
-* CapabilityStatements using this Profile: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
+* Examples for this Profil: [EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium](EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.md)
+* CapabilityStatements using this Profil: [MII CPS Metadata Studie](CapabilityStatement-MII-CPS-Metadata-Studie.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.studie|current/StructureDefinition/StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.json)
 
@@ -87,27 +77,6 @@ Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evid
 
 Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evidencevariable.html) 
 
-** Summary **
-
-Must-Support: 11 elements
- Prohibited: 5 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.linkId](StructureDefinition-mii-ex-studie-backport-linkId.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionReference](StructureDefinition-mii-ex-studie-backport-definitionReference.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionCanonical](StructureDefinition-mii-ex-studie-backport-definitionCanonical.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByTypeAndValue](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByCombination](StructureDefinition-mii-ex-studie-backport-definition-by-combination.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of EvidenceVariable.characteristic.definition[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -125,27 +94,6 @@ Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evid
 #### Constraints
 
 Diese Struktur ist abgeleitet von [EvidenceVariable](http://hl7.org/fhir/R4/evidencevariable.html) 
-
-** Summary **
-
-Must-Support: 11 elements
- Prohibited: 5 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.linkId](StructureDefinition-mii-ex-studie-backport-linkId.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionReference](StructureDefinition-mii-ex-studie-backport-definitionReference.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionCanonical](StructureDefinition-mii-ex-studie-backport-definitionCanonical.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByTypeAndValue](StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.md)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByCombination](StructureDefinition-mii-ex-studie-backport-definition-by-combination.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of EvidenceVariable.characteristic.definition[x]
 
  
 
@@ -171,7 +119,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -215,7 +163,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -318,7 +266,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-ein-auschluss-kriterium",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Studie_EinAuschlussKriterium",
   "title" : "MII PR Studie EinAuschlussKriterium",
   "_title" : {
@@ -347,7 +295,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -412,7 +360,32 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-studi
   "differential" : {
     "element" : [{
       "id" : "EvidenceVariable",
-      "path" : "EvidenceVariable"
+      "path" : "EvidenceVariable",
+      "comment" : "Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "This profile follows FHIR R5, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft, inclusion and exclusion criteria are expected to be represented as Group with membership = definitional, which then also takes over the combination logic."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      }
     },
     {
       "id" : "EvidenceVariable.status",

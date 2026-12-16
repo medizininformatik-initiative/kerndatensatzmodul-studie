@@ -1,18 +1,6 @@
-# DocumentReference-size - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DocumentReference-size**
+# DocumentReference-size - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## SearchParameter: DocumentReference-size 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/DocumentReference-size | *Version*:2027.0.0-ballot |
-| Active as of 2026-08-31 | *Computable Name*:SP_MII_Studie_Size |
-
- 
-Suchparameter für DocumentReference.content.attachment.size 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für DocumentReference.content.attachment.size
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für DocumentReference.content.attachment.size
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/SearchParameter/DocumentReference-size",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "SP_MII_Studie_Size",
   "status" : "active",
   "experimental" : false,

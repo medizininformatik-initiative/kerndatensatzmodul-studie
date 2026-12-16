@@ -1,8 +1,4 @@
-# UML-Diagramme - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Anleitung**](guidance.md)
-* **UML-Diagramme**
+# UML-Diagramme - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## UML-Diagramme
 

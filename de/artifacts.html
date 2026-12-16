@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Artefaktübersicht - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot</title>
+    <title>Artefaktübersicht - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,13 +64,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"18"}
-    h3,h4,h5,h6{--heading-prefix:"18.0"}</style>
+    <style type="text/css">h2{--heading-prefix:"19"}
+    h3,h4,h5,h6{--heading-prefix:"19.0"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementation Guide Medizinisches Forschungsvorhaben</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -211,6 +214,8 @@
       <li><a href="logical-models.html">Logische Modelle</a></li>
       <li><a href="value-sets.html">ValueSets</a></li>
       <li><a href="code-systems.html">CodeSystems</a></li>
+      <!-- Modulspezifisch (HDB-1122), nicht Teil der TF-KDS-Standardstruktur -->
+      <li><a href="naming-systems.html">NamingSystems</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
   </li>
@@ -234,18 +239,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/artifacts.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/artifacts.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -256,7 +263,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Artefaktübersicht</b></li>
@@ -279,853 +286,57 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Medizinisches Forschungsvorhaben (v2027.0.0-ballot: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Medizinisches Forschungsvorhaben (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Artefaktübersicht</h2>
   
   
   
   
-  <!--DO NOT EDIT THIS FILE - It is generated by https://github.com/HL7/ig-template-base/blob/master/scripts/createArtifactSummary.xslt and any changes made will be overwritten--><div xmlns="http://www.w3.org/1999/xhtml"
-     xmlns:f="http://hl7.org/fhir"
-     xmlns:html="http://www.w3.org/1999/xhtml"
-     class="markdown-toc">
-   <p>Inhalt:</p>
-   <ul>
-      <li>
-         <a href="#1">Verhalten: CapabilityStatements</a>
-      </li>
-      <li>
-         <a href="#2">Verhalten: Suchparameter (SearchParameter)</a>
-      </li>
-      <li>
-         <a href="#3">Strukturen: Logische Modelle</a>
-      </li>
-      <li>
-         <a href="#4">Strukturen: Ressourcenprofile</a>
-      </li>
-      <li>
-         <a href="#5">Strukturen: Extension-Definitionen</a>
-      </li>
-      <li>
-         <a href="#6">Terminologie: ValueSets</a>
-      </li>
-      <li>
-         <a href="#7">Terminologie: CodeSysteme</a>
-      </li>
-      <li>
-         <a href="#8">Beispiel: Beispielinstanzen</a>
-      </li>
-      <li>
-         <a href="#9">Sonstige</a>
-      </li>
-   </ul>
+  
+
+
+  
+<link rel="stylesheet" href="assets/css/dataTables.min.css"/>
+<link rel="stylesheet" href="assets/css/dataTables.rowGroup.min.css"/>
+<link rel="stylesheet" href="assets/css/artifacts-table.css"/>
+
+<div data-fhir="generated">
+  <p>Diese Seite bietet eine Liste der FHIR-Artefakte, die in diesem Implementierungsleitfaden definiert sind.</p>
+  
+  
+
+  <a name="table"> </a>
+  <h3>Artefakttabelle</h3>
+  
+  <div class="artifacts-group-anchors"><a id="1" name="1"> </a><a id="2" name="2"> </a><a id="3" name="3"> </a><a id="4" name="4"> </a><a id="5" name="5"> </a><a id="6" name="6"> </a><a id="7" name="7"> </a><a id="8" name="8"> </a><a id="9" name="9"> </a><a id="10" name="10"> </a></div>
+
+  <table id="artifactsTable" class="display" style="width:100%;border:solid;border-width:1px;" data-fhir="generated">
+    <thead>
+      <tr>
+        <th></th>
+        <th>Grouping</th>
+        <th>Title</th>
+        <th>Id</th>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+      <tr class="filters">
+        <th></th>
+        <th></th>
+        <th><input aria-label="Title Filter" type="text" data-col="n" placeholder="Search title"/></th>
+        <th><input aria-label="Id Filter" type="text" data-col="i" placeholder="Search id"/></th>
+        <th id="filterCellType"></th>
+        <th><input aria-label="Description Filter" type="text" data-col="d" placeholder="Search description"/></th>
+      </tr>
+    </thead>
+  </table>
 </div>
-<div xmlns="http://www.w3.org/1999/xhtml"
-     xmlns:f="http://hl7.org/fhir"
-     xmlns:html="http://www.w3.org/1999/xhtml">
-   <p>Diese Seite bietet eine Liste der FHIR-Artefakte, die in diesem Implementierungsleitfaden definiert sind.</p>
-   <a name="1"> </a>
-   <h3>Verhalten: CapabilityStatements </h3>
-    <p>Die folgenden Artefakte definieren die spezifischen Fähigkeiten, die verschiedene Systemtypen haben müssen, um diesem Implementierungsleitfaden zu entsprechen. Von Systemen, die mit dem Implementierungsleitfaden konform sind, wird erwartet, dass sie die Konformität mit einem oder mehreren der folgenden Capability Statements deklarieren.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="CapabilityStatement-MII-CPS-Metadata-Studie.html"
-                  title="CapabilityStatement/MII-CPS-Metadata-Studie">
-                  <span title="CapabilityStatement/MII-CPS-Metadata-Studie">MII CPS Metadata Studie
-</span>
-               </a>
-            </td>
-            <td>
-<p>Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss um das Modul Studie der Medizininformatik Initiative zu implementieren.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="2"> </a>
-   <h3>Verhalten: Suchparameter (SearchParameter) </h3>
-    <p>Diese definieren die Eigenschaften, nach denen ein RESTful-Server durchsucht werden kann. Sie können auch zum Sortieren und Einbeziehen verwandter Ressourcen verwendet werden.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-DocumentReference-size.html"
-                  title="SearchParameter/DocumentReference-size">
-                  <span title="SearchParameter/DocumentReference-size">DocumentReference-size
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für DocumentReference.content.attachment.size</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-DocumentReference-title.html"
-                  title="SearchParameter/DocumentReference-title">
-                  <span title="SearchParameter/DocumentReference-title">DocumentReference-title
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für DocumentReference.content.attachment.title</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-EvidenceVariable-characteristic-description.html"
-                  title="SearchParameter/EvidenceVariable-characteristic-description">
-                  <span title="SearchParameter/EvidenceVariable-characteristic-description">EvidenceVariable-characteristic-description
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für EvidenceVariable.characteristic.description</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-Library-quellregister.html"
-                  title="SearchParameter/Library-quellregister">
-                  <span title="SearchParameter/Library-quellregister">Library-quellregister
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für Library.extension:QuellRegister</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-Library-relatedArtifactUrl.html"
-                  title="SearchParameter/Library-relatedArtifactUrl">
-                  <span title="SearchParameter/Library-relatedArtifactUrl">Library-relatedArtifactUrl
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für Library.relatedArtifact.document.url</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-akronym.html"
-                  title="SearchParameter/ResearchStudy-akronym">
-                  <span title="SearchParameter/ResearchStudy-akronym">ResearchStudy-akronym
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Akronym</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-armName.html"
-                  title="SearchParameter/ResearchStudy-armName">
-                  <span title="SearchParameter/ResearchStudy-armName">ResearchStudy-armName
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.arm.name</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-finanzierung.html"
-                  title="SearchParameter/ResearchStudy-finanzierung">
-                  <span title="SearchParameter/ResearchStudy-finanzierung">ResearchStudy-finanzierung
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Finanzierung</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-label.html"
-                  title="SearchParameter/ResearchStudy-label">
-                  <span title="SearchParameter/ResearchStudy-label">ResearchStudy-label
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:label</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-rekrutierungsstand.html"
-                  title="SearchParameter/ResearchStudy-rekrutierungsstand">
-                  <span title="SearchParameter/ResearchStudy-rekrutierungsstand">ResearchStudy-rekrutierungsstand
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-rekrutierungsstand-datum.html"
-                  title="SearchParameter/ResearchStudy-rekrutierungsstand-datum">
-                  <span title="SearchParameter/ResearchStudy-rekrutierungsstand-datum">ResearchStudy-rekrutierungsstand-datum
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-rekrutierungsstand-genauigkeit.html"
-                  title="SearchParameter/ResearchStudy-rekrutierungsstand-genauigkeit">
-                  <span title="SearchParameter/ResearchStudy-rekrutierungsstand-genauigkeit">ResearchStudy-rekrutierungsstand-genauigkeit
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-rekrutierungsstart.html"
-                  title="SearchParameter/ResearchStudy-rekrutierungsstart">
-                  <span title="SearchParameter/ResearchStudy-rekrutierungsstart">ResearchStudy-rekrutierungsstart
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstart</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-rekrutierungsziel.html"
-                  title="SearchParameter/ResearchStudy-rekrutierungsziel">
-                  <span title="SearchParameter/ResearchStudy-rekrutierungsziel">ResearchStudy-rekrutierungsziel
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsziel</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ResearchStudy-studienregister.html"
-                  title="SearchParameter/ResearchStudy-studienregister">
-                  <span title="SearchParameter/ResearchStudy-studienregister">ResearchStudy-studienregister
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ResearchStudy.extension:Studienregister</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="SearchParameter-ServiceRequest-supporting-info.html"
-                  title="SearchParameter/ServiceRequest-supporting-info">
-                  <span title="SearchParameter/ServiceRequest-supporting-info">ServiceRequest-supporting-info
-</span>
-               </a>
-            </td>
-            <td>
-<p>Suchparameter für ServiceRequest.supportingInfo</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="3"> </a>
-   <h3>Strukturen: Logische Modelle </h3>
-    <p>Diese definieren Datenmodelle, die den von diesem Implementierungsleitfaden abgedeckten Bereich in geschäftsfreundlicheren Begriffen darstellen als die zugrunde liegenden FHIR-Ressourcen.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-lm-studie-logicalmodel.html"
-                  title="StructureDefinition/mii-lm-studie-logicalmodel">
-                  <span title="StructureDefinition/mii-lm-studie-logicalmodel">MII LM Studie LogicalModel
-</span>
-               </a>
-            </td>
-            <td>
-<p>Logische Repräsentation der Forschungsvorhaben</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="4"> </a>
-   <h3>Strukturen: Ressourcenprofile </h3>
-    <p>Diese definieren Einschränkungen für FHIR-Ressourcen für Systeme, die mit dem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-beteiligte-person.html"
-                  title="StructureDefinition/mii-pr-studie-beteiligte-person">
-                  <span title="StructureDefinition/mii-pr-studie-beteiligte-person">MII PR Studie Beteiligte Person
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt eine beteiligte Person innerhalb einer Studie in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-dokument.html"
-                  title="StructureDefinition/mii-pr-studie-dokument">
-                  <span title="StructureDefinition/mii-pr-studie-dokument">MII PR Studie Dokument
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt ein Dokument / Publikation in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.html"
-                  title="StructureDefinition/mii-pr-studie-ein-auschluss-kriterium">
-                  <span title="StructureDefinition/mii-pr-studie-ein-auschluss-kriterium">MII PR Studie EinAuschlussKriterium
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb einer Studie in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-proband.html"
-                  title="StructureDefinition/mii-pr-studie-proband">
-                  <span title="StructureDefinition/mii-pr-studie-proband">MII PR Studie Proband
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt eine Proband*in in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-register.html"
-                  title="StructureDefinition/mii-pr-studie-register">
-                  <span title="StructureDefinition/mii-pr-studie-register">MII PR Studie Register
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt ein Forschungsregister in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-studie.html"
-                  title="StructureDefinition/mii-pr-studie-studie">
-                  <span title="StructureDefinition/mii-pr-studie-studie">MII PR Studie Studie
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt eine Studie in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html"
-                  title="StructureDefinition/mii-pr-studie-studieneinschluss-anfrage">
-                  <span title="StructureDefinition/mii-pr-studie-studieneinschluss-anfrage">MII PR Studie Studieneinschluss Anfrage
-</span>
-               </a>
-            </td>
-            <td>
-<p>Anfrage zum Studieneinschluss</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="5"> </a>
-   <h3>Strukturen: Extension-Definitionen </h3>
-    <p>Diese definieren Einschränkungen für FHIR-Datentypen für Systeme, die mit diesem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-akronym.html"
-                  title="StructureDefinition/mii-ex-studie-akronym">
-                  <span title="StructureDefinition/mii-ex-studie-akronym">MII EX Studie Akronym
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Angabe des Akronyms eines Forschungsvorhabens.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-associatedParty.html"
-                  title="StructureDefinition/mii-ex-studie-backport-associatedParty">
-                  <span title="StructureDefinition/mii-ex-studie-backport-associatedParty">MII EX Studie Backport AssociatedParty
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements ResearchStudy.associatedParty zur Abbildung beteiligter Personen und Organisationen eines Forschungsvorhabens in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-definition-by-combination.html"
-                  title="StructureDefinition/mii-ex-studie-backport-definition-by-combination">
-                  <span title="StructureDefinition/mii-ex-studie-backport-definition-by-combination">MII EX Studie Backport DefinitionByCombination
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements definitionByCombination für EvidenceVariable.characteristic in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.html"
-                  title="StructureDefinition/mii-ex-studie-backport-definition-by-type-and-value">
-                  <span title="StructureDefinition/mii-ex-studie-backport-definition-by-type-and-value">MII EX Studie Backport DefinitionByTypeAndValue
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements definitionByTypeAndValue für EvidenceVariable.characteristic in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-label.html"
-                  title="StructureDefinition/mii-ex-studie-backport-label">
-                  <span title="StructureDefinition/mii-ex-studie-backport-label">MII EX Studie Backport Label
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements ResearchStudy.label zur Abbildung zusätzlicher Titel und Bezeichnungen eines Forschungsvorhabens in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-definitionCanonical.html"
-                  title="StructureDefinition/mii-ex-studie-backport-definitionCanonical">
-                  <span title="StructureDefinition/mii-ex-studie-backport-definitionCanonical">MII EX Studie Backport definitionCanonical
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements definitionCanonical für EvidenceVariable.characteristic in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-definitionReference.html"
-                  title="StructureDefinition/mii-ex-studie-backport-definitionReference">
-                  <span title="StructureDefinition/mii-ex-studie-backport-definitionReference">MII EX Studie Backport definitionReference
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements definitionReference für EvidenceVariable.characteristic in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-backport-linkId.html"
-                  title="StructureDefinition/mii-ex-studie-backport-linkId">
-                  <span title="StructureDefinition/mii-ex-studie-backport-linkId">MII EX Studie Backport linkId
-</span>
-               </a>
-            </td>
-            <td>
-<p>R5-Backport des Elements linkId für EvidenceVariable.characteristic in FHIR R4.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-eligibility.html"
-                  title="StructureDefinition/mii-ex-studie-eligibility">
-                  <span title="StructureDefinition/mii-ex-studie-eligibility">MII EX Studie Eligibility
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Referenzierung der Ein- und Ausschlusskriterien des Forschungsvorhabens.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-ethikvotum.html"
-                  title="StructureDefinition/mii-ex-studie-ethikvotum">
-                  <span title="StructureDefinition/mii-ex-studie-ethikvotum">MII EX Studie Ethikvotum
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Abbildung des Ethikvotums eines Forschungsvorhabens mit Status, Ethikkommission und Bearbeitungsnummer.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-finanzierung.html"
-                  title="StructureDefinition/mii-ex-studie-finanzierung">
-                  <span title="StructureDefinition/mii-ex-studie-finanzierung">MII EX Studie Finanzierung
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Angabe der Finanzierung eines Forschungsvorhabens.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-quell-register.html"
-                  title="StructureDefinition/mii-ex-studie-quell-register">
-                  <span title="StructureDefinition/mii-ex-studie-quell-register">MII EX Studie Quell Register
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Kennzeichnung, ob es sich bei einem Forschungsregister um ein Quellregister handelt.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-rekrutierung.html"
-                  title="StructureDefinition/mii-ex-studie-rekrutierung">
-                  <span title="StructureDefinition/mii-ex-studie-rekrutierung">MII EX Studie Rekrutierung
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Abbildung des Rekrutierungsstands eines Forschungsvorhabens mit Stand, Ziel, Start und Genauigkeit der Angaben.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-studie-studienregister.html"
-                  title="StructureDefinition/mii-ex-studie-studienregister">
-                  <span title="StructureDefinition/mii-ex-studie-studienregister">MII EX Studie Studienregister
-</span>
-               </a>
-            </td>
-            <td>
-<p>Extension zur Referenzierung des Studienregisters, in dem das Forschungsvorhaben registriert ist.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="6"> </a>
-   <h3>Terminologie: ValueSets </h3>
-    <p>Diese definieren Wertemengen, die von Systemen verwendet werden, die mit dem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-associated-party-role-vs.html"
-                  title="ValueSet/associated-party-role-vs">
-                  <span title="ValueSet/associated-party-role-vs">Associated Party Role
-</span>
-               </a>
-            </td>
-            <td>
-<p>Value set of roles that an associated party may have in relation to a research study.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-research-study-category-vs.html"
-                  title="ValueSet/research-study-category-vs">
-                  <span title="ValueSet/research-study-category-vs">Research Study Category
-</span>
-               </a>
-            </td>
-            <td>
-<p>Value set of high-level categories describing the type of a research study.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="7"> </a>
-   <h3>Terminologie: CodeSysteme </h3>
-    <p>Diese definieren neue CodeSysteme, die von Systemen verwendet werden, die mit diesem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="CodeSystem-associated-party-role-cs.html"
-                  title="CodeSystem/associated-party-role-cs">
-                  <span title="CodeSystem/associated-party-role-cs">Associated Party Role Code System
-</span>
-               </a>
-            </td>
-            <td>
-<p>Roles that an associated party may have in relation to an entity such as a research study.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="CodeSystem-research-study-category-cs.html"
-                  title="CodeSystem/research-study-category-cs">
-                  <span title="CodeSystem/research-study-category-cs">Research Study Category Code System
-</span>
-               </a>
-            </td>
-            <td>
-<p>High-level categories describing the overall type of a research study.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="8"> </a>
-   <h3>Beispiel: Beispielinstanzen </h3>
-    <p>Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Systemen produziert und konsumiert werden, die mit diesem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ResearchStudy-mii-exa-studie-reference-study.html"
-                  title="ResearchStudy/mii-exa-studie-reference-study">
-                  <span title="ResearchStudy/mii-exa-studie-reference-study">Example Reference Study
-</span>
-               </a>
-            </td>
-            <td>
 
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ResearchStudy-mii-exa-studie-studie.html"
-                  title="ResearchStudy/mii-exa-studie-studie">
-                  <span title="ResearchStudy/mii-exa-studie-studie">Frontale transkranielle Gleichstromstimulation (tDCS) als potentielle Behandlungsmethode von Long-COVID bedingter Fatigue
-</span>
-               </a>
-            </td>
-            <td>
-<p>Diese Studie untersucht den Einfluss repetitiver anodaler Gleichstromstimulation des linken dorsolateralen präfrontalen Kortex (dlPFC ) auf subjektive und objektive Kennwerte und assoziierte EEG-Parameter der Fatigue bei Long-COVID Patient*innen. Die Studie ist sham-kontrolliert und doppelt-verblindet.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ResearchStudy-mii-exa-studie-cohort.html"
-                  title="ResearchStudy/mii-exa-studie-cohort">
-                  <span title="ResearchStudy/mii-exa-studie-cohort">LIFE-Adult-Study
-</span>
-               </a>
-            </td>
-            <td>
-<p>Die LIFE Adult-Studie ist eine langfristig angelegte, bevölkerungsbezogene Kohortenstudie. Stichproben aus der Leipziger Erwachsenenbevölkerung werden hinsichtlich vielfältiger Merkmale und Krankheitsrisiken umfassend untersucht. Insbesondere die Häufigkeit von Volkskrankheiten steht im Mittelpunkt der Forschungsarbeiten. Der Einfluss von Lebensstil- und Umweltfaktoren auf diese Erkrankungen wird charak​terisiert. Bisher unbekannte Risikofaktoren für die Entstehung von Volkskrankheiten sollen aufgespürt und neue Möglichkeiten der Früherkennung entwickelt werden.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Organization-mii-exa-studie-author.html"
-                  title="Organization/mii-exa-studie-author">
-                  <span title="Organization/mii-exa-studie-author">mii-exa-studie-author
-</span>
-               </a>
-            </td>
-            <td>
+<script defer="defer" src="assets/js/dataTables.min.js"> </script>
+<script defer="defer" src="assets/js/dataTables.rowGroup.min.js"> </script>
+<script defer="defer" src="assets/js/artifacts-table-data.js"> </script>
+<script defer="defer" src="assets/js/artifacts-table.js"> </script>
 
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="PractitionerRole-mii-exa-studie-beteiligte-person.html"
-                  title="PractitionerRole/mii-exa-studie-beteiligte-person">
-                  <span title="PractitionerRole/mii-exa-studie-beteiligte-person">mii-exa-studie-beteiligte-person
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Consent-mii-exa-studie-consent.html"
-                  title="Consent/mii-exa-studie-consent">
-                  <span title="Consent/mii-exa-studie-consent">mii-exa-studie-consent
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Organization-mii-exa-studie-custodian.html"
-                  title="Organization/mii-exa-studie-custodian">
-                  <span title="Organization/mii-exa-studie-custodian">mii-exa-studie-custodian
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="DocumentReference-mii-exa-studie-dokument.html"
-                  title="DocumentReference/mii-exa-studie-dokument">
-                  <span title="DocumentReference/mii-exa-studie-dokument">mii-exa-studie-dokument
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.html"
-                  title="EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium">
-                  <span title="EvidenceVariable/mii-exa-studie-ein-auschluss-kriterium">mii-exa-studie-ein-auschluss-kriterium
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.html"
-                  title="EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction">
-                  <span title="EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction">mii-exa-studie-evidence-variable-age-restriction
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Patient-mii-exa-studie-patient.html"
-                  title="Patient/mii-exa-studie-patient">
-                  <span title="Patient/mii-exa-studie-patient">mii-exa-studie-patient
-</span>
-               </a>
-            </td>
-            <td>
-<p>Patient: Studien Patient</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Practitioner-mii-exa-studie-practitioner.html"
-                  title="Practitioner/mii-exa-studie-practitioner">
-                  <span title="Practitioner/mii-exa-studie-practitioner">mii-exa-studie-practitioner
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Organization-mii-exa-studie-practitioner-organization.html"
-                  title="Organization/mii-exa-studie-practitioner-organization">
-                  <span title="Organization/mii-exa-studie-practitioner-organization">mii-exa-studie-practitioner-organization
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ResearchSubject-mii-exa-studie-proband.html"
-                  title="ResearchSubject/mii-exa-studie-proband">
-                  <span title="ResearchSubject/mii-exa-studie-proband">mii-exa-studie-proband
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Library-mii-exa-studie-register.html"
-                  title="Library/mii-exa-studie-register">
-                  <span title="Library/mii-exa-studie-register">mii-exa-studie-register
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.html"
-                  title="ServiceRequest/mii-exa-studie-studieneinschluss-anfrage">
-                  <span title="ServiceRequest/mii-exa-studie-studieneinschluss-anfrage">mii-exa-studie-studieneinschluss-anfrage
-</span>
-               </a>
-            </td>
-            <td>
-
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Bundle-mii-studie-test-data-bundle-studie.html"
-                  title="Bundle/mii-studie-test-data-bundle-studie">
-                  <span title="Bundle/mii-studie-test-data-bundle-studie">mii-studie-test-data-bundle-studie
-</span>
-               </a>
-            </td>
-            <td>
-<p>Bundle: Example Study</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="9"> </a>
-   <h3>Sonstige </h3>
-    <p>Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, die in keine der anderen Kategorien passen.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Parameters-mii-param-studie-manifest.html"
-                  title="Parameters/mii-param-studie-manifest">
-                  <span title="Parameters/mii-param-studie-manifest">mii-param-studie-manifest
-</span>
-               </a>
-            </td>
-         </tr>
-      </tbody>
-   </table>
-</div>
 
 </div>
         </div>  <!-- /inner-wrapper -->
@@ -1138,9 +349,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -1148,8 +361,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 17:03+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-16 14:41:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -1159,9 +376,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -1172,10 +388,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

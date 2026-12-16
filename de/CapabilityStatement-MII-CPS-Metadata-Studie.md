@@ -1,18 +1,10 @@
-# MII CPS Metadata Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Metadata Studie**
+# MII CPS Metadata Studie - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## CapabilityStatement: MII CPS Metadata Studie 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-08-31 | *Maschinenlesbarer Name*:MII CPS Metadata Studie |
+### Verwendung
 
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss um das Modul Studie der Medizininformatik Initiative zu implementieren. 
+Ein FHIR-Server, der das Modul Medizinisches Forschungsvorhaben implementiert, MUSS unter `[BASE_URL]/metadata` ein CapabilityStatement bereitstellen und die Konformität zu diesem CapabilityStatement in `CapabilityStatement.instantiates` angeben. Erläuterungen dazu stehen auf der Seite [CapabilityStatements](capability-statements.md).
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../MII-CPS-Metadata-Studie.openapi.json) | [Download](../MII-CPS-Metadata-Studie.openapi.json) 
 
@@ -36,7 +28,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -80,7 +72,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -183,12 +175,12 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII CPS Metadata Studie",
   "title" : "MII CPS Metadata Studie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-08-31",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -207,8 +199,8 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
   }],
   "kind" : "requirements",
   "fhirVersion" : "4.0.1",
-  "format" : ["xml", "json"],
-  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide|2027.0.0-ballot"],
+  "format" : ["application/fhir+xml", "application/fhir+json"],
+  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide|2027.0.0"],
   "rest" : [{
     "mode" : "server",
     "resource" : [{

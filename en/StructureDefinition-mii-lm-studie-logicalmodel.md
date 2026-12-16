@@ -1,18 +1,6 @@
-# MII LM Studie LogicalModel - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Studie LogicalModel**
+# MII LM Studie LogicalModel - MII Implementation Guide Medizinisches Forschungsvorhaben v2027.0.0
 
 ## Logical Model: MII LM Studie LogicalModel 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-lm-studie-logicalmodel | *Version*:2027.0.0-ballot |
-| Active as of 2026-01-09 | *Computable Name*:MII_LM_Studie_LogicalModel |
-
- 
-Logische Repräsentation der Forschungsvorhaben 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -48,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -92,7 +80,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-01-09"
+    "valueDate" : "2026-12-16"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -195,12 +183,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-lm-studie-logicalmodel",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Studie_LogicalModel",
   "title" : "MII LM Studie LogicalModel",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-01-09",
+  "date" : "2026-12-16",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -453,8 +441,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -618,8 +606,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Beteiligter.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Beteiligter.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -849,8 +837,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Studienleiter.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Studienleiter.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -1091,8 +1079,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
     {
       "id" : "mii-lm-studie-logicalmodel.Sponsor.Kontakt.Zugehoerigkeit",
       "path" : "mii-lm-studie-logicalmodel.Sponsor.Kontakt.Zugehoerigkeit",
-      "short" : "Zugehoerigkeit eines Kontakts",
-      "definition" : "Zugehoerigkeit eines Kontakts",
+      "short" : "Organisatorische Zugehörigkeit (Affiliation) eines Kontakts",
+      "definition" : "Name der Einrichtung, der die Kontaktperson angehört, z. B. Universität, Universitätsklinikum oder Institut. Abgebildet in Organization.name der Einrichtung.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -1215,7 +1203,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsstart einer Studie",
       "definition" : "Rekrutierungsstart einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]
@@ -1400,40 +1388,51 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-studie-log
       "short" : "Rekrutierungsziel einer Studie",
       "definition" : "Rekrutierungsziel einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
-        "code" : "Quantity"
+        "code" : "Count"
       }]
     },
     {
       "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand",
       "short" : "Rekrutierungsstand einer Studie",
-      "definition" : "Rekrutierungsstand einer Studie",
+      "definition" : "Rekrutierungsstand einer Studie mit Anzahl, Genauigkeit und Datum",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Anzahl",
+      "short" : "Anzahl der rekrutierten Teilnehmenden",
+      "definition" : "Anzahl der zum angegebenen Datum rekrutierten Teilnehmenden",
+      "min" : 0,
+      "max" : "1",
       "type" : [{
         "code" : "Count"
       }]
     },
     {
-      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit",
-      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandGenauigkeit",
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Genauigkeit",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Genauigkeit",
       "short" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "definition" : "Genauigkeit eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
-        "code" : "code"
+        "code" : "string"
       }]
     },
     {
-      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum",
-      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.RekrutierungsstandDatum",
+      "id" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Datum",
+      "path" : "mii-lm-studie-logicalmodel.Studiendesign.Rekrutierungsstand.Datum",
       "short" : "Datum eines Rekrutierungsstands einer Studie",
       "definition" : "Datum eines Rekrutierungsstands einer Studie",
       "min" : 0,
-      "max" : "*",
+      "max" : "1",
       "type" : [{
         "code" : "date"
       }]
