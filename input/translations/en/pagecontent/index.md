@@ -12,8 +12,8 @@ In the following, the use case of the module as well as the associated FHIR prof
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-09-14 |
-| Version     | 2027.0.0-ballot (CalVer `YYYY.n.n`, ballot) |
+| Date        | 2026-12-16 |
+| Version     | 2027.0.0 (CalVer `YYYY.n.n`) |
 | Status      | active        |
 | Realm       | DE            |
 

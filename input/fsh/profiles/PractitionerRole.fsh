@@ -17,13 +17,13 @@ Description: "Dieses Profil beschreibt die Rolle einer an einer Studie beteiligt
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * code ^short = "Berufliche Rolle in der Organisation, nicht die Rolle in der Studie."
 * insert Translation(code ^short, de, Berufliche Rolle in der Organisation\, nicht die Rolle in der Studie.)
 * insert Translation(code ^short, en, Professional role within the organization\, not the role in the study.)

@@ -17,13 +17,13 @@ Description: "Dieses Profil beschreibt ein Forschungsregister in der Medizininfo
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * type = http://terminology.hl7.org/CodeSystem/library-type#asset-collection
 * type MS
 * type ^short = "Type"
@@ -74,13 +74,13 @@ Description: "Extension zur Kennzeichnung, ob es sich bei einem Forschungsregist
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageExtension
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * value[x] only boolean
 
 

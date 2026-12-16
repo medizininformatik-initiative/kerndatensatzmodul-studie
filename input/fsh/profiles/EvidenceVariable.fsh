@@ -17,13 +17,13 @@ Description: "Dieses Profil beschreibt ein Ein- und Auschlusskriterium innerhalb
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * . ^comment = "Dieses Profil folgt FHIR R5, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet, die dann auch die Kombinationslogik übernimmt."
 * insert Translation(. ^comment, de, Dieses Profil folgt FHIR R5\, in dem Ein- und Ausschlusskriterien als EvidenceVariable abgebildet werden können. Nur EvidenceVariable kann in R4 und R5 kombinierte und zeitbezogene Kriterien abbilden. Nach dem aktuellen FHIR-R6-Entwurf werden Ein- und Ausschlusskriterien voraussichtlich als Group mit membership = definitional abgebildet\, die dann auch die Kombinationslogik übernimmt.)
 * insert Translation(. ^comment, en, This profile follows FHIR R5\, in which inclusion and exclusion criteria can be represented as EvidenceVariable. Only EvidenceVariable can represent combined and time-related criteria in R4 and R5. According to the current FHIR R6 draft\, inclusion and exclusion criteria are expected to be represented as Group with membership = definitional\, which then also takes over the combination logic.)
@@ -71,13 +71,13 @@ Description: "R5-Backport des Elements linkId für EvidenceVariable.characterist
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageExtension
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.linkId"
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-wg].valueCode = #brr
 * value[x] only id
@@ -97,13 +97,13 @@ Description: "R5-Backport des Elements definitionReference für EvidenceVariable
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageExtension
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionReference"
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-wg].valueCode = #brr
 * value[x] only Reference(EvidenceVariable or Evidence or Group)
@@ -123,13 +123,13 @@ Description: "R5-Backport des Elements definitionCanonical für EvidenceVariable
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageExtension
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionCanonical"
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-wg].valueCode = #brr
 * value[x] only Canonical(EvidenceVariable or Evidence)
@@ -149,13 +149,13 @@ Description: "R5-Backport des Elements definitionByTypeAndValue für EvidenceVar
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageExtension
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByTypeAndValue"
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-wg].valueCode = #brr
 * extension contains type 1..1 MS and method 0..* and device 0..1 and offset 0..1 and value 1..1 MS
@@ -183,13 +183,13 @@ Description: "R5-Backport des Elements definitionByCombination für EvidenceVari
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageExtension
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
 * insert CRMIArtifactContributors
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.characteristic.definitionByCombination"
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-wg].valueCode = #brr
 * extension contains code 1..1 MS and threshhold 0..1 and characteristic 1..* MS

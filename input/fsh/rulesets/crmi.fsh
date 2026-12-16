@@ -17,7 +17,7 @@
 //   "2019+ Medical Informatics Initiative (MII)" → "2024+ …"
 //   the basis artifact-author contact email      → matthias.loebe@imise.uni-leipzig.de
 // The approval date and the artifact topic stay RuleSet PARAMETERS (as in
-// basis); pass 2026-01-09 / C15206 + C15429 at the call site.
+// basis); pass 2026-12-16 / C15206 + C15429 at the call site.
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ── Resource-independent version policy ──────────────────────────────────────
@@ -45,7 +45,7 @@ RuleSet: CRMICopyrightLabelInstance
 * extension[=].valueString = "2024+ Medical Informatics Initiative (MII)"
 
 // ── Approval date (StructureDefinition, CapabilityStatement, IG) ─────────────
-// Call with the module's approval date, e.g. `insert CRMIApprovalDate(2026-01-09)`.
+// Call with the module's approval date, e.g. `insert CRMIApprovalDate(2026-12-16)`.
 
 RuleSet: CRMIApprovalDate(approvalDate)
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-approvalDate"

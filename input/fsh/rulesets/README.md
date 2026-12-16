@@ -58,7 +58,7 @@ IG until you do:
 | `2026` | `version.fsh` (`resource-effectivePeriod.start`) |
 | `2024` | `crmi.fsh` (`artifact-copyrightLabel`) |
 | `office@medizininformatik-initiative.de` | `crmi.fsh` (`artifact-author`) |
-| `2026-01-09` | passed in at the call site: `insert CRMIApprovalDate(2026-01-09)` |
+| `2026-12-16` | passed in at the call site: `insert CRMIApprovalDate(2026-12-16)` |
 | `C15206` | passed in at the call site: `insert CRMIArtifactTopic(…, C15206)` |
 
 `input/fsh/profiles/example-patient.fsh` and

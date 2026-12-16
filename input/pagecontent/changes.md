@@ -27,14 +27,9 @@ Kategorien gruppierten Änderungen:
   werden sollen.
 * **Entfernt** — zurückgezogene Artefakte.
 
-<!-- Ballot-Auflösung 2027 (Branch 2027-ballot-issues). Vor dem Release:
-     Versionsbezeichnung und Datum festlegen, Platzhalter für noch offene
-     Tickets ersetzen. -->
-### Version 2027.0.0 (in Vorbereitung)
+### Version 2027.0.0 (Stand 16.12.2026)
 
 Auflösung der Kommentare aus der Kommentierung der Ballot-Version v2027.0.0-ballot. Es wurden keine inkompatiblen Änderungen vorgenommen: Abgekündigte Artefakte bleiben erhalten, Canonical-URLs sind unverändert.
-
-<!-- TODO: Änderungen aus noch in Bearbeitung befindlichen Kommentaren hier ergänzen. -->
 
 #### Hinzugefügt
 
