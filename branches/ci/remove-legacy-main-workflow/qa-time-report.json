@@ -1,0 +1,3922 @@
+{
+  "date" : "Wed, 16 Dec, 2026 15:23:54 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-studie.json",
+    "size" : 36570,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 52,
+      "length" : 312
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 213
+    },
+    {
+      "activity" : "validate",
+      "start" : 75,
+      "length" : 4012
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 30
+    },
+    {
+      "activity" : "generate1",
+      "start" : 83,
+      "length" : 156
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 312
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-mii-studie-test-data-bundle-studie.json",
+    "size" : 30970,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 13
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 49
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 55,
+      "length" : 1944
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 2393
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 17
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 53
+    },
+    {
+      "activity" : "generate2",
+      "start" : 87,
+      "length" : 256
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-MII-CPS-Metadata-Studie.json",
+    "size" : 39458,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 39
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 57,
+      "length" : 52
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 2894
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 50
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 165
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-associated-party-role-cs.json",
+    "size" : 8442,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 9
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 57,
+      "length" : 13
+    },
+    {
+      "activity" : "validate",
+      "start" : 62,
+      "length" : 1535
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 145
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-research-study-category-cs.json",
+    "size" : 8044,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 57,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 63,
+      "length" : 117
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 112
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Consent-mii-exa-studie-consent.json",
+    "size" : 673,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 57,
+      "length" : 348
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/DocumentReference-mii-exa-studie-dokument.json",
+    "size" : 935,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 57,
+      "length" : 324
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 44
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 38
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/EvidenceVariable-mii-exa-studie-ein-auschluss-kriterium.json",
+    "size" : 5347,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 6
+    },
+    {
+      "activity" : "scan",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 345
+    },
+    {
+      "activity" : "validate",
+      "start" : 74,
+      "length" : 1160
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 38
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.json",
+    "size" : 642,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 75,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 24
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Library-mii-exa-studie-register.json",
+    "size" : 914,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 23
+    },
+    {
+      "activity" : "validate",
+      "start" : 79,
+      "length" : 339
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 20
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 119,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-mii-ns-studie-drks.json",
+    "size" : 1734,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 60,
+      "length" : 1825
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 24
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-mii-ns-studie-eudract.json",
+    "size" : 1855,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 61,
+      "length" : 25
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 22
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/NamingSystem-mii-ns-studie-utn.json",
+    "size" : 1557,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 61,
+      "length" : 23
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-mii-exa-studie-author.json",
+    "size" : 307,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-mii-exa-studie-custodian.json",
+    "size" : 313,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 14
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-mii-exa-studie-practitioner-organization.json",
+    "size" : 332,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-mii-exa-studie-patient.json",
+    "size" : 842,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 17
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-studie-practitioner.json",
+    "size" : 366,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/PractitionerRole-mii-exa-studie-beteiligte-person.json",
+    "size" : 872,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ResearchStudy-mii-exa-studie-cohort.json",
+    "size" : 5539,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 55
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 29
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ResearchStudy-mii-exa-studie-reference-study.json",
+    "size" : 335,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ResearchStudy-mii-exa-studie-studie.json",
+    "size" : 4678,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 38
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 26
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ResearchSubject-mii-exa-studie-proband.json",
+    "size" : 1034,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 6
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 88,
+      "length" : 18
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-DocumentReference-size.json",
+    "size" : 2187,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 352
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-DocumentReference-title.json",
+    "size" : 2193,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 8
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-EvidenceVariable-characteristic-description.json",
+    "size" : 2274,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-Library-quellregister.json",
+    "size" : 2288,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 21
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-Library-relatedArtifactUrl.json",
+    "size" : 2200,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 8
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-akronym.json",
+    "size" : 2595,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 44
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-armName.json",
+    "size" : 2149,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-finanzierung.json",
+    "size" : 2312,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-label.json",
+    "size" : 2271,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 11
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-rekrutierungsstand-datum.json",
+    "size" : 2440,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 13
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-rekrutierungsstand-genauigkeit.json",
+    "size" : 2478,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 13
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-rekrutierungsstand.json",
+    "size" : 2407,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 64,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-rekrutierungsstart.json",
+    "size" : 2405,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 12
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-rekrutierungsziel.json",
+    "size" : 2401,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 24
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ResearchStudy-studienregister.json",
+    "size" : 2333,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 39
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/SearchParameter-ServiceRequest-supporting-info.json",
+    "size" : 2200,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 3
+    },
+    {
+      "activity" : "scan",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 71,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ServiceRequest-mii-exa-studie-studieneinschluss-anfrage.json",
+    "size" : 1018,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 44
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 25
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-akronym.json",
+    "size" : 9294,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 421
+    },
+    {
+      "activity" : "validate",
+      "start" : 64,
+      "length" : 863
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 28
+    },
+    {
+      "activity" : "generate2",
+      "start" : 89,
+      "length" : 1100
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1346
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-associatedParty.json",
+    "size" : 15084,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 14
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 108
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 55
+    },
+    {
+      "activity" : "validate",
+      "start" : 65,
+      "length" : 286
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 68
+    },
+    {
+      "activity" : "generate2",
+      "start" : 90,
+      "length" : 699
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 236
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 111,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-definition-by-combination.json",
+    "size" : 10115,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 30
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 58,
+      "length" : 29
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 150
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 49
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 516
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 73
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-definition-by-type-and-value.json",
+    "size" : 12117,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 13
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 35
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 45
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 194
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 65
+    },
+    {
+      "activity" : "generate2",
+      "start" : 91,
+      "length" : 464
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 92
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-definitionCanonical.json",
+    "size" : 8121,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 12
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 197
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 245
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 34
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-definitionReference.json",
+    "size" : 8184,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 79
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 231
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-label.json",
+    "size" : 9313,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 20
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 20
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 113
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 36
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 320
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 55
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-linkId.json",
+    "size" : 7825,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 70
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 22
+    },
+    {
+      "activity" : "generate2",
+      "start" : 92,
+      "length" : 227
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 35
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-backport-recruitment-eligibility.json",
+    "size" : 10027,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 66,
+      "length" : 81
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 21
+    },
+    {
+      "activity" : "generate2",
+      "start" : 93,
+      "length" : 227
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-eligibility.json",
+    "size" : 9609,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 88
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 93,
+      "length" : 222
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 30
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-ethikvotum.json",
+    "size" : 9847,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 20
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 22
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 150
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 44
+    },
+    {
+      "activity" : "generate2",
+      "start" : 93,
+      "length" : 412
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 59
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 4
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-finanzierung.json",
+    "size" : 7674,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 26
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 68
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 22
+    },
+    {
+      "activity" : "generate2",
+      "start" : 94,
+      "length" : 269
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 31
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-quell-register.json",
+    "size" : 7771,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 9
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 62
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 20
+    },
+    {
+      "activity" : "generate2",
+      "start" : 94,
+      "length" : 283
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 28
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-rekrutierung.json",
+    "size" : 17895,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 12
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 25
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 186
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 57
+    },
+    {
+      "activity" : "generate2",
+      "start" : 94,
+      "length" : 457
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 83
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-studie-studienregister.json",
+    "size" : 7905,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 78
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 23
+    },
+    {
+      "activity" : "generate2",
+      "start" : 95,
+      "length" : 212
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 34
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-lm-studie-logicalmodel.json",
+    "size" : 86598,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 22
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 48
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 122
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 229
+    },
+    {
+      "activity" : "validate",
+      "start" : 67,
+      "length" : 881
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 84,
+      "length" : 304
+    },
+    {
+      "activity" : "generate2",
+      "start" : 95,
+      "length" : 2371
+    },
+    {
+      "activity" : "generate2",
+      "start" : 105,
+      "length" : 505
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 52
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-beteiligte-person.json",
+    "size" : 20606,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 29
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 30
+    },
+    {
+      "activity" : "validate",
+      "start" : 68,
+      "length" : 216
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 35
+    },
+    {
+      "activity" : "generate2",
+      "start" : 97,
+      "length" : 512
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 86
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 9
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-dokument.json",
+    "size" : 19684,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 12
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 41
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 68,
+      "length" : 245
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 98,
+      "length" : 690
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 146
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 12
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-ein-auschluss-kriterium.json",
+    "size" : 20260,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 14
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 60
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 48
+    },
+    {
+      "activity" : "validate",
+      "start" : 68,
+      "length" : 205
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 53
+    },
+    {
+      "activity" : "generate2",
+      "start" : 98,
+      "length" : 748
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 122
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-proband.json",
+    "size" : 22962,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 17
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 34
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 107
+    },
+    {
+      "activity" : "validate",
+      "start" : 63,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 69,
+      "length" : 257
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 53
+    },
+    {
+      "activity" : "generate2",
+      "start" : 99,
+      "length" : 651
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 82
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-register.json",
+    "size" : 19493,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 53,
+      "length" : 32
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 69,
+      "length" : 332
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 53
+    },
+    {
+      "activity" : "generate2",
+      "start" : 100,
+      "length" : 844
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 121
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 9
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-studie.json",
+    "size" : 57339,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 23
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 54,
+      "length" : 44
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 61
+    },
+    {
+      "activity" : "validate",
+      "start" : 69,
+      "length" : 587
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 94
+    },
+    {
+      "activity" : "generate2",
+      "start" : 101,
+      "length" : 842
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 119
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.json",
+    "size" : 24235,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 13
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 54,
+      "length" : 32
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 35
+    },
+    {
+      "activity" : "validate",
+      "start" : 70,
+      "length" : 965
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 50
+    },
+    {
+      "activity" : "generate2",
+      "start" : 101,
+      "length" : 704
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 105
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 9
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 138,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-associated-party-role-vs.json",
+    "size" : 7549,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 10
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 59,
+      "length" : 314
+    },
+    {
+      "activity" : "validate",
+      "start" : 63,
+      "length" : 1186
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 102,
+      "length" : 139
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-research-study-category-vs.json",
+    "size" : 7454,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 52,
+      "length" : 7
+    },
+    {
+      "activity" : "load",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 60,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 64,
+      "length" : 134
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 102,
+      "length" : 97
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 120,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "input/resources/Parameters-expansion-manifest.json",
+    "size" : 504,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 52,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 55,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 60,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 49
+    },
+    {
+      "activity" : "translate",
+      "start" : 83,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 85,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 102,
+      "length" : 439
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 3545,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 5434,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-dokument-intro.md",
+    "size" : 3029,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-proband-intro.md",
+    "size" : 2418,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-register-intro.md",
+    "size" : 1748,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage-intro.md",
+    "size" : 3573,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-ein-auschluss-kriterium-intro.md",
+    "size" : 3530,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-studie-intro.md",
+    "size" : 4015,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-studie-beteiligte-person-intro.md",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/CapabilityStatement-MII-CPS-Metadata-Studie-intro.md",
+    "size" : 357,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/search-parameters.md",
+    "size" : 22974,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 14
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-studie.md",
+    "size" : 3341,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/value-sets.md",
+    "size" : 2184,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/uml-diagrams.md",
+    "size" : 628,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 82,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 4624,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 13147,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/metadata.md",
+    "size" : 21096,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/code-systems.md",
+    "size" : 1079,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 472,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 10691,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/security-and-privacy.md",
+    "size" : 2891,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/extensions.md",
+    "size" : 4271,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/profiles.md",
+    "size" : 3512,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/implementer-guidance.md",
+    "size" : 4458,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/examples.md",
+    "size" : 2371,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/naming-systems.md",
+    "size" : 2288,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 2791,
+    "processes" : [{
+      "activity" : "checkConformanceResources",
+      "start" : 80,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/logical-models.md",
+    "size" : 2450,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/capability-statements.md",
+    "size" : 1745,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 2518,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/Warning.jpg",
+    "size" : 20392,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 83,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/UML_Forschungsvorhaben_2026.png",
+    "size" : 425082,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 103,
+      "length" : 1
+    }]
+  }]
+}
