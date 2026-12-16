@@ -210,7 +210,24 @@
       <value value="https://www.netzwerk-universitaetsmedizin.de"/>
     </telecom>
   </contact>
-  <description value="Anfrage zum Studieneinschluss"/>
+  <description value="Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus, ob die Person eingewilligt hat oder eingeschlossen wurde, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus, ob die Person eingewilligt hat oder eingeschlossen wurde, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab."/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="en"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Recommendation to include a patient in a specific clinical trial, for example as the result of a molecular tumor board or of an analysis in the genome sequencing model project (Modellvorhaben Genomsequenzierung). The recommendation is a proposal and not an order: it does not state whether the person has consented or has been enrolled, and the trial does not have to be conducted at the recommending site. Actual study participation is represented by the profile MII PR Studie Proband."/>
+      </extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

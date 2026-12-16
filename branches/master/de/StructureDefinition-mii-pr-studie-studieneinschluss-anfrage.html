@@ -409,7 +409,7 @@ MII PR Studie Studieneinschluss Anfrage
   </table>
 
 <div data-fhir="generated">
-<p>Anfrage zum Studieneinschluss</p>
+<p>Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen, zum Beispiel als Ergebnis eines Molekularen Tumorboards oder einer Analyse im Modellvorhaben Genomsequenzierung. Die Empfehlung ist ein Vorschlag und kein Auftrag: Sie sagt nicht aus, ob die Person eingewilligt hat oder eingeschlossen wurde, und die Studie muss nicht am eigenen Standort durchgeführt werden. Die tatsächliche Studienteilnahme bildet das Profil MII PR Studie Proband ab.</p>
 
 </div>
 
@@ -432,7 +432,82 @@ MII PR Studie Studieneinschluss Anfrage
 
 <p><strong>Beschreibung</strong></p>
 
-<p>Dieses Profil beschreibt die Studieneinschlussempfehlungen in der Medizininformatik-Initiative.</p>
+<p>Dieses Profil beschreibt die Empfehlung, eine Patientin oder einen Patienten in eine bestimmte klinische Studie einzuschließen. Eine solche Empfehlung entsteht zum Beispiel als Beschluss eines Molekularen Tumorboards oder nach einer Analyse im Modellvorhaben Genomsequenzierung (§ 64e SGB V).</p>
+
+<p>Die Empfehlung ist ein Vorschlag (<code class="language-plaintext highlighter-rouge">intent = proposal</code>) und kein Auftrag. Deshalb ist sie als ServiceRequest modelliert:</p>
+
+<ul>
+  <li>Sie sagt nicht aus, ob die Person informiert wurde, eingewilligt hat oder eingeschlossen wurde.</li>
+  <li>Die empfohlene Studie muss nicht am eigenen Standort durchgeführt werden.</li>
+  <li>Die empfohlene Studie wird über <code class="language-plaintext highlighter-rouge">supportingInfo:Studie</code> referenziert.</li>
+  <li>Die tatsächliche Studienteilnahme bildet das Profil <a href="StructureDefinition-mii-pr-studie-proband.html">MII PR Studie Proband</a> ab. Sobald die Person eingeschlossen ist, kann es über <code class="language-plaintext highlighter-rouge">supportingInfo:Proband</code> mit der Empfehlung verknüpft werden.</li>
+</ul>
+
+<p><strong>Kodierung</strong></p>
+
+<p><code class="language-plaintext highlighter-rouge">category</code> (SNOMED CT <code class="language-plaintext highlighter-rouge">110465008</code>, Clinical trial) und <code class="language-plaintext highlighter-rouge">code</code> (SNOMED CT <code class="language-plaintext highlighter-rouge">702475000</code>, Referral to clinical trial) sind fest vorgegeben. Das Profil ist auf Empfehlungen für klinische Studien ausgerichtet. SNOMED CT enthält kein eigenes Konzept für eine Empfehlung zum Studieneinschluss und keines für die Überweisung in andere Studientypen wie Register- oder Beobachtungsstudien.</p>
+
+<p><strong>Abgrenzung zum Modul Molekulares Tumorboard</strong></p>
+
+<p>Das Modul Molekulares Tumorboard enthält ein eigenes Profil für die Studieneinschlussempfehlung aus dem MTB-Beschluss. Es verfolgt zusätzlich den Umsetzungsstand der Empfehlung (Status, Grund einer Ablehnung, Priorität). Das Profil in diesem Modul beschreibt nur die Empfehlung selbst.</p>
+
+<p><strong>Mapping zum Modellvorhaben Genomsequenzierung</strong></p>
+
+<p>Der Datenkranz des Modellvorhabens (Schema der Klinischen Datenknoten, Version 1.7.1) führt die Studienempfehlung für Onkologie und Seltene Erkrankungen unter <code class="language-plaintext highlighter-rouge">recommendedStudies</code>, das DNPM-Datenmodell (V2.1) unter <code class="language-plaintext highlighter-rouge">carePlans.studyEnrollmentRecommendations</code>. Die Elemente lassen sich so auf dieses Profil abbilden:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Datenkranz Modellvorhaben</th>
+      <th>DNPM-Datenmodell</th>
+      <th>FHIR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">studyRecommended</code></td>
+      <td>Eintrag vorhanden</td>
+      <td>ServiceRequest vorhanden</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">recommendedStudies.register</code>, <code class="language-plaintext highlighter-rouge">recommendedStudies.id</code></td>
+      <td><code class="language-plaintext highlighter-rouge">studies.system</code>, <code class="language-plaintext highlighter-rouge">studies.id</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.supportingInfo:Studie</code>, in der referenzierten Studie <code class="language-plaintext highlighter-rouge">ResearchStudy.identifier</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">recommendedStudies.name</code></td>
+      <td>–</td>
+      <td>in der referenzierten Studie <code class="language-plaintext highlighter-rouge">ResearchStudy.title</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">recommendedStudies.register = yesButStudyIsUnknown</code></td>
+      <td>–</td>
+      <td>ServiceRequest ohne <code class="language-plaintext highlighter-rouge">supportingInfo:Studie</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">recommendedStudies.variants</code></td>
+      <td><code class="language-plaintext highlighter-rouge">supportingVariants</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.supportingInfo</code></td>
+    </tr>
+    <tr>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">patient</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.subject</code></td>
+    </tr>
+    <tr>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">issuedOn</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.authoredOn</code></td>
+    </tr>
+    <tr>
+      <td>–</td>
+      <td><code class="language-plaintext highlighter-rouge">indication</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.reasonReference</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die nur für die Onkologie vorgesehenen Angaben <code class="language-plaintext highlighter-rouge">substances</code>, <code class="language-plaintext highlighter-rouge">evidenceLevel</code> und <code class="language-plaintext highlighter-rouge">priority</code> haben in diesem Profil kein eigenes Element.</p>
 
 <hr />
 
@@ -3002,8 +3077,8 @@ Summary
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.studie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-15 16:35:00 +0000">
-    2026-12-15
+  <span title="2026-12-16 09:06:00 +0000">
+    2026-12-16
   </span>
 
           <br/>
