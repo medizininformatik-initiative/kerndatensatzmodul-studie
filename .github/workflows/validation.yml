@@ -12,7 +12,7 @@
 #                FAILS on errors (known ones are suppressed via advisor.json).
 #            Source + contract: MII wiki "GitHub Reusable Validation Workflows".
 #
-# Triggers:  push to dev / main, pull_request, and manual workflow_dispatch.
+# Triggers:  push to dev / main / master, pull_request, and manual workflow_dispatch.
 #            (The heavy Java validation deliberately does NOT run on every
 #            feature push; open a PR or dispatch it to validate a feature branch.)
 #
@@ -144,10 +144,10 @@ jobs:
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.5.7' }}
       # The org-level variable JAVA_VALIDATION_OPTIONS carries the full option
       # set (advisor file, -output validation.json, -html-output …) that the
-      # reusable workflow's report renderer depends on — main.yml uses the same
-      # variable. The fallback keeps the advisor wired plus the two output
-      # files the "Convert Validation Report" step reads, so the job cannot
-      # fail on a missing validation.json when the variable is unset.
+      # reusable workflow's report renderer depends on. The fallback keeps the
+      # advisor wired plus the two output files the "Convert Validation Report"
+      # step reads, so the job cannot fail on a missing validation.json when the
+      # variable is unset.
       JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json -output validation.json -html-output validation.html' }}
       VALIDATION_REPORT_FILTERS: |
         filename | messageId | detailsWildcard | location
