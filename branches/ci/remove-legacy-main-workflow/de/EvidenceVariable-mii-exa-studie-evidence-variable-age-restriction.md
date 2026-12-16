@@ -10,13 +10,13 @@
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**url**: [EvidenceVariable: extension = ,; url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction; version = 2027.0.0; status = active; date = 2026-12-16 15:23:54+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md)
+**url**: [EvidenceVariable: extension = ,; url = https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction; version = 2027.0.0; status = active; date = 2026-12-16 15:37:57+0000; publisher = NUM-DIZ; contact = NUM-DIZ (https://www.netzwerk-universitaetsmedizin.de)](EvidenceVariable-mii-exa-studie-evidence-variable-age-restriction.md)
 
 **version**: 2027.0.0
 
 **status**: Active
 
-**date**: 2026-12-16 15:23:54+0000
+**date**: 2026-12-16 15:37:57+0000
 
 **publisher**: NUM-DIZ
 
@@ -44,7 +44,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/EvidenceVariable/mii-exa-studie-evidence-variable-age-restriction",
   "version" : "2027.0.0",
   "status" : "active",
-  "date" : "2026-12-16T15:23:54+00:00",
+  "date" : "2026-12-16T15:37:57+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
