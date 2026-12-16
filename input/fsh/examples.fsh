@@ -272,7 +272,7 @@ Description: "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Stu
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
@@ -280,7 +280,7 @@ Description: "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Stu
 * ^url = "http://example.org/fhir/CodeSystem/research-study-category"
 * ^status = #retired
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^caseSensitive = true
 * ^content = #complete
 
@@ -308,7 +308,7 @@ Description: "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Stu
 * insert CRMIKnowledgeCapabilitiesValueSet
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
@@ -316,7 +316,7 @@ Description: "Zurückgezogen: Übergeordnete Kategorien zur Beschreibung des Stu
 * ^url = "http://example.org/fhir/ValueSet/research-study-category"
 * ^status = #retired
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * codes from system ResearchStudyCategoryCS
 
 
@@ -334,7 +334,7 @@ Description: "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf ei
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
@@ -342,7 +342,7 @@ Description: "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf ei
 * ^url = "http://example.org/fhir/CodeSystem/associated-party-role"
 * ^status = #retired
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * ^caseSensitive = true
 * ^content = #complete
 
@@ -376,7 +376,7 @@ Description: "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf ei
 * insert CRMIKnowledgeCapabilitiesValueSet
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
-* insert CRMIApprovalDate(2026-01-09)
+* insert CRMIApprovalDate(2026-12-16)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15206)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C15429)
@@ -384,5 +384,5 @@ Description: "Zurückgezogen: Rollen, die eine beteiligte Partei in Bezug auf ei
 * ^url = "http://example.org/fhir/ValueSet/associated-party-role"
 * ^status = #retired
 * ^experimental = false
-* ^date = "2026-01-09"
+* ^date = "2026-12-16"
 * codes from system AssociatedPartyRoleCS
